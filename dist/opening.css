@@ -1,0 +1,198 @@
+/* The first shot is the cinema screen itself. Keep the foyer in layout so the
+   real camera knows exactly where the first row and the controls will land. */
+#standOpening{display:none}
+#home.stand-lobby[data-entry]{
+  --ticket:#ffb361;
+  --paper:#fff8eb;
+  --ink:#120e0b;
+  --edge:clamp(26px,5vw,104px);
+  background:transparent;
+}
+#home[data-entry] :is(.foyer,.landing,#standPickView,#chairHint){
+  visibility:hidden;
+  pointer-events:none!important;
+}
+#home[data-entry] :is(.foyer,.landing) *{pointer-events:none!important}
+#home[data-entry] #standOpening{
+  display:block;
+  position:absolute;
+  inset:0;
+  z-index:2;
+  color:var(--paper);
+  pointer-events:auto;
+  isolation:isolate;
+  overflow:hidden;
+  user-select:none;
+  -webkit-user-select:none;
+}
+.entry-poster,.entry-wings{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}
+.entry-poster{background:#070e18 url("assets/welcome.jpg") center / cover no-repeat}
+#standOpening[data-moving] .entry-poster{opacity:0}
+.entry-wings{
+  background:linear-gradient(180deg,#03080dad 0,transparent 23%,transparent 64%,#02060c80 100%),
+    radial-gradient(ellipse 72% 94% at 0% 87%,#040910e8 0%,#04091080 40%,transparent 81%),
+    linear-gradient(90deg,#06122436,transparent 60%);
+}
+.entry-sign,.entry-controls{
+  position:absolute;
+  top:max(calc(var(--safe-top) + 14px),5.3vh);
+  height:44px;
+  display:flex;
+  align-items:center;
+}
+.entry-sign{
+  gap:11px;
+  left:max(var(--edge),calc(env(safe-area-inset-left) + 20px));
+  text-shadow:0 1px 18px #0007;
+}
+.entry-sign svg{width:36px;color:var(--ticket)}
+.entry-sign span{
+  font:850 15px/1 "Avenir Next",system-ui,sans-serif;
+  letter-spacing:.15em;
+}
+.entry-title{
+  position:absolute;
+  left:max(var(--edge),calc(env(safe-area-inset-left) + 20px));
+  bottom:max(calc(var(--safe-bottom) + 33px),11.8vh);
+}
+.entry-title h1{
+  width:clamp(210px,min(27vw,48vh),574px);
+  margin:0 0 clamp(27px,4.8vh,60px);
+  color:var(--paper);
+  filter:drop-shadow(0 4px 32px #0003);
+}
+.entry-title h1 svg{display:block;width:100%;overflow:visible}
+#home #enterStand{
+  --stub:54px;
+  --notch:5px;
+  --ticket-height:64px;
+  border-radius:8px;
+  color:var(--ink);
+  padding:0;
+  gap:0;
+  height:var(--ticket-height);
+  position:relative;
+  transition:transform .2s ease;
+}
+#home #enterStand:hover{background:none;transform:translateY(-3px)}
+#home #enterStand:active{transform:translateY(0)}
+#home #enterStand:disabled,#home .entry-controls button:disabled{opacity:1}
+#home #enterStand:focus-visible,#home .entry-controls button:focus-visible{outline:3px solid var(--paper);outline-offset:6px}
+.entry-admit,.entry-stub{
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--ticket);
+  transition:background-color .2s, transform .28s;
+}
+.entry-admit{
+  border-radius:8px 0 0 8px;
+  padding:0 24px 0 29px;
+  font-size:19px;
+  font-weight:790;
+  letter-spacing:.07em;
+  gap:28px;
+  mask:radial-gradient(circle at right top,transparent var(--notch),black calc(var(--notch) + .6px)),
+       radial-gradient(circle at right bottom,transparent var(--notch),black calc(var(--notch) + .6px));
+  mask-composite:intersect;
+}
+.entry-admit svg{width:27px;stroke:currentColor;stroke-width:2.1;fill:none;transition:transform .24s}
+.entry-stub{
+  width:var(--stub);
+  border-radius:0 8px 8px 0;
+  position:relative;
+  mask:radial-gradient(circle at left top,transparent var(--notch),black calc(var(--notch) + .6px)),
+       radial-gradient(circle at left bottom,transparent var(--notch),black calc(var(--notch) + .6px));
+  mask-composite:intersect;
+}
+.entry-stub::before{content:"";position:absolute;inset:0 auto 0 0;border-left:1.5px dashed #421e09a6}
+.entry-stub i{
+  width:23px;
+  height:50%;
+  background:linear-gradient(to right,currentColor 2px,transparent 2px 4px,currentColor 4px 5px,transparent 5px 7px,currentColor 7px 11px,transparent 11px 13px,currentColor 13px 15px,transparent 15px 18px,currentColor 18px 19px,transparent 19px 21px,currentColor 21px);
+}
+#enterStand:hover :is(.entry-admit,.entry-stub){background:#ffca87}
+#enterStand:hover .entry-admit svg{transform:translateX(5px)}
+#enterStand:hover .entry-stub{transform:translateX(2px) rotate(3deg)}
+.entry-controls{right:max(var(--edge),calc(env(safe-area-inset-right) + 20px));gap:10px}
+#home .entry-controls button{
+  height:44px;
+  padding:0 17px;
+  line-height:1;
+  border:1px solid #fff5e247;
+  border-radius:30px;
+  background:#070e184d;
+  color:var(--paper);
+  backdrop-filter:blur(12px);
+}
+#home .entry-controls button:hover{background-color:#070e18b0}
+#home .entry-controls #entryPlay{width:44px;padding:0}
+.entry-controls svg{height:21px;width:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.entry-controls .entry-pause{stroke-width:3.6;stroke-linecap:butt}
+.entry-controls .entry-resume{fill:currentColor}
+#entryAudio[aria-pressed="false"] .entry-loud,#entryAudio[aria-pressed="true"] .entry-quiet,
+#entryPlay:not([data-paused]) .entry-resume,#entryPlay[data-paused] .entry-pause{display:none}
+.entry-meter{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  background:#fff2;
+  height:3px;
+  pointer-events:none;
+}
+.entry-meter i{display:block;background:var(--ticket);height:100%;transform-origin:left;transform:scaleX(0)}
+#home[data-travel] #standOpening{pointer-events:none;animation:withdraw-sign .38s ease-out both}
+#home[data-travel] #standOpening button{pointer-events:none}
+#home[data-travel] #enterStand .entry-stub{transform:translate(29px,6px) rotate(14deg)}
+#home[data-travel] #standOpening .entry-poster{display:none}
+#home[data-arrived] .landing{animation:foyer-rise .35s ease-out both}
+#home[data-arrived] .foyer{animation:foyer-fade .32s ease-out both}
+@keyframes withdraw-sign{from{opacity:1}to{opacity:0}}
+@keyframes foyer-rise{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes foyer-fade{from{opacity:0}to{opacity:1}}
+body.stand-flat #home[data-entry]:not([hidden])~#stage #screen{
+  width:100%!important;height:100%!important;aspect-ratio:auto;
+}
+body.stand-flat #home[data-entry]~#stage #screen video{object-fit:cover}
+@media(max-aspect-ratio:4/5){
+  /* Match the portrait view in scene.js, including the poster and flat fallback. */
+  .entry-poster{background-size:auto 66.8%;background-position:center top}
+  .entry-wings{
+    background:linear-gradient(180deg,#020910b5,transparent 18%,transparent 43%,#04091273 55%,#040912 66%,#070e18 85%,#030710);
+  }
+  body.stand-flat #home[data-entry]:not([hidden])~#stage #screen{
+    position:absolute!important;inset:0 0 auto!important;height:66.8%!important;
+  }
+  body.stand-flat #home[data-keeper]~#stage #screen video{object-position:78% 50%}
+  .entry-title{bottom:max(calc(var(--safe-bottom) + 50px),10.5vh)}
+  .entry-title h1{width:clamp(181px,min(60vw,30vh),320px);margin-bottom:30px}
+}
+@media(max-width:700px),(max-height:575px){
+  #home.stand-lobby[data-entry]{--edge:clamp(20px,6vw,40px)}
+  .entry-sign,.entry-controls{top:max(calc(var(--safe-top) + 12px),4vh)}
+  .entry-sign{gap:7px}
+  .entry-sign svg{width:29px}
+  .entry-sign span{font-size:12px;letter-spacing:.105em}
+  .entry-controls{gap:8px}
+  #home .entry-controls #entryAudio{padding:0 13px;font-size:13px;gap:7px}
+  #home #enterStand{--stub:47px;--ticket-height:56px}
+  .entry-admit{padding:0 19px 0 23px;font-size:17px;gap:22px}
+  .entry-admit svg{width:23px}
+}
+@media(max-width:395px){
+  .entry-controls span{display:none}
+  #home .entry-controls #entryAudio{padding:0;width:44px}
+}
+@media(max-height:510px){
+  .entry-title h1{width:clamp(126px,37vh,182px);margin-bottom:17px}
+  #home #enterStand{--ticket-height:48px;--stub:43px}
+  .entry-admit{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  #home[data-travel] #standOpening,#standOpening *,#home[data-arrived] :is(.landing,.foyer){animation:none!important;transition:none!important}
+  #home #enterStand,#home #enterStand :is(.entry-admit svg,.entry-stub){transform:none}
+}

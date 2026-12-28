@@ -1,0 +1,428 @@
+{
+  "camera": {
+    "poses": 576,
+    "points": 1385280,
+    "covered": 0,
+    "offscreen": 0,
+    "idle": 0,
+    "calls": [
+      7,
+      62
+    ],
+    "triangles": [
+      13564,
+      90930
+    ],
+    "misaligned": 0,
+    "clipped": 0,
+    "blackFrames": 0,
+    "seatViews": {
+      "first": 264,
+      "third": 264
+    },
+    "minimumMargin": 10.891,
+    "errors": []
+  },
+  "projection": {
+    "poses": 150,
+    "points": 9114,
+    "relocated": 117,
+    "coverage": 8694,
+    "maxErrorPixels": 1.1620552267395977e-11
+  },
+  "webkit": [
+    {
+      "mode": "file",
+      "seconds": 25.52,
+      "hiddenDraws": 456,
+      "resumeDraws": 467,
+      "captures": [
+        {
+          "name": "opening",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 20,
+          "draws": 12,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "opening-portrait",
+          "viewport": [
+            390,
+            844
+          ],
+          "frames": 20,
+          "draws": 18,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "lobby",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 44,
+          "draws": 456,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "seated",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 0,
+          "draws": 1667,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "changed",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 122,
+          "draws": 8021,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "portrait",
+          "viewport": [
+            390,
+            844
+          ],
+          "frames": 185,
+          "draws": 8079,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "landscape",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 185,
+          "draws": 8112,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "perspective",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 185,
+          "draws": 8121,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "focus",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 238,
+          "draws": 8121,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "restored",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 238,
+          "draws": 8138,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "football",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 31,
+          "draws": 8191,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "reentered",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 58,
+          "draws": 9254,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "arrival",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 20,
+          "draws": 164,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "reopened",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 52,
+          "draws": 380,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        }
+      ]
+    },
+    {
+      "mode": "http",
+      "seconds": 22.55,
+      "hiddenDraws": 465,
+      "resumeDraws": 476,
+      "captures": [
+        {
+          "name": "opening",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 20,
+          "draws": 12,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "opening-portrait",
+          "viewport": [
+            390,
+            844
+          ],
+          "frames": 20,
+          "draws": 18,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "lobby",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 44,
+          "draws": 465,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "seated",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 1,
+          "draws": 1732,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "changed",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 120,
+          "draws": 8150,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "portrait",
+          "viewport": [
+            390,
+            844
+          ],
+          "frames": 174,
+          "draws": 8208,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "landscape",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 174,
+          "draws": 8241,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "perspective",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 174,
+          "draws": 8250,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "focus",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 237,
+          "draws": 8250,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "restored",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 237,
+          "draws": 8267,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "football",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 42,
+          "draws": 8320,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "reentered",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 57,
+          "draws": 9408,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 120
+        },
+        {
+          "name": "arrival",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 20,
+          "draws": 164,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        },
+        {
+          "name": "reopened",
+          "viewport": [
+            1280,
+            800
+          ],
+          "frames": 52,
+          "draws": 380,
+          "lost": 0,
+          "hidden": false,
+          "gaps": 0,
+          "borderSamples": 0
+        }
+      ]
+    }
+  ],
+  "lobbyLayouts": 36,
+  "keyboard": {
+    "web": {
+      "complete": true,
+      "findings": [],
+      "scroll": "standGuide"
+    },
+    "file": {
+      "complete": true,
+      "findings": [],
+      "scroll": "standGuide"
+    }
+  }
+}

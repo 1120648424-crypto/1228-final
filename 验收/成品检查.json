@@ -1,0 +1,195 @@
+{
+  "product": "看台-观赛成品",
+  "offlineSHA256": "7a22e67aee77cc76a7dd5092a22610b579852ea92d2d74377147a571c4b907fe",
+  "checks": {
+    "node": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 5.43
+    },
+    "launcher": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.09
+    },
+    "mac": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 17.73
+    },
+    "guide": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 16.8
+    },
+    "opening": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 41.72
+    },
+    "reel": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 92.21
+    },
+    "live-desk": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 94.1
+    },
+    "classics": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 100.9
+    },
+    "stand-reactions": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 92.04
+    },
+    "legacy": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 52.57
+    },
+    "live-window": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 42.81
+    },
+    "pairing": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 41.23
+    },
+    "vip": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 8.82
+    },
+    "same-file": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 14.75
+    },
+    "reconnect": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 17.52
+    },
+    "persistence": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 56.67
+    },
+    "dimming": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 31.15
+    },
+    "chairs": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 73.74
+    },
+    "lobby-fit": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 58.09
+    },
+    "keyboard": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 30.63
+    },
+    "long-film": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 66.52
+    },
+    "mobile": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 39.31
+    },
+    "flat": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 109.54
+    },
+    "social": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 20.02
+    },
+    "captions": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 121.97
+    },
+    "broadcast": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 18.11
+    },
+    "fans": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 19.43
+    },
+    "intermission": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 217.94
+    },
+    "webkit": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 79.18
+    },
+    "projection": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.05
+    },
+    "cameras": {
+      "passed": true,
+      "exit": 0,
+      "seconds": 138.51
+    }
+  },
+  "failed": [],
+  "node": {
+    "tests": 490,
+    "pass": 489,
+    "fail": 0,
+    "skipped": 1,
+    "cancelled": 0
+  },
+  "skipped": "可选系统钥匙串检查",
+  "python": {
+    "passed": 25,
+    "failed": 0
+  },
+  "voiceStorage": {
+    "missing": true,
+    "expired": true,
+    "invalid": true,
+    "newer": true,
+    "empty": true,
+    "different": true
+  },
+  "offlineRooms": "独立离线复测通过，3 个场馆、2 种容量、9 个房间",
+  "packagedAssets": {
+    "product": 370,
+    "runtime": 342,
+    "macBuild": "5"
+  },
+  "sha256": {
+    "看台-观赛成品.zip": "0b4959ed35cc167fe7c6e2ab43d6c7971133ead6560b53d402ca7da79866412b",
+    "看台-观赛成品/看台-联机版.zip": "d9a8f894736a9d5a767e5c6a27d9f09af7fd93f3cc3bf90a256edc7d24a860a1",
+    "看台-观赛成品/看台实机.mp4": "e9584cf0fed89187dce6b57d58b0ef951527ad75de44aa2356dd5523f33aba9c",
+    "看台-观赛成品/看台互动按键卡.pdf": "29fd0cbebd1c14dcf4171e57cad9a54052423ffb42d2f296868849b5d7c61131",
+    "看台-观赛工程/dist/assets/welcome.mp4": "beccad3c9797cd8566a6f0ac22e51c969cde2e40e5dd568cda65d31c3818da6a"
+  }
+}

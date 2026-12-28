@@ -1,0 +1,389 @@
+{
+  "phrases": [
+    "kskbl",
+    "zdjd",
+    "我能打上海major！",
+    "👆🤓👇👆🤓👇👆🤓👇",
+    "？？？？？？",
+    "哈哈哈哈哈",
+    "哦哦哦哦哦哦",
+    "感觉不如.....",
+    "j哥又在指挥洋人进点了",
+    "这不是外挂！",
+    "你再弹个广告试试呢？",
+    "啊啊啊啊啊",
+    "都给我cf校长跪下",
+    "还真是还真是",
+    "扎啤吧你",
+    "我们瓦有世界冠军你们cs有什么？",
+    "体育生别偷我外卖",
+    "嚼嚼嚼嚼嚼",
+    "你嘴唇有点发紫，心脏可能不好",
+    "坏坏坏坏坏",
+    "帅完了",
+    "我是冠军他是什么",
+    "有的老将在兜底 有的老将在圈米",
+    "来点广告想练定位了",
+    "lets go！ lets go！",
+    "颗秒！",
+    "以下范上！",
+    "神中神",
+    "黑子说话！",
+    "现在倡导世界和平，你这个逼在这看枪战是什么意思",
+    "弗雷尔卓德瓦学弟",
+    "我都想起来了，我是瓦学弟！",
+    "虽败犹荣",
+    "荣荣荣荣荣荣",
+    "天胡开局",
+    "maybe not today maybe not tomorrow but one day i will be a champion",
+    "we are falcons",
+    "空悲切",
+    "在杭州找一个吃槟郎又矮又丑的男朋友",
+    "你头能别一直晃吗，我网贷验证一直不通过",
+    "都是铜陵人我原本没想酱味大鸡",
+    "直播人呢？为什么摄像头前是条狗",
+    "考六级把money写成monesy怎么办",
+    "擎天柱的孩子出生是上身份证还是车牌",
+    "一直烦 串不串",
+    "白骨精头疼是挂骨科还是脑科",
+    "喵喵喵喵喵喵",
+    "如何分辨狼和狗，看毛发 捋不平是狼 捋正好是狗",
+    "遇上我们，你们才是挑战者",
+    "我从山中来",
+    "妈妈",
+    "错哥 我们虾了",
+    "翻了翻了",
+    "开了你🐲吗",
+    "请在烟雾中找出大表哥☁️☁️☁️🐷☁️☁️☁️",
+    "╰🦐╯ ╭🦐╮ ╰🦐╯",
+    "你什么冠军？",
+    "谁把槟榔吐我鞋上了？",
+    "谁tm在抽烟啊",
+    "来点动画片看看",
+    "🚬🗿嘬嘬嘬……🚬🗿嘬嘬嘬……🚬🗿",
+    "怎么每次点进你直播间都在玩游戏，不会看会书吗",
+    "别急，有钳！",
+    "这都能接？",
+    "半场开香槟",
+    "这把我奶的",
+    "把把起大狙，把把没经济",
+    "保枪也是战术",
+    "一滴血也是满状态",
+    "教练正在热身",
+    "这烟里有人！",
+    "牛逼",
+    "漂！漂！漂！",
+    "下一张图：飞机场",
+    "发送他们的房子",
+    "真他妈菜",
+    "傻逼"
+  ],
+  "audio": {
+    "👆🤓👇👆🤓👇👆🤓👇": {
+      "label": "👆🤓👇👆🤓👇👆🤓👇",
+      "file": "chaotianmen.mp3",
+      "sha256": "73dca80f4307d38377b64504e2cc717d23c2eee6bd12f0f868bfe458bd7a131b"
+    },
+    "哈哈哈哈哈": {
+      "label": "哈哈哈哈哈",
+      "file": "robot-6.mp3",
+      "sha256": "daacf8e3b831a7e19985fcd26b1e3ffafa4466400ca96bb704f5dde81b7fbdd6"
+    },
+    "哦哦哦哦哦哦": {
+      "label": "哦哦哦哦哦哦",
+      "file": "robot-7.mp3",
+      "sha256": "97a93a6bceb8820fa7a98ff78e1855014eee2380fb6d52dc6f2e8761c1829bd3"
+    },
+    "这不是外挂！": {
+      "label": "这不是外挂！",
+      "file": "no-cheat.mp3",
+      "sha256": "e4ac5b6bba33d18c4b4b3d38fc9c7838d2d9640e27970b2a112b7c66c1e07fbe"
+    },
+    "啊啊啊啊啊": {
+      "label": "啊啊啊啊啊",
+      "file": "robot-12.mp3",
+      "sha256": "5845d6fdf76aecc19009fd457dbb32d45fa50763d0b575772745ceff363bff1f"
+    },
+    "扎啤吧你": {
+      "label": "扎啤吧你",
+      "file": "robot-15.mp3",
+      "sha256": "c3ab1db446b63073439d4c988c76808e1d03224d919decada254691dd0edd49d"
+    },
+    "我是冠军他是什么": {
+      "label": "我是冠军他是什么",
+      "file": "winner.mp3",
+      "sha256": "c92db0e9e86d215f3c5d1a0cf9a7a9f48944ddef2a3a509fda4e1e67d45181d2"
+    },
+    "颗秒！": {
+      "label": "颗秒！",
+      "file": "robot-26.mp3",
+      "sha256": "4669032bf837ec8b0b4b6be2429197434dc9b6623e5638c5558bae1b336682ee"
+    },
+    "黑子说话！": {
+      "label": "黑子说话！",
+      "file": "robot-29.mp3",
+      "sha256": "0b684a8d34fa24cd84017dcfd3983a2c9bbf50ad8f8e281225f038e7b4e831b0"
+    },
+    "荣荣荣荣荣荣": {
+      "label": "荣荣荣荣荣荣",
+      "file": "robot-34.mp3",
+      "sha256": "7acc08e5b3f4281ef14886981da77c3858f5b15280369e19e516b983d477d6cf"
+    },
+    "maybe not today maybe not tomorrow but one day i will be a champion": {
+      "label": "maybe not today maybe not tomorrow but one day i will be a champion",
+      "file": "niko-champion.mp3",
+      "sha256": "08db23635b359c0f2da12e1d736f06ae5306c7c08491f460fde175f130a76154"
+    },
+    "we are falcons": {
+      "label": "we are falcons",
+      "file": "we-are-falcons.mp3",
+      "sha256": "51461dcc3feaa5e77a78989245b182bd082665dc0804d78e1ada5f3fef85730b"
+    },
+    "空悲切": {
+      "label": "空悲切",
+      "file": "robot-38.mp3",
+      "sha256": "499f307f1c0b2701d3eee626436b1f6fe853949af407a0fb40c7fea1918405ff"
+    },
+    "都是铜陵人我原本没想酱味大鸡": {
+      "label": "都是铜陵人我原本没想酱味大鸡",
+      "file": "peers.mp3",
+      "sha256": "5730e6c9c75c6fbedf426feecbbef5918815c5374384b6d9d39af0bfc3693551"
+    },
+    "喵喵喵喵喵喵": {
+      "label": "喵喵喵喵喵喵",
+      "file": "robot-47.mp3",
+      "sha256": "d0f6c8030324e925cf0f6f0879bcf1dd5c3089fd0f8a7d1732a0cabbb22ac3ed"
+    },
+    "遇上我们，你们才是挑战者": {
+      "label": "遇上我们，你们才是挑战者",
+      "file": "challenger.mp3",
+      "sha256": "75b0180824d5c52a122a83b41ae8d2d97510f3f6184767f24f134c39c09816b1"
+    },
+    "我从山中来": {
+      "label": "我从山中来",
+      "file": "mountains.mp3",
+      "sha256": "7e7de540ab9ed8bea74e177799c1e9f106fe653effb594a568496cea258cb7d6"
+    },
+    "妈妈": {
+      "label": "妈妈",
+      "file": "robot-51.mp3",
+      "sha256": "82e0f6248c0e60c94071dbfeb1fe5e1d694c82a69299dd54fa48203424f5a42e"
+    },
+    "lets go！ lets go！": {
+      "label": "lets go！ lets go！",
+      "file": "kangkang-lets-go.mp3",
+      "sha256": "94145dd5c359e578a35ccdd30119d671b022e263c3344da7ab8df734bac414f3"
+    },
+    "kskbl": {
+      "label": "康神开播啦",
+      "file": "kskbl.mp3",
+      "sha256": "5bdd1f1b42a7da452896bfa743c53d31ff8d085257c6ebfec46cc269791246c2"
+    },
+    "zdjd": {
+      "label": "真的假的",
+      "file": "zdjd.mp3",
+      "sha256": "842b0d969dfc4bf3ac282706183a0608cbf799643c75bf1a2301fd010f221d03"
+    },
+    "我能打上海major！": {
+      "label": "我能打上海 Major！",
+      "file": "shanghai-major.mp3",
+      "sha256": "17b197d8c8cfa6bf40b19c7b62408f5055cec23445295ce28d3c4d8eeb753187"
+    }
+  },
+  "controls": {
+    "gender": [
+      "male",
+      "female"
+    ],
+    "hair": [
+      "none",
+      "buzz",
+      "short",
+      "long",
+      "spiky"
+    ],
+    "hat": [
+      "none",
+      "cap",
+      "beanie",
+      "bucket"
+    ],
+    "outfit": [
+      "jersey",
+      "warmup",
+      "hoodie"
+    ],
+    "glasses": [
+      "none",
+      "round",
+      "team",
+      "sun"
+    ],
+    "paint": [
+      "none",
+      "bars",
+      "star"
+    ],
+    "tone": [
+      "peach",
+      "ivory",
+      "wheat",
+      "cocoa"
+    ],
+    "clipSlot": [
+      "我 Chovy",
+      "Niceee！"
+    ],
+    "style": [
+      "fan",
+      "sheep",
+      "wolf",
+      "bear",
+      "sleepy",
+      "faker-squirrel",
+      "theshy-goat",
+      "milk-dragon"
+    ]
+  },
+  "throwables": {
+    "egg": "鸡蛋",
+    "leaf": "菜叶",
+    "tomato": "番茄",
+    "bottle": "水瓶",
+    "duck": "尖叫鸭",
+    "donut": "甜甜圈",
+    "ufo": "飞碟",
+    "planet": "迷你土星",
+    "ghost": "小幽灵",
+    "melon": "大西瓜",
+    "pig": "飞天猪",
+    "pudding": "焦糖布丁"
+  },
+  "highlights": [
+    "BV11rM762E7V",
+    "BV1TG4y1f7Z3",
+    "BV18F411Y7it",
+    "BV1fsdtYREdM",
+    "BV1SEVM6uEJC",
+    "BV1YzNXzNE4P",
+    "BV1K5Ev6xE99",
+    "BV1VGjJ69EAh",
+    "BV1eF411m7wW",
+    "BV1VYz1YxEHs",
+    "BV1oVfKYeEbd",
+    "BV1io4y1Z7Av",
+    "BV1t64y1q7bM",
+    "BV1pt41157Hj",
+    "BV18ZieBMEn6",
+    "BV19b411w7jU",
+    "BV1N54y1X7Tm",
+    "BV1urKwzREbo"
+  ],
+  "crests": {
+    "1win.png": "e6587ac959d604a8d7ab9ab954a572e21a9c9b7c7478f7050b88bf56de995b44",
+    "3dmax.png": "2461df22bf5fe3cbf1ed8948487cc8c300513b70ce88b9c2dd7d6a2b17ef45f7",
+    "9z.png": "169939b7dc5f61f145e6f191e28113c1fa42877965b3f2072d72a0f42ff3c789",
+    "arsenal.png": "92f1bb35662ff56dde09e1f8084221a458357a6df390bc97b2ed6495f6e39f53",
+    "aston-villa.png": "aad2e636ade60b485855deacfe74f831c8dcae46de72079c7f521b06c1b5865b",
+    "astralis.png": "db2825a8d828966cb273b0771f41da6c02742f70f8fd81db734fae69de998082",
+    "atlanta-hawks.png": "aacfe9bb2e3f69321bcd0b415a72d860fc97609c6c1f25985c6e70b78bd7f3cc",
+    "atox.png": "8f8bbac320e90fe642091af706d38bb5f4489d4e62a7754f04e7630fb921186c",
+    "aurora.png": "7e913121a13110a2e072a65defd62ccbe0f43effe98d221655c49ad56fcd1603",
+    "b8.png": "df1bbd0e572688d49ab34f44bbccb4947804869d40d53b18aa14e2a6a5b1e1ba",
+    "betboom.png": "9820ed11ca183919b658b1ffe3faa046c637c597a8b493ef9484157ba9df47a3",
+    "big.png": "59cd52a412ab25dc5bef88c48c446a39f812558e7025beb3042d57d368c07653",
+    "bilibili-gaming.png": "86bec7c42ffac90feac3555e2e15741660d734f1168715e88cbc8cbd2404dfe1",
+    "blg.png": "86bec7c42ffac90feac3555e2e15741660d734f1168715e88cbc8cbd2404dfe1",
+    "bnk-fearx.png": "a57c196ad821f136d890cb290366ea85da43ad2deb12dbe3713042dfdd9cbb66",
+    "boston-celtics.png": "0d0d6b85971b1d18428ba1161772b8c2f7e3ee103846ec4b4763bf0cc849ece0",
+    "bournemouth.png": "0383002b303b31fd4672b7823672c472660be4f2175d84ac480a26e1a06e61bb",
+    "brentford.png": "7104e162e0e5158336ac94dd895435c66f9c4cbf1a66719b6d1948eb11c2fbb3",
+    "brighton.png": "b1a7041908644caca2c328a329aa8494d6c531cc32f4b11b7fceba43bc93e484",
+    "brooklyn-nets.png": "a407016d7c6a93b8b7b580b0de3f76caf80801bfd4fa66dc5badecc031164779",
+    "burnley.png": "2a42d8838bc00f812f779fe30eefbc2bb159ba9bfce107eb412e3e6450fb60c5",
+    "charlotte-hornets.png": "95b3fe42c24e262fb5ce4f52c50f634ba9b7daeae88d090555f1ef301aa0a451",
+    "chelsea.png": "6f14d86b5e35074e91462c7ede6e822f6a6c9f6cb723cd04ea6b8d36f2fa5392",
+    "chicago-bulls.png": "3d70e58419859b30a8f2599f930ca502b175f9110c7cc1b2ab496787b8d445c2",
+    "cleveland-cavaliers.png": "f6eeede7fb286c450b80436ad8c21e430ff1eec73adb187d285cb2b8f681e063",
+    "complexity.png": "df62b953a21f92ef7261167b85d48baec5c0868e85a6c5eec0267ce48faaeb40",
+    "crystal-palace.png": "bc829f12cbd54aa1116888d68fda2cfe8bf4c16adea80033af748ca54a153920",
+    "dallas-mavericks.png": "d0d526f5400b7266883476071df0d24cdea0655a1641f0e5a2ea212e6c1b2b09",
+    "denver-nuggets.png": "33f295fabf1bc3ddb60dfcbefb35ab9a3a91c865752e4539778495aab27f535d",
+    "detroit-pistons.png": "e5bcfd905add9ef97e06a9cc6bfdde49864fe91731625501c14bf861e84b8853",
+    "dn-soopers.png": "296f2ec0f3c9533a266bb687ef6954d1a29fd26073ba967ac8c7d6a6a9ce9aee",
+    "dplus-kia.png": "78858b2ab64fe8538a5ce68312f044576512817d64a03d22d3fdf2147e5040ab",
+    "ence.png": "bf0f5f0b32ff545d2acc45957e6ce8f5a96534b614c2c3450fa56e3a756490ed",
+    "eternal-fire.png": "4c03e2a45f418e4e3eef070264497c559936a924d8d5e762be45005c53605975",
+    "everton.png": "eaedbe5e3b18ddef08c09d07fdca62bcac65165b7bb9af4780acce36841aee20",
+    "falcons.png": "7abb619f64611e77c33c32de085b145b299622fb23b1d01e7a7894ad781a5390",
+    "faze.png": "a20520a91d034e5b1e61b297f36687111281521f24f24342237f8ca23479fa07",
+    "flyquest.png": "1c16959dd45282c88b45d632de399be2b81f5380190a139afb8dbe2f8ef0a730",
+    "fnatic.png": "9a8822b61615171417123d4531dedf6e881dbe878ec5eb06a1e0a8f43e698aff",
+    "fulham.png": "b9148eac6e2150c0498eca2924e755ae710d04d3fce66993050cf45942ca4a19",
+    "furia.png": "7f5564f41640225b2c2caf7e86004c7f3d39cc38e7e8df9823eb1edeac72327d",
+    "fut.png": "9ad431f452bc7c44ed1dfee293a3460641fa83b680f81f4a8d5907bfc2ff0813",
+    "g2.png": "b0022d7c7a711347efd0251be1030e73ce76c6cdf5468efe6ca2ecc469e68496",
+    "gamerlegion.png": "2a4724a55c6afb05de4669dbd9b4b60995c1eb4a882a8770fed7c48f243dfd84",
+    "gen-g.png": "dc6a7b357062a26f8215f020b6e3140477493600c8e4806011445cc55722ddc9",
+    "golden-state-warriors.png": "02ad4604179e138fbf856d838d0e1860455b569f3af163e29d6a53f75ae7ce94",
+    "hanjin-brion.png": "fcea979341a070f1e0b076f4945513ac1f1e6446bff1697cdae9a9b0a34264f8",
+    "hanwha-life-esports.png": "54276ba06d8c1da2a37d8fbc6dea11e802ef8f17bf8b59aa254b62668f1cbfee",
+    "heroic.png": "319a618c28a3655cb65fd6603a65a5fbce21b7aed548b76191157917ac05df60",
+    "houston-rockets.png": "720e35c0d3b39af8d57ae66f00ae1058bd0f32b41fba1137f779af5bc439e011",
+    "imperial.png": "78ef6773845f9515fb8d4c393cf790f9b9a1dc16ab6769d51c27c5887d5727f9",
+    "indiana-pacers.png": "8dc8165d842c4b0d3b6f607ac9494a68189b2b06f48a3d820cd5b3997ae7c9da",
+    "jijiehao.png": "eb4a491599eb58521b4d8ecc9676678540f0fcd87751d27010f55d5e63ae0df9",
+    "kiwoom-drx.png": "f786eb849138d5b88105718f5e06c821aebfbe13be3ec19a86fc9281da499488",
+    "kt-rolster.png": "ef79ee4224661bfc2beae68e15d2df5958f0dc62a572122686826e8b8454c69c",
+    "la-clippers.png": "d43253c0630f0d3d3a4c3c50ce92c9dbe8d5bf21e3bfd5326920c9487b26dbec",
+    "leeds-united.png": "69d5d4251e740fc8d525c3c967e817575b0ac2e2af7be03f23e40d494c383790",
+    "legacy.png": "e95ddbf002930debae9aca51edce7cee19109c581de302a5eafb0ee095e67e5f",
+    "liquid.png": "75040ebc3078ad65186ce4ec55f548883d3e18bc0a4897931320c32e4a850ee5",
+    "liverpool.png": "9f2c56faf3631eb32fb5cccd84d31827ba38fcd9dd3280f597b221711a8797de",
+    "los-angeles-lakers.png": "82fda3df51058c5aad8a52123868f43959017be0c39c886e9aefbb77e6c69c89",
+    "lynn-vision.png": "0ee3607ca563cccefbf4e2608ed58298b4ab3ffdc9c914080a0100098ed1fdfd",
+    "m80.png": "4fc2dc4460ec46acc6b32c9500b5604ee781e4b942e9e6fafc46c6f9010f86e0",
+    "manchester-city.png": "70e005bdab0ada41a153760398b4a2ef99f956bf9e72954686caa70da8c30c0b",
+    "manchester-united.png": "03486cf5cf90d580d6132ab115cc747be7b2e3519fd6e08be56675cf5897f0b7",
+    "memphis-grizzlies.png": "eb3f14246f67bccd4d8dd44be2f431992115beac8837c4b1be51d098b0a388bd",
+    "miami-heat.png": "3ba9ff33e65ea12cef33cbf445163a8ec4063b4cbd42c6d2c63109b6d438575f",
+    "mibr.png": "d3a2c4c80e82a33439694d96656d23998fbdd83d34e80f8d7dbf95d6a418a2b4",
+    "milwaukee-bucks.png": "84fbddec67f59fa143f4fde9c2745ca15f3ad03594da4e677a4a1034aefa6f33",
+    "minnesota-timberwolves.png": "ff53859dd29fb795e2f9c0a7fbaf808548731526d3fbcbb2fdfb842224c36979",
+    "monte.png": "b9d96ad060bd9fe39982b6296d534eb8f1b9c67f4fb00bd10d20c495ad96b4bd",
+    "mouz.png": "b7e34dd644c35debaaa4525672b4b2faade37124bbee0273d5261525a4f30f85",
+    "navi.png": "7c4f8d1ff6457fbb755fa214a2b8774ec9ef7f27ec03cf9c31644523d9c4c1d2",
+    "new-orleans-pelicans.png": "2c2bf09a59358e024c442d80f16707cd8b705863df9b6aa0ee478346561dc18a",
+    "new-york-knicks.png": "f37f2050c1b7f34f41a3e76549c4fb4e740dd9e330082ecd664bc587d7c44a15",
+    "newcastle-united.png": "5e926d9f8c18b1b20e2e86a830ad56d4a9094673f172c0f8fabf617917e1910d",
+    "ninjas-in-pyjamas.png": "8428c3bcb5f90c3d038b15e7f1b748c5c49118954789f7ec8a6208097511f696",
+    "nkt.png": "aacc643c6c44afaf73074824bdc218bcf673d55393016fc0b65585753049b249",
+    "nongshim-redforce.png": "8bbf35bfc3deb2fd54b2871df61c86b3e5711e4cd89737bad453ca5b581a096b",
+    "nottingham-forest.png": "766868d667069609a8904ba1ec6a66f09fccfe9fbad21300791bf778dd9ddaae",
+    "nrg.png": "85ee479723ac57c0a3dfc0042f991d889f96c41bc390e75121a6449db7cd345a",
+    "oklahoma-city-thunder.png": "6b4801ae99c7dac7240d3b6ab3fbd4249a371473fc06517384e891834164a76e",
+    "orlando-magic.png": "ccb08b4b69603f4d41e6494b4a35dba8fd2e6a2a75012559d6844c2fc93e0963",
+    "pain.png": "78f2a16442f417dffc7d69ed6ec745d6658994ae0be00d9dca10229ab8a27176",
+    "parivision.png": "819b2c6a1cd3f5387202093dfba054eee3f5d881fc84386490eabd24dd81d489",
+    "philadelphia-76ers.png": "3b96bf98838e3ea9e5d4fcccda3a98b69636346d2e50aabf1a5a4ba5aad7585e",
+    "phoenix-suns.png": "5f8932efdb7595069610b11ec2f417d78a9213691c2ba21e2bd491c172397ead",
+    "portland-trail-blazers.png": "635515bc924cef7432e9b362da558c41032daf6f4c41be2e1dc80a34360b6f18",
+    "rare-atom.png": "aa7aefd4e7e738730a0b870dcf49e9a04c1e882d9f29c0589ce6d3dd58b0fb05",
+    "sacramento-kings.png": "38728eaaf98d73d00363ee570601d64a4caa7fe2590fb0df5afb1b9129d6e20b",
+    "san-antonio-spurs.png": "2377936f9e309ddaa93089d392ada50d462146e95ea94cea0b5144369472b84b",
+    "spirit.png": "03a2042c4e53a0b958f563bc73516f1ad6733a2f50aae5388ea6959d8ec2c046",
+    "sunderland.png": "aee718a79be592a8bb36ab68b0960a1dbb5763692f4d91c3f4249f95edbf19af",
+    "t1.png": "f8c8ec8a6a7c351d768425f411170a940a64aaf33f534101b94bbcbb50e4a009",
+    "the-mongolz.png": "fd2fde0b1af645078cdbfc536d7172a85828bd8e230ec470e8d1a02c7f1f9956",
+    "toronto-raptors.png": "9b466dfc1c47b22d6692569ea7f6cb1075a5bb3a35296b5053d6562842850b13",
+    "tottenham.png": "f66f956414b0fd99df6a7e29bed0bd8a849f11d41bd749a1e08ff8d032570d35",
+    "tyloo.png": "c2bbe00e0ed5b6dcba6d793ff02822aecf5ad4d4bb8a2342ce434de3a3fdfafa",
+    "utah-jazz.png": "eb20ed36a17b49f65fa30627a2ab2aae5c6e3ee31ab9f03983c15c05270016e1",
+    "virtus-pro.png": "c10d4b6ae7478854fa2595beb74aca170299ded6cccd3fc370df75ad39d0610c",
+    "vitality.png": "56199737dcc80dd39b58b61f95a52dac5c0938c4bee4b049e50a48af0a9f8490",
+    "washington-wizards.png": "7135d5ce8b74481acf0a831a7a48c9c3e40af0fa1ef3973b1a3f3de4d7ad85f2",
+    "west-ham.png": "4e74106a88addf17a9f3f0af437cd9d85c28759e93e10da0f27dd00184c234b8",
+    "wildcard.png": "5a9e0b21f9db609cd4319d8125467b35f69885b0aae6f2d5ecb1aa646ead5328",
+    "wolverhampton.png": "a1a06a97b433a7e1b32f9ec9ae5f9d60acdb95dc85f70794351df4dea31adfe4"
+  }
+}

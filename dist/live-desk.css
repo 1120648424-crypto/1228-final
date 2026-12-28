@@ -1,0 +1,174 @@
+/* Live and tab capture operate on the same screen in every venue. */
+.hall-label{font-size:13px;letter-spacing:.12em;color:#a1aec1;margin-right:7px;white-space:nowrap}
+#home .landing{width:min(984px,calc(100% - 48px));max-width:984px;text-shadow:none}
+#home .landing-control{display:grid;grid-template-columns:1fr auto auto;gap:10px 16px;padding:15px 17px 10px;border-radius:20px;background:linear-gradient(155deg,#162438f7,#0d1523f7 58%);border:1px solid #d1dfff3d;pointer-events:auto}
+#home #lobbyInfo{display:none}
+#home #landingOptions{justify-content:space-between}
+#home #heroAudience{margin-right:auto;background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:9px 12px}
+#home #tuneForm{grid-column:1/-1;display:flex;align-items:stretch;gap:6px;position:relative}
+#home .tune-signal{color:#ffdfbd;font-size:15px;font-weight:720;letter-spacing:.04em;display:flex;align-items:center;gap:8px;padding:0 16px 0 7px;white-space:nowrap}
+.tune-signal i{width:9px;height:9px;background:#ff855f;box-shadow:0 0 0 5px #ff775017,0 0 16px #ff885186;border-radius:50%}
+#home :is(#tunePlatform,#tuneId){box-sizing:border-box;min-height:50px;border:1px solid #ffffff29;background-color:#060d19;color:#f6f8fe;font-weight:520;line-height:1.3;padding:0 15px;border-radius:11px;pointer-events:auto;outline-offset:1px;font-size:16px}
+#home #tunePlatform{flex:0 0 141px;width:141px;border-radius:12px 0 0 12px;padding-right:5px;cursor:pointer;text-overflow:ellipsis}
+#home #tuneId{flex:1 1 120px;width:0;min-width:65px;margin-left:-7px;border-radius:0 12px 12px 0}
+#home :is(#tunePlatform,#tuneId):focus{z-index:2;outline:1px solid #ffbb77}
+#home #tuneId::placeholder{color:#95a5bd;opacity:1}
+#home #tuneWatch{color:#21160b;background:linear-gradient(104deg,#ffc47d,#ffa45f);font-size:17px;font-weight:800;min-height:50px;padding-inline:29px;border-radius:12px;box-shadow:inset 0 1px 2px #ffdfbc9c,0 5px 14px #fe964023;gap:8px;margin-left:4px}
+#home #tuneWatch:hover{background:#ffca8d}
+#home #tuneCast{font-size:16px;min-height:50px;padding-inline:21px;border-radius:12px;border:1px solid #dfe8fb42;background:#f1f6ff0c;margin-left:4px}
+#home #tuneCast:hover{background:#f1f6ff1d}
+#tuneIdError{position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);padding:11px 16px;border-radius:12px;color:#ffdfbc;border:1px solid #ffc38945;background:#181b27fa;z-index:5;max-width:95%;width:max-content;box-shadow:0 8px 20px #02081280;font-size:14px}
+#home #tuneShortcuts{display:flex;align-items:center;gap:1px}
+#home #tuneShortcuts button{min-height:36px;padding:0 11px;font-size:14px;color:#c1ccdf;letter-spacing:.02em;min-width:0;font-weight:520}
+#home #tuneShortcuts button[aria-pressed=true]{color:#ffc388;background:#ffa76514;font-weight:680}
+#home #tuneShortcuts button:hover{background:#ffffff12;color:#fff}
+#home .lobby-sources,#home .lobby-enter{display:flex;align-items:center;border:none;gap:3px;padding:0;grid-column:auto}
+#home .lobby-sources{padding-left:14px;border-left:1px solid #ffffff17;flex-direction:row-reverse}
+#home .lobby-enter{justify-content:flex-end}
+#home .landing-control :is(.lobby-sources,.lobby-enter) button{padding:0 10px;min-height:37px;margin:0;display:inline-flex;flex-direction:row;align-items:center;gap:6px;border-radius:10px;font-size:14px;font-weight:560;color:#e3edfc;width:auto;letter-spacing:0;flex:none}
+#home #liveStart{color:#fff}
+#home .landing-control :is(#sitStart,#friendsStart){background:none;border:0;box-shadow:none}
+#home .landing-control #friendsStart{color:#ffd09e;background:#ffb26812}
+#home .landing-control :is(.lobby-sources,.lobby-enter) button:hover{background:#f1f6ff1f}
+#home .landing-control :is(.lobby-sources,.lobby-enter) .ui-icon{width:17px;height:17px}
+#startLive.retune :is(.home-tabs,#directWatch),#startLive:has([data-tab=guest].active) #liveChannels{display:none!important}
+#startLive #liveChannels h3{font-size:14px;color:#e3edf9;margin:18px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+#startLive #liveChannels p{margin:14px 0 7px;color:#a6b7ce;font-size:13px}
+#startLive .live-stations,#startLive .live-links{display:flex;flex-wrap:wrap;gap:6px}
+#startLive .live-stations button{padding:0 9px;min-height:36px;font-size:13px;flex:auto}
+#startLive .live-links a{color:#ffca94;text-decoration:none;padding:6px 8px 6px 0;font-size:13px;line-height:1.4}
+#startLive .live-links a:hover{text-decoration:underline}
+#startLive label:has(input){margin-top:0}
+#startLive :is(.primary,#directWatch){border-radius:11px}
+#personalSources #roomLive{background:#ffa7651f;color:#ffc585;border-color:#f8b06466}
+#personalSources #roomLive:only-of-type{grid-column:1/-1}
+html[data-edition=local] #startLive .home-panel{padding-top:0}
+@media(max-width:960px){
+ #home .landing{width:min(822px,calc(100% - 30px))}
+ #home .landing-control{padding:12px 13px 8px;gap:8px}
+ #home #tuneShortcuts button{padding:0 7px;font-size:13px}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) button{padding:0 7px;gap:4px;font-size:13px}
+ #home .lobby-sources{padding-left:7px}
+ #home .tune-signal{font-size:14px;padding-right:9px}
+ #home #tuneWatch{padding:0 17px}
+ #home #tuneCast{padding:0 14px}
+}
+@media(max-width:790px){
+ #home .landing-control{grid-template-columns:minmax(0,1fr) auto auto}
+ #home .tune-signal{display:none}
+ #home #tunePlatform{flex-basis:112px;width:112px;padding-inline:9px 2px;font-size:15px}
+ #home #tuneId{font-size:15px;padding-inline:11px}
+ #home #tuneShortcuts button{padding:0 6px}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) .ui-icon{display:none}
+ #home #tuneWatch,#home #tuneCast{font-size:15px;min-height:44px;gap:5px;margin-left:0}
+ #home :is(#tunePlatform,#tuneId){min-height:44px}
+ #home #standThemes .hall-label{margin-right:2px;font-size:12px}
+}
+@media(max-width:650px) and (min-height:481px){
+ #home .landing{width:min(510px,calc(100% - 20px));bottom:calc(10px + var(--safe-bottom));gap:8px}
+ #home .landing-control{grid-template-columns:1fr auto;gap:6px;padding:10px 11px 7px;border-radius:18px}
+ #home #tuneShortcuts{grid-row:1;grid-column:1/-1;justify-content:space-between;gap:0}
+ #home #tuneShortcuts button{flex:auto;font-size:13px;min-height:32px;padding-inline:6px;border-radius:9px}
+ #home #tuneForm{grid-row:2;display:grid;grid-template-columns:minmax(100px,38%) 1fr;gap:7px}
+ #home #tuneForm :is(#tuneWatch,#tuneCast){border-radius:10px;min-height:43px;font-size:15px;padding:0 9px;gap:7px}
+ #home #tunePlatform{width:100%;font-size:14px;padding-left:8px}
+ #home #tuneId{width:calc(100% + 7px);font-size:16px;min-width:0;padding:0 9px}
+ #home #tuneId::placeholder{font-size:13px}
+ #home #tuneWatch{grid-column:2;grid-row:2}
+ #home #tuneCast{grid-column:1;grid-row:2}
+ #home :is(.lobby-sources,.lobby-enter){border:none;gap:1px;padding:0}
+ #home .lobby-sources{justify-content:flex-end}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) button{font-size:13px;padding:0 7px;min-height:35px;gap:4px}
+ #home #landingOptions{gap:3px}
+ #home #heroAudience{margin-right:0;font-size:11px;padding:6px}
+ #home #standThemes .hall-label{padding-left:4px}
+}
+@media(max-width:375px){
+ #home .landing-control{padding-inline:8px;gap:5px}
+ #home #tuneShortcuts button{font-size:12px;padding-inline:4px}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) button{font-size:12px;padding:0 5px}
+ #home #tuneId::placeholder{font-size:12px}
+ #home #heroAudience{font-size:0;padding:5px;gap:0}
+ #home #standThemes button{padding-inline:4px}
+}
+@media(max-height:480px){
+ #home .landing{bottom:calc(5px + var(--safe-bottom));width:min(820px,calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 20px));gap:4px}
+ #home .landing-control{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 7px;padding:6px 9px 4px;border-radius:14px}
+ #home #tuneForm{flex:1 0 100%;width:100%;gap:5px}
+ #home :is(#tunePlatform,#tuneId){min-height:35px;font-size:13px}
+ #home #tuneId{margin-left:-6px}
+ #home #tunePlatform{flex-basis:91px;width:91px}
+ #home #tuneForm :is(#tuneWatch,#tuneCast){min-height:35px;padding-inline:11px;font-size:13px;border-radius:8px}
+ #home .tune-signal{display:none}
+ #home #tuneShortcuts button{font-size:12px;min-height:30px;padding-inline:6px}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) button{font-size:12px;min-height:30px;padding-inline:6px}
+ #home #tuneShortcuts{flex:1}
+ #home #landingOptions .virtual-toggle{min-height:32px!important}
+ #home #standThemes .hall-label{display:none}
+}
+@media(max-height:480px) and (max-width:678px){
+ #home #tuneShortcuts{display:none}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) .ui-icon{width:15px;height:15px;display:inline-block}
+ #home .lobby-sources{border:none;padding:0}
+ #home #tuneForm .ui-icon{display:none}
+ #home #tuneId::placeholder{font-size:12px}
+}
+@media(max-width:420px) and (max-height:480px){
+ #home #tuneForm :is(#tuneWatch,#tuneCast){padding-inline:6px;font-size:12px}
+ #home #tunePlatform{flex-basis:77px;width:77px;font-size:12px}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) .ui-icon{display:none}
+ #home .landing-control :is(.lobby-sources,.lobby-enter) button{padding:0 4px}
+}
+#home .landing-control #sitStart{color:#c2d1e7}
+#home .landing-control #sitStart:hover{color:#fff}
+
+#home .lobby-switches{display:flex;align-items:center;gap:8px;pointer-events:auto}
+#home #landingOptions #heroToggle{width:37px;min-width:37px;height:37px;min-height:37px;background:var(--glass);border-color:var(--line);place-items:center;pointer-events:auto}
+#home #landingOptions #heroToggle:hover{background:#24334d}
+#home #landingOptions #heroToggle svg{width:16px;height:16px}
+@media(max-width:484px){
+ #home .lobby-switches{gap:4px}
+ #home #landingOptions #heroToggle{width:34px;min-width:34px;height:34px;min-height:34px}
+ #home #landingOptions .virtual-toggle{font-size:12px;gap:5px;padding-inline:7px}
+ #home #heroAudience{font-size:0;gap:0;padding:5px}
+}
+@media(max-width:361px){
+ #home #landingOptions .virtual-toggle{font-size:0;gap:0;padding-inline:9px}
+ #home #landingOptions .seat-selector{gap:3px}
+}
+@media(max-height:480px){#home #landingOptions #heroToggle{min-height:32px;height:32px;min-width:32px;width:32px}}
+
+
+#startLive #liveChannels .station-heading{margin:16px 0 8px;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+#startLive #liveChannels .station-heading h3{border:0;margin:0;padding:0}
+#startLive #pinStation{background:transparent;border:0;color:#ffbf82;font-size:13px;padding:0 2px;min-height:34px}
+#startLive #pinStation:disabled{opacity:1;color:#9dafc7}
+#startLive #pinStation:not(:disabled):hover{color:#ffe6af}
+#startLive #pinFeedback{display:block;font-size:12px;color:#bcdace;padding-bottom:8px;overflow-wrap:anywhere}
+#startLive #pinFeedback[hidden]{display:none}
+#savedStations{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 9px}
+#savedStations>div{display:flex;border:1px solid #ffc58242;background:#ffb77113;border-radius:10px;max-width:100%;min-width:0}
+#startLive #savedStations button{font-size:13px;color:#ffd7ac;border:none;padding:0 10px;min-height:35px;background:none}
+#startLive #savedStations button:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#startLive #savedStations .station-remove{font-size:18px;border-left:1px solid #ffc58229;border-radius:0 9px 9px 0;flex:none;min-width:35px}
+#startLive #savedStations button:hover{background:#ffc5821f}
+
+
+#switchScope:not([hidden]){color:#ffc98c;font-size:13px;line-height:1.55}
+#startLive #classicPicker{margin-top:12px;border-top:1px solid var(--line);padding-top:7px}
+#classicPicker summary{color:#e3edf9;font:650 14px/1.45 system-ui;cursor:pointer;padding:7px 0;list-style:none;display:flex;gap:8px;align-items:center}
+#classicPicker summary::-webkit-details-marker{display:none}
+#classicPicker summary span{flex:none}
+#classicPicker summary small{font-size:12px;font-weight:500;margin-left:auto;color:var(--dim);text-align:right}
+#classicPicker summary::after{content:"⌄";color:var(--mint);transform:translateY(-2px);font:16px system-ui}
+#classicPicker[open] summary::after{transform:rotate(180deg) translateY(-2px)}
+#classicTypes,#classicList{display:grid;gap:6px;margin:8px 0;grid-template-columns:repeat(4,minmax(0,1fr))}
+#startLive #classicTypes button{font-size:13px;min-height:35px;padding:0}
+#startLive #classicTypes [aria-pressed=true]{color:#ffce97;border-color:#ffba8275;background:#ffba8217}
+#classicList{grid-template-columns:repeat(2,minmax(0,1fr))}
+#startLive #classicList button{display:grid;gap:4px;justify-content:start;line-height:1.4;padding:10px 11px;min-height:62px;white-space:normal;font-size:13px;text-align:left;align-content:center}
+#startLive #classicList button:hover{border-color:#ffba82}
+#classicList small,#classicPicker>small{color:#aebed1;font-size:12px;line-height:1.5}
+@media(max-width:422px){#classicList{grid-template-columns:1fr}#startLive #classicList button{padding:7px 10px;gap:2px;min-height:54px}}
+@media(max-width:350px){#classicPicker summary small{display:none}#classicPicker summary::after{margin-left:auto}}
+

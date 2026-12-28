@@ -1,0 +1,318 @@
+[
+  {
+    "browser": "159.0.8154.113",
+    "playbackStart": "2026-12-28T05:29:04+00:00",
+    "playbackEnd": "2026-12-28T05:59:04+00:00",
+    "wallSeconds": 1800.06,
+    "samples": 121,
+    "actions": [
+      {
+        "actor": "touch",
+        "seat": "B06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "replyClearancePx": 9,
+        "elapsed": 3.0
+      },
+      {
+        "actor": "guest",
+        "seat": "B03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 153.0
+      },
+      {
+        "actor": "touch",
+        "seat": "C06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 303.0
+      },
+      {
+        "actor": "guest",
+        "seat": "C03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 453.0
+      },
+      {
+        "actor": "touch",
+        "seat": "B06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 603.0
+      },
+      {
+        "actor": "guest",
+        "seat": "B03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 753.0
+      },
+      {
+        "actor": "touch",
+        "seat": "C06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 903.0
+      },
+      {
+        "actor": "guest",
+        "seat": "C03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 1053.0
+      },
+      {
+        "actor": "touch",
+        "seat": "B06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 1203.0
+      },
+      {
+        "actor": "guest",
+        "seat": "B03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 1353.0
+      },
+      {
+        "actor": "touch",
+        "seat": "C06",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 1503.0
+      },
+      {
+        "actor": "guest",
+        "seat": "C03",
+        "highFive": true,
+        "dimAndWake": true,
+        "focusAndBack": true,
+        "elapsed": 1653.0
+      }
+    ],
+    "summary": {
+      "host": {
+        "elapsed": 1800.028,
+        "mediaSeconds": 1795.955,
+        "loops": 81,
+        "frames": 53879,
+        "dropped": 0,
+        "displayedFrames": 53879,
+        "dropPercent": 0.0,
+        "visibleRate": 29.932,
+        "visibleSamples": 121,
+        "samples": 121,
+        "maxGapMs": 283,
+        "events": {
+          "seeking": 81,
+          "waiting": 81,
+          "playing": 81
+        },
+        "network": {
+          "streams": 1,
+          "closed": 0,
+          "room": 36,
+          "pulse": 120,
+          "playback": 410,
+          "httpErrors": []
+        },
+        "seats": [
+          "E04"
+        ],
+        "heapMiBAfterGC": {
+          "first": 21.51,
+          "last": 22.3,
+          "peak": 22.3,
+          "delta": 0.79
+        },
+        "nodesAfterGC": {
+          "first": 5478,
+          "last": 5498,
+          "peak": 5502,
+          "delta": 20
+        },
+        "listenersAfterGC": {
+          "first": 737,
+          "last": 737,
+          "peak": 737,
+          "delta": 0
+        },
+        "heapMiBPeak": 23.7,
+        "contextLosses": 0
+      },
+      "touch": {
+        "elapsed": 1800.041,
+        "mediaSeconds": 1795.993,
+        "loops": 81,
+        "frames": 53881,
+        "dropped": 0,
+        "displayedFrames": 53881,
+        "dropPercent": 0.0,
+        "visibleRate": 29.933,
+        "visibleSamples": 121,
+        "samples": 121,
+        "maxGapMs": 281,
+        "events": {
+          "seeking": 81,
+          "waiting": 81,
+          "playing": 81
+        },
+        "network": {
+          "streams": 1,
+          "closed": 0,
+          "room": 32,
+          "pulse": 120,
+          "playback": 409,
+          "httpErrors": []
+        },
+        "seats": [
+          "B06",
+          "C06",
+          "E03"
+        ],
+        "heapMiBAfterGC": {
+          "first": 21.56,
+          "last": 22.38,
+          "peak": 22.38,
+          "delta": 0.82
+        },
+        "nodesAfterGC": {
+          "first": 5478,
+          "last": 5575,
+          "peak": 5577,
+          "delta": 97
+        },
+        "listenersAfterGC": {
+          "first": 737,
+          "last": 755,
+          "peak": 755,
+          "delta": 18
+        },
+        "heapMiBPeak": 23.76,
+        "contextLosses": 0
+      },
+      "guest": {
+        "elapsed": 1800.054,
+        "mediaSeconds": 1796.007,
+        "loops": 81,
+        "frames": 53882,
+        "dropped": 0,
+        "displayedFrames": 53882,
+        "dropPercent": 0.0,
+        "visibleRate": 29.934,
+        "visibleSamples": 121,
+        "samples": 121,
+        "maxGapMs": 279,
+        "events": {
+          "seeking": 81,
+          "waiting": 81,
+          "playing": 81
+        },
+        "network": {
+          "streams": 1,
+          "closed": 0,
+          "room": 28,
+          "pulse": 120,
+          "playback": 409,
+          "httpErrors": []
+        },
+        "seats": [
+          "B03",
+          "C03",
+          "E05"
+        ],
+        "heapMiBAfterGC": {
+          "first": 21.37,
+          "last": 22.34,
+          "peak": 22.34,
+          "delta": 0.97
+        },
+        "nodesAfterGC": {
+          "first": 5479,
+          "last": 5575,
+          "peak": 5575,
+          "delta": 96
+        },
+        "listenersAfterGC": {
+          "first": 737,
+          "last": 755,
+          "peak": 755,
+          "delta": 18
+        },
+        "heapMiBPeak": 23.04,
+        "contextLosses": 0
+      }
+    },
+    "release": {
+      "host": {
+        "network": {
+          "streams": 1,
+          "closed": 1,
+          "room": 37,
+          "pulse": 120,
+          "playback": 410,
+          "httpErrors": []
+        },
+        "oldRoomFrames": 0,
+        "errors": [],
+        "blocked": [],
+        "oldVideoRemoved": true
+      },
+      "touch": {
+        "network": {
+          "streams": 1,
+          "closed": 1,
+          "room": 32,
+          "pulse": 120,
+          "playback": 409,
+          "httpErrors": []
+        },
+        "oldRoomFrames": 0,
+        "errors": [],
+        "blocked": [],
+        "oldVideoRemoved": true
+      },
+      "guest": {
+        "network": {
+          "streams": 1,
+          "closed": 1,
+          "room": 29,
+          "pulse": 120,
+          "playback": 409,
+          "httpErrors": []
+        },
+        "oldRoomFrames": 0,
+        "errors": [],
+        "blocked": [],
+        "oldVideoRemoved": true
+      },
+      "activeContexts": 0
+    },
+    "ok": true,
+    "timing": {
+      "maxClockDifferenceMs": 63,
+      "medianClockDifferenceMs": 7
+    },
+    "runtimeRssMiB": {
+      "firstFifthMedian": 60.92,
+      "lastFifthMedian": 31.23,
+      "peak": 96.17
+    },
+    "source": "解压 Mac 应用内置 Node 与站点",
+    "identicalRuntimeFiles": 340
+  }
+]

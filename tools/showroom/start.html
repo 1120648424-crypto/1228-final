@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'">
+<title>从这里开始 · 看台 GRANDSTAND</title>
+<link rel="icon" type="image/svg+xml" href="预览/stand.svg">
+<style>
+:root{--base:#090e17;--ink:#f7f6f2;--honey:#ffb472;--muted:#acb9cb;--line:#ffffff21;--wide:min(1450px,89vw);--shape:13px;--logo:"Avenir Next",Avenir,system-ui,sans-serif;--text:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--base);color:var(--ink);font-family:var(--text);scroll-behavior:smooth;scroll-padding-top:25px}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p,ol,dl,dd{margin:0}
+body{overflow-wrap:anywhere}
+a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font:inherit;border:none;background:none;cursor:pointer;padding:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid var(--honey);outline-offset:4px}
+a:hover,button:hover{color:var(--honey)}
+button,summary,a{transition:color .18s,background-color .18s}
+img,video{max-width:100%;height:auto;display:block}
+svg{width:22px;height:22px;flex:none;display:inline-block;vertical-align:middle}
+.bounded{width:var(--wide);margin-inline:auto}
+nav,.lockup,.wordmark,.actions,.primary,.trailer,.top,.panels,.thumbs,.foot,.choose{display:flex;align-items:center}
+nav{justify-content:space-between;height:88px;position:relative;z-index:1}
+.wordmark{font-size:25px;letter-spacing:.08em;font-weight:800;gap:10px;white-space:nowrap}
+.wordmark svg{width:37px;height:34px;color:var(--honey)}
+.lockup small{font:700 11px var(--logo);letter-spacing:.225em;border-left:1px solid #ffffff49;margin-left:15px;padding-left:14px;color:#d6ddeb}
+nav .links{display:flex;align-items:center;gap:clamp(24px,3.6vw,65px);font-size:15px;letter-spacing:.035em;color:#d1d9e4}
+nav .links a{padding:10px 0}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(165deg,#0f1929 0%,var(--base) 55%);border-bottom:1px solid var(--line)}
+.panorama{position:absolute;right:0;bottom:0;top:62px;z-index:-1;width:78%;margin:0;pointer-events:none;isolation:isolate}
+.panorama img{height:100%;width:100%;object-fit:cover;object-position:50% 50%}
+.panorama:after{content:"";position:absolute;inset:-1px;background:linear-gradient(90deg,#0c1421 0%,#0a101bed 10%,#0a101b4f 30%,transparent 56%),linear-gradient(180deg,#0b121e 0%,#0b121e30 12%,transparent 26%,transparent 62%,#090e17 99%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(to right,#0c1421 0,#0c1421 23%,#0c1421d9 30%,transparent 49%),linear-gradient(0deg,var(--base),transparent 14%),linear-gradient(180deg,#0c1421,transparent 26%)}
+.lead{min-height:clamp(530px,calc(37vw + 30px),735px);padding-block:clamp(43px,5.5vw,102px) 68px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:700 11px/1.45 var(--logo);letter-spacing:.2em;color:var(--honey)}
+.eyebrow:before{content:"";height:1px;width:33px;background:currentColor}
+h1{font-size:clamp(68px,6.15vw,114px);letter-spacing:-.045em;font-weight:850;line-height:1.12;margin:22px 0 25px}
+h1 em{font-style:normal;color:var(--honey)}
+.intro{max-width:390px;width:36vw;font-size:clamp(16px,1.23vw,20px);line-height:1.95;color:#d2ddec;text-wrap:balance}
+.actions{gap:16px;margin-top:35px;flex-wrap:wrap}
+.primary,.trailer{border-radius:var(--shape);justify-content:center;gap:11px;padding:0 23px;min-height:55px;letter-spacing:.01em;font-size:16px;font-weight:650}
+.primary{color:#1c150e;background:linear-gradient(107deg,#ffca85,#ff9e5f);box-shadow:0 3px 22px #f6953c20}
+.primary:hover{color:#23170c;background:#ffd29a}
+.primary svg{width:18px;height:18px;stroke-width:2.5}
+.trailer{background:#101928bf;backdrop-filter:blur(16px);border:1px solid #ffffff33}
+.trailer small{font:600 12px var(--logo);color:#bbcadb;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.trailer svg{color:var(--honey);width:20px}
+.mini{font-size:14px;line-height:1.8;color:#a6b3c6}
+.lead .mini{margin-top:20px}
+.mini a{color:#f6c28c;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#f6c28c80}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:27px;color:#a0b0c6;font-size:13px}
+.strip .lines{display:flex;gap:3px;align-items:center}
+.lines i{display:block;height:11px;background:#9facc14a;width:2px}
+.lines i:nth-child(3n){height:18px}
+.lines i:nth-child(4n){background:#ffbb7b}
+.strip b{color:#c3d0de;font:600 11px var(--logo);letter-spacing:.16em}
+.strip .right{font-family:var(--logo);font-size:11px;letter-spacing:.17em;text-transform:uppercase}
+.strip .rule{height:1px;background:linear-gradient(90deg,var(--line),#ffffff12);flex:auto}
+section{padding:clamp(65px,7.4vw,122px) 0}
+h2{font-size:clamp(32px,3.3vw,58px);line-height:1.32;letter-spacing:-.035em;margin:12px 0 0;font-weight:780;text-wrap:balance}
+h3{font-size:22px;line-height:1.52;letter-spacing:.01em}
+.top{justify-content:space-between;gap:24px;align-items:flex-end}
+.choose{gap:4px;border-radius:14px;background:#111a29;border:1px solid var(--line);padding:5px}
+.choose button{font-size:15px;min-height:44px;padding:0 19px;border-radius:10px;color:#b1bed0}
+.choose button[aria-pressed=true]{background:#33291f;color:#ffc386;box-shadow:inset 0 0 0 1px #ffbe6f43}
+.choose button:hover{color:#ffe1b7}
+.panels{margin-top:39px;gap:clamp(36px,5.3vw,95px)}
+.showcase{width:65%;flex-shrink:0;position:relative;border-radius:18px;overflow:hidden;background:#060b13;aspect-ratio:8/5;border:1px solid #ffffff20;box-shadow:0 18px 75px #0004}
+.showcase img{width:100%;height:100%;object-fit:cover}
+.details{display:flex;align-items:flex-start;flex-direction:column;gap:19px;flex:auto}
+.details h3{font-size:clamp(24px,2vw,37px);letter-spacing:-.025em;line-height:1.35}
+.details p,.steps p,.help p{font-size:16px;line-height:1.95;color:var(--muted)}
+.prefix{font:650 12px var(--logo);color:var(--honey);letter-spacing:.16em;line-height:1.75}
+.thumbs{gap:12px;margin-top:10px;justify-content:flex-start;width:100%}
+.thumbs button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;line-height:1.6;color:var(--muted)}
+.thumbs img{border-radius:8px;opacity:.7;border:2px solid transparent;aspect-ratio:8/5;object-fit:cover}
+.thumbs button[aria-pressed=true]{color:var(--ink)}
+.thumbs button[aria-pressed=true] img,.thumbs button:hover img{border-color:var(--honey);opacity:1}
+[hidden]{display:none!important}
+.wideband{background:linear-gradient(127deg,#101b2c 10%,#101621 80%);border-block:1px solid var(--line);overflow:hidden}
+.together{display:grid;grid-template-columns:minmax(0,1fr) 41%;align-items:center;gap:8%;position:relative}
+.steps{margin-top:34px;padding:0;list-style:none;counter-reset:line}
+.steps li{counter-increment:line;padding:23px 0 25px 61px;border-top:1px solid var(--line);position:relative}
+.steps li:before{content:"0"counter(line);font:600 15px var(--logo);position:absolute;left:0;top:31px;color:#f8bd84;letter-spacing:.07em}
+.steps p{margin-top:5px;text-wrap:pretty}
+.steps strong,.help strong{color:#e4e9f1;font-weight:600}
+.steps a{color:var(--honey);display:inline-flex;gap:4px;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.steps a svg{width:16px}
+.phone{position:relative;display:grid;justify-items:center}
+.phone:before{position:absolute;content:"";inset:7% -38%;background:radial-gradient(ellipse at center,#21426566,transparent 68%);pointer-events:none}
+.phone>figure{width:min(60%,326px);z-index:1;transform:rotate(4deg) translateX(9%);position:relative;overflow:hidden;border-radius:29px;border:6px solid #354258;box-shadow:0 0 0 2px #060913,0 24px 65px #03060c89}
+.phone .ticket{position:absolute;z-index:2;width:80%;bottom:10%;left:-14%;transform:rotate(-7deg);filter:drop-shadow(0 12px 24px #04091285);border-radius:18px}
+.help{display:grid;grid-template-columns:1fr 1.25fr;gap:10%}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:32px;max-width:450px}
+.keys div{display:flex;align-items:center;gap:13px}
+kbd{border:1px solid #ffffff2c;background:#131d2c;border-bottom-width:3px;border-radius:7px;min-width:40px;display:inline-flex;padding:0 9px;height:35px;justify-content:center;align-items:center;font:600 14px var(--logo);color:#ffc994}
+.keys span{color:#cbd5e4;font-size:15px}
+.key-sheet{display:inline-flex;align-items:center;gap:9px;min-height:44px;margin-top:16px;color:var(--honey);font-size:15px;font-weight:650}
+.key-sheet:hover{text-decoration:underline;text-underline-offset:4px}.key-sheet small{color:#a7b5c7;font:600 12px var(--logo)}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{padding:21px 0;list-style:none;display:flex;gap:12px;justify-content:space-between;align-items:center;font-size:18px;font-weight:650;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:400 24px/1 var(--logo);color:var(--honey)}
+details[open]>summary:after{content:"−"}
+.help p{padding:0 30px 23px 0}
+.foot{justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+.foot a:not(.primary){padding:11px 0}
+.foot .primary{min-height:46px;font-size:15px}
+.foot strong{color:var(--ink);font-size:17px}
+dialog{margin:auto;width:min(1220px,94vw,calc((100dvh - 174px) * 16 / 9));background:#0d1522;border:1px solid #ffffff38;padding:0;border-radius:17px;overflow:auto;color:inherit;box-shadow:0 30px 120px #000c;max-height:93dvh}
+dialog::backdrop{background:#02050bd9;backdrop-filter:blur(12px)}
+body:has(dialog[open]){overflow:hidden}
+.clipHead,.chapters{display:flex;align-items:center;gap:16px}
+.clipHead{justify-content:space-between;height:62px;padding:0 12px 0 22px;font-size:16px;font-weight:660}
+.clipHead button{font-size:28px;line-height:1;min-width:44px;min-height:44px;border-radius:12px;color:#ccd5e2}
+.clipHead button:hover{background:#ffffff19}
+#tour{display:block;width:100%;background:black;aspect-ratio:16/9}
+.chapters{gap:4px;padding:10px;flex-wrap:wrap;justify-content:center}
+.chapters button{padding:0 15px;border-radius:8px;color:#bfcadc;min-height:40px;font-size:14px}
+.chapters button[aria-current=true]{background:#f4b57318;color:var(--honey)}
+#noVideo{padding:20px;text-align:center;color:#ffdaa3}
+@media(min-width:1780px){.panorama{width:72%}.lead{min-height:42vw}}
+@media(max-width:1080px){
+  .panorama{width:80%;right:-7%}.panorama:after{background:linear-gradient(90deg,#0c1421 3%,transparent 46%),linear-gradient(180deg,#0c1421 1%,transparent 18%,transparent 68%,#090e17 98%)}
+  .lead{min-height:510px}.intro{width:40vw;font-size:16px}.primary,.trailer{padding-inline:18px;min-height:51px;font-size:15px}.actions{gap:12px}
+  .panels{gap:35px}.showcase{width:59%}.details p,.help p,.steps p{font-size:15px}.top{gap:18px}.choose button{padding:0 14px;font-size:14px}
+  .together{grid-template-columns:minmax(0,1fr) 36%;gap:6%}.phone>figure{width:80%}.phone .ticket{width:99%;left:-15%}
+  .steps li{padding-left:48px}.keys{gap:16px 8px}.help{gap:5%}
+}
+@media(max-width:830px){
+  :root{--wide:90vw}.links a:nth-child(3),.strip .lines,.strip .right,.lockup small{display:none}nav{height:70px}
+  .panorama{width:100%;right:0;top:43px;bottom:auto;height:57vw;max-height:470px}
+  .panorama:after{background:linear-gradient(180deg,#0c1421 0%,transparent 18%,transparent 61%,#090e17 98%)}
+  .hero:after{display:none}.hero{background:linear-gradient(180deg,#0c1421 0%,#090e17 53%)}
+  .lead{padding:clamp(201px,42vw,338px) 0 40px;min-height:unset}
+  .lead .eyebrow{font-size:10px;text-shadow:0 1px 5px #02040a}
+  h1{font-size:clamp(42px,8.8vw,69px);margin:15px 0 14px}
+  h1 br{display:none}.intro{width:100%;max-width:520px;text-wrap:wrap;line-height:1.8}
+  .actions{margin-top:25px}.strip{padding-bottom:21px}.strip b{font-size:10px}
+  .sectionIntro{max-width:100%}.top,.panels{align-items:flex-start;flex-direction:column}.panels{gap:22px;margin-top:25px}
+  .showcase{width:100%;border-radius:13px}.choose{width:100%;justify-content:space-between}.choose button{flex:1;padding-inline:4px}
+  .details{gap:11px}.thumbs{max-width:456px}.help{grid-template-columns:1fr;gap:48px}
+  .phone>figure{width:min(95%,290px);border-radius:24px}.phone .ticket{width:115%}
+  .steps li{padding-left:36px}.steps h3{font-size:19px}.steps li:before{top:27px;font-size:13px}
+  dialog{width:95vw}
+}
+@media(max-width:640px){
+  nav .links{gap:20px;font-size:13px}.wordmark{font-size:21px;gap:7px}.wordmark svg{width:30px}
+  .lead .mini{font-size:13px;margin-top:16px}.lead{padding-top:45vw}
+  h1{font-size:clamp(33px,9.8vw,55px);margin-top:12px}.intro{font-size:15px}
+  .together{display:flex;flex-direction:column;gap:32px}.phone{width:80%;max-width:350px}.phone>figure{width:68%;margin-left:12%}.phone .ticket{width:80%;left:-3%;border-radius:10px}
+  .steps{margin-top:27px}.steps li{padding-top:19px;padding-bottom:21px}.steps li:before{top:24px}
+  section{padding:53px 0}.thumbs{gap:8px}#venues button{font-size:12px}
+  .choose button{font-size:13px;min-height:39px}.choose{gap:0;padding:4px}
+  .clipHead{height:53px;font-size:15px}.chapters button{font-size:13px;flex:1 0 22%;padding-inline:3px}
+  .foot{gap:12px;padding-bottom:30px}.foot .primary{width:100%;order:-1}.foot strong{color:var(--muted);font-size:14px}
+  .strip{font-size:12px}.keys span{font-size:14px}.keys div{gap:9px}
+  .actions{width:100%;gap:10px}.actions>*{flex:1 1 0;min-height:50px;padding:0 5px;white-space:nowrap;gap:7px}
+  .help p{padding-right:0}summary{font-size:16px}
+}
+@media(max-width:370px){.trailer small{display:none}.links{gap:12px!important}.choose button{font-size:12px}.strip b{font-size:9px}.keys{grid-template-columns:1fr 1fr}.keys span{font-size:13px}}
+@media(max-height:550px) and (orientation:landscape){
+  dialog{width:100vw;max-width:none;max-height:100dvh;border-radius:0;border:none}
+  #tour{max-height:100dvh;object-fit:contain}
+  .chapters{display:none}.clipHead{position:absolute;right:5px;top:4px;z-index:3;padding:0;height:auto}
+  .clipHead span{display:none}.clipHead button{background:#0d1522cc}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="logo" viewBox="0 0 40 32"><path d="M2 3l6 2v20l-6-3zm8 3 6 2v21l-6-3zm8 3 4-1v23l-4-1zm6-2 6-2v21l-6 3zm8-3 6-2v20l-6 3z" fill="currentColor"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 7.5 17 12l-7 4.5Z" fill="currentColor"/></symbol>
+</svg>
+<header class="hero" id="top">
+ <nav class="bounded" aria-label="导航">
+  <div class="lockup"><span class="wordmark"><svg aria-hidden="true"><use href="#logo"/></svg>看台</span><small>GRANDSTAND</small></div>
+  <div class="links"><a href="#hall">逛看台</a><a href="#together">好友同看</a><a href="#help">观赛指南</a></div>
+ </nav>
+ <div class="panorama"><img src="预览/看台放映厅.png" width="1920" height="1080" alt="看台放映厅的三维场景，座椅沿过道分列，橘猫阿橙坐在最后一排"></div>
+ <div class="lead bounded">
+  <div class="eyebrow">GRANDSTAND &nbsp; / &nbsp; 观赛厅</div>
+  <h1>留个座，<br><em>一起看。</em></h1>
+  <p class="intro">贴上直播链接，挑个喜欢的座位。从虎牙、哔哩哔哩到正在看的网页，和朋友一起看大屏。</p>
+  <div class="actions">
+   <a class="primary" href="看台.html">打开直播大厅 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+   <button class="trailer" id="playClip" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>实机演示 <small>00:36</small></button>
+  </div>
+  <p class="mini">也能投屏和播放本地视频。<a href="#together">和朋友一起看</a></p>
+ </div>
+ <div class="strip bounded"><span class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>GRANDSTAND &nbsp; 01</b><span class="rule"></span><span>直播 · 投屏 · 同看</span><span class="right">6 / 16 Seats</span></div>
+</header>
+<main>
+ <section class="bounded" id="hall" aria-labelledby="enterTitle">
+   <div class="top"><div class="sectionIntro">
+     <span class="eyebrow">01 &nbsp; THE HALL</span>
+     <h2 id="enterTitle">今晚，坐哪儿看？</h2>
+   </div><div class="choose" role="group" aria-label="看台体验">
+     <button aria-pressed="true" data-step="0">选台入座</button>
+     <button aria-pressed="false" data-step="1">同排互动</button>
+     <button aria-pressed="false" data-step="2">暗场观赛</button>
+     <button aria-pressed="false" data-step="3">我的看台</button>
+   </div></div>
+   <div class="panels">
+     <figure class="showcase"><img id="shot" src="预览/lobby.jpg" width="1600" height="1000" alt="电竞厅实机大厅"></figure>
+     <div class="details" aria-live="polite" aria-atomic="true">
+      <span class="prefix" id="sceneNo">01 &nbsp; / &nbsp; 04</span>
+      <h3 id="sceneTitle">选好直播，再挑一把椅子</h3>
+      <p id="sceneText">点「进场选台」或按回车，镜头会从大屏拉回看台。贴上直播链接，或在「选台」里找常用频道。等朋友时，点「轮播」看集锦和赛前预告。</p>
+      <div class="thumbs" id="venues" role="group" aria-label="看台布景与选台实机画面">
+       <button data-scene="entry" aria-pressed="false"><img src="预览/entry.jpg" alt="">开场</button>
+       <button data-scene="lobby" aria-pressed="true"><img src="预览/lobby.jpg" alt="">电竞厅</button>
+       <button data-scene="channels" aria-pressed="false"><img src="预览/channels.jpg" alt="">选台</button>
+       <button data-scene="football" aria-pressed="false"><img src="预览/football.jpg" alt="">足球厅</button>
+       <button data-scene="club" aria-pressed="false"><img src="预览/club.jpg" alt="">篮球厅</button>
+      </div>
+      <div class="thumbs" id="reactions" role="group" aria-label="互动实机画面" hidden>
+       <button data-scene="wave" aria-pressed="true"><img src="预览/wave.jpg" alt="">同排欢呼</button>
+       <button data-scene="gags" aria-pressed="false"><img src="预览/gags.jpg" alt="">搞怪动作</button>
+       <button data-scene="gesture" aria-pressed="false"><img src="预览/gesture.jpg" alt="">第一人称</button>
+       <button data-scene="voices" aria-pressed="false"><img src="预览/voices.jpg" alt="">快捷语音</button>
+      </div>
+     </div>
+   </div>
+ </section>
+ <div class="wideband">
+  <section class="bounded together" id="together" aria-labelledby="partyTitle">
+   <div>
+    <span class="eyebrow">02 &nbsp; WATCH TOGETHER</span>
+    <h2 id="partyTitle">把身边的座位留给朋友</h2>
+    <ol class="steps">
+     <li><h3>打开联机版</h3><p>在 Apple 芯片的 Mac 上双击 <strong>看台.app</strong>，保留启动器窗口。支持 macOS 14 及以上版本，开房所需组件已内置。</p><p>也可解压 <a href="看台-联机版.zip" download>看台-联机版.zip</a>，在 Windows 打开 <strong>打开看台.cmd</strong>，在 Mac 打开 <strong>打开看台.command</strong>。需要 Node.js 22 或更新版本。</p></li>
+     <li><h3>邀请朋友入座</h3><p>在大厅点「好友同看 → 创建直播好友房」，选台并创建房间。本机可在另一个窗口打开邀请链接。手机连同一私人 Wi-Fi。Mac 启动器点「开启同网分享」，或在联机版启动窗口输入 <strong>share</strong> 并按提示确认，让朋友扫描网页上的二维码。</p></li>
+     <li><h3>一起看同一个频道</h3><p>房主可以换台，也能把正在播放的标签页投给朋友。想看本地视频时，点「换台 → 同片放映」，每个人选好同一份文件后，由房主控制播放。</p></li>
+    </ol>
+    <p class="mini">同片放映核对大小和时长，文件留在各自的设备上。房主回大厅后，本次同看结束。</p>
+   </div>
+   <div class="phone">
+    <figure><img src="预览/mobile-lobby.jpg" width="780" height="1688" alt="手机竖屏直播大厅，可以选平台、填房号或投屏" loading="lazy"></figure>
+    <img class="ticket" src="预览/ticket.png" width="1440" height="548" alt="南风的 E04 观赛纪念票" loading="lazy">
+   </div>
+  </section>
+ </div>
+ <section class="bounded help" id="help" aria-labelledby="helpTitle">
+  <div><span class="eyebrow">03 &nbsp; QUICK GUIDE</span><h2 id="helpTitle">在看台，几个常用键</h2>
+   <div class="keys">
+    <div><kbd>K</kbd><span>挑座 / 换座</span></div>
+    <div><kbd>V</kbd><span>专注观看</span></div>
+    <div><kbd>L</kbd><span>调暗厅灯</span></div>
+    <div><kbd>T</kbd><span>发送弹幕</span></div>
+    <div><kbd>H</kbd><span>搞怪动作</span></div>
+    <div><kbd>G</kbd><span>热梗与语音</span></div>
+    <div><kbd>空格</kbd><span>欢呼</span></div>
+    <div><kbd>Esc</kbd><span>返回 / 收起</span></div>
+   </div>
+   <a class="key-sheet" href="看台互动按键卡.pdf" target="_blank" rel="noopener">查看搞怪动作与快捷语音按键卡 <small>PDF ↗</small></a>
+  </div>
+  <div>
+   <details open><summary>怎样看直播和投屏？</summary><p>点「进场选台」就能进大厅，开场片随时可以跳过。大厅可选虎牙、哔哩哔哩、抖音、斗鱼和央视，或直接贴直播链接。抖音、斗鱼和央视从官方页播放后投屏。其他网页也能投到大屏。桌面 Chrome 或 Edge 可选择播放中的标签页并勾选声音。登录和实际播放以平台为准。</p></details>
+   <details><summary>怎么听开场片，或再看一遍？</summary><p>点开场右上角的「开启声音」，就能听见鼓点和看台的欢呼。进大厅时声音会淡出。点大厅的「更多 → 重看开场」可以再看一遍，填好的频道会保留。</p></details>
+   <details><summary>想看集锦和接下来的比赛预告？</summary>
+    <p>点大厅的「轮播」，选「全部」可轮流看 15 条官方集锦，也能只选 NBA、足球或电竞。点片名在大屏试看，点「入座看」播放完整集锦。</p>
+    <p>联网时打开「插播赛前预告」，有近期赛程时，大屏会在集锦间穿插对阵和开赛倒计时。也可以点「赛前预告」挑一场。赛事方发布的短片会标明「官方预告」，「看台预告」用实时赛程配上实拍镜头。</p>
+    <p>离线时可选「本地混剪 · 1080p」或「江畔夜景」。开始看直播或投屏后，大屏会自动切到你的节目。</p>
+   </details>
+   <details><summary>怎么发快捷语音，和朋友一起搞怪？</summary><p>点底栏的语音或按 Z、X、C、N，默认依次发送「康神开播啦」「真的假的」「黑子说话！」「我是冠军他是什么」。按 G 选热梗，按 M 录音。按 0 以下犯上，1 抽烟，7 吐槟榔。点「搞怪」或按 H 能放屁、尬舞、扔道具，也能调整顺序。</p></details>
+   <details><summary>如何播放自己的视频和字幕？</summary><p>点「本地视频」选择文件，建议使用 H.264 编码的 MP4。再次选择同一文件时可接上次进度。打开「换台 → 本机字幕」可加载纯文字 SRT 或 WebVTT，提前或延后字幕只影响自己。</p></details>
+   <details><summary>怎样直接跳到下半场？</summary><p>点进度条上方的时间，或打开「更多 → 跳转和倍速」。输入 45:00 即可跳到第 45 分钟。好友房由房主调节播放位置和速度。</p></details>
+   <details><summary>怎样收藏频道和换台？</summary><p>在「选台」中填好平台和房间号，点「收藏频道」。在「经典回看」能找到 NBA、世界杯、电竞和综合集锦。下次打开即可从收藏进入。入座后点「换台 → 换直播」。联机版还可在「近期赛事」中查看常用频道，本机可主动查询节目单。</p></details>
+   <details><summary>怎么找回座位、进度和书签？</summary><p>使用同一浏览器和同一地址打开看台。点「进入直播」优先回上次的空座，书签收在「我的看台」。清除网站数据、切换地址或不允许保存记录会影响这些功能。</p></details>
+   <details><summary>用联机文件夹，怎样让手机扫码入座？</summary><p>在电脑的启动窗口输入 <strong>share</strong>，选择可信私人网络的序号，核对后输入 <strong>yes</strong>。每步按回车确认。网页邀请框会显示二维码。输入 <strong>stop</strong> 并回车即可结束分享。</p></details>
+   <details><summary>手机为什么连不上好友房？</summary><p>用同网分享显示的地址，127.0.0.1 只在本机有效。同网分享使用 HTTP，仅在可信网络开启，用完记得停止分享。酒店、访客 Wi-Fi 或防火墙可能隔离设备。手机浏览器可能限制麦克风和投屏。</p></details>
+   <details><summary>打开后只有平面画面怎么办？</summary><p>使用支持 WebGL 2 的近期 Chrome、Edge 或 Safari 并开启图形加速。平面模式仍可播放视频和聊天。若 Mac 启动器受系统限制，直接打开同目录的 <a href="看台.html"><strong>看台.html</strong></a> 即可本机观赛。</p></details>
+  </div>
+ </section>
+</main>
+<footer class="bounded foot">
+ <strong>看台 · GRANDSTAND</strong>
+ <a href="观赛指南.md">完整指南</a><a href="THIRD-PARTY-NOTICES.txt">组件许可</a><a href="#top">回到顶部 ↑</a>
+ <a class="primary" href="看台.html">打开直播大厅 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+<dialog id="cinema" aria-labelledby="clipTitle">
+ <div class="clipHead"><span id="clipTitle">看台 · 实机演示</span><button aria-label="关闭演示" id="closeClip" autofocus>×</button></div>
+ <video id="tour" width="1920" height="1080" playsinline controls preload="none" poster="预览/entry.jpg" src="看台实机.mp4" aria-label="36 秒实机演示，含配乐。进场、选台、入座、好友同看、欢呼和保存纪念票">请在文件夹打开看台实机.mp4</video>
+ <div id="noVideo" hidden>浏览器未能打开演示，请用本地播放器打开「看台实机.mp4」。</div>
+ <div class="chapters" role="group" aria-label="跳到指定画面">
+  <button data-time="0">进场</button><button data-time="3">选台</button><button data-time="9.68">入座</button><button data-time="15.23">好友房</button><button data-time="20.26">搞怪</button><button data-time="22.7">欢呼</button><button data-time="25.64">暗场</button><button data-time="30.77">纪念票</button>
+ </div>
+</dialog>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+const scenes=[
+ ['lobby','电竞厅实机大厅',$('#sceneTitle').textContent,$('#sceneText').textContent],
+ ['wave','好友在身边一起欢呼','谁在后排抽烟？','同排有人尬舞，前排飘来一团烟。按 H 打开搞怪动作，按 G 选热梗。按一下 X，朋友就能听见那句「真的假的」。'],
+ ['lights','调暗厅灯后的足球回放','灯暗下来，画面留在眼前','点月亮或按 L，球迷和座位都还在，四周的灯光慢慢暗下来。移动鼠标或轻触屏幕，播放工具就会回来。按 V 可以铺满整个窗口。'],
+ ['ticket','我的看台和纪念票','在票根上，记住这一场','播放时点书签记下精彩时刻。在「我的看台」里，从那一刻的前两秒开始回看，还能保存带昵称、时间和座号的观赛纪念票。']
+]
+function displayShot(key,description){
+ $('#shot').src='预览/'+key+'.jpg'
+ $('#shot').alt=description
+}
+for(const b of all('[data-step]'))b.onclick=()=>{
+ const n=Number(b.dataset.step)
+ const [key,alt,title,copy]=scenes[n]
+ for(const other of all('[data-step]'))other.setAttribute('aria-pressed',String(b===other))
+ $('#sceneNo').textContent='0'+(n+1)+'  /  04'
+ $('#sceneTitle').textContent=title
+ $('#sceneText').textContent=copy
+ $('#venues').hidden=n!==0
+ $('#reactions').hidden=n!==1
+ if(n===0||n===1)$(n===0?'#venues [aria-pressed=true]':'#reactions [aria-pressed=true]').click()
+ else displayShot(key,alt)
+}
+for(const b of all('[data-scene]'))b.onclick=()=>{
+ for(const other of b.parentElement.querySelectorAll('[data-scene]'))other.setAttribute('aria-pressed',String(b===other))
+ displayShot(b.dataset.scene,b.textContent+'实机画面')
+}
+const cinema=$('#cinema'),film=$('#tour')
+function play(){
+ film.play().catch(()=>{if(film.error)$('#noVideo').hidden=false})
+}
+$('#playClip').onclick=()=>{cinema.showModal();if(film.ended)film.currentTime=0;play()}
+$('#closeClip').onclick=()=>cinema.close()
+cinema.onclose=()=>{film.pause();$('#playClip').focus({preventScroll:true})}
+cinema.onclick=e=>{
+ if(e.target!==cinema)return
+ const bounds=cinema.getBoundingClientRect()
+ if(e.clientX<bounds.left||e.clientX>bounds.right||e.clientY<bounds.top||e.clientY>bounds.bottom)cinema.close()
+}
+film.onerror=()=>{$('#noVideo').hidden=false}
+const markers=all('[data-time]')
+for(const b of markers)b.onclick=()=>{film.currentTime=Number(b.dataset.time);play()}
+film.ontimeupdate=()=>{
+ const selected=markers.filter(b=>Number(b.dataset.time)<=film.currentTime).at(-1)
+ for(const other of markers)other.setAttribute('aria-current',String(selected===other))
+}
+</script>
+</body>
+</html>
+

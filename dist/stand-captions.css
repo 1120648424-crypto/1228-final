@@ -1,0 +1,58 @@
+#standCaptions[hidden],#standCaptions [hidden]{display:none!important}
+#captionOpen[hidden],#watchCaptions[hidden]{display:none!important}
+#standTransport #captionOpen,#watchBar #watchCaptions{justify-content:center;flex:none}
+#standTransport #captionOpen.cc-on,#watchBar #watchCaptions.cc-on{color:#92e8d4}
+:is(#captionOpen,#watchCaptions) span{
+  display:inline-block;border:1.5px solid currentColor;border-radius:4px;
+  padding:1.5px 2.5px;font:800 11px/1.05 system-ui
+}
+#standCaptions{
+  padding:12px 0;margin:-3px 0 13px;
+  border-block:1px solid #ffffff1c;
+  color:var(--ink,#f4f7ff);font-size:14px;
+}
+#captionHead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#captionHeading{display:inline-flex;align-items:center;gap:7px;font-size:14px}
+#captionHeading::before{
+  content:"CC";border:1.5px solid currentColor;border-radius:4px;
+  padding:1px 3px;font:800 11px/1.05 system-ui;color:var(--accent,#ffbb77)
+}
+#standCaptions small{display:block;margin-top:4px;color:#aebed6;font:400 12px/1.5 system-ui}
+#standCaptions button{
+  min-width:0;min-height:38px;border-radius:9px;border:1px solid #ffffff21;
+  background:#ffffff0d;padding:5px 2px;font:600 13px/1.25 system-ui;
+  color:inherit;touch-action:manipulation;
+}
+#standCaptions :is(button:focus-visible,button:hover:enabled){border-color:#ffbe7d;color:#ffcf9e}
+#standCaptions button:disabled{opacity:.48}
+#standCaptions #captionImport{padding-inline:17px;min-height:40px;color:#ffc486;border-color:#ffc48669;background:#ffa15014}
+#captionControls{display:grid;grid-template-columns:1fr 1fr minmax(72px,1.36fr) 1fr 1fr;gap:5px;margin-top:10px}
+#standCaptions #captionToggle[aria-pressed=true]{color:#92e8d4;background:#66d4bd19;border-color:#65dbc458}
+#standCaptions #captionReset{font-variant-numeric:tabular-nums;color:#ffcf9e}
+#standCaptions #captionRemove{background:none;border-color:transparent;color:#bfccdc}
+#standCaptions #captionStatus{color:#ffbc98;margin-top:8px}
+@media (pointer:coarse){#standCaptions button{min-height:42px}}
+@media (max-width:360px){#captionControls{gap:3px}#standCaptions button{font-size:12px}}
+@media (max-height:480px){#standCaptions{padding:7px 0;margin-block:-6px 7px}#captionControls{margin-top:5px}}
+
+/* In flat mode the transport floats over the bottom of the screen. Give
+   subtitled video its own 16:9 area above it, including in landscape. */
+body.stand-flat.film-active:not(.watch-focus) #stage:has(video[data-film=file] > track){
+  container-type:size;grid-template-rows:minmax(0,1fr);padding-bottom:80px
+}
+body.stand-flat.film-active:not(.watch-focus) #stage #screen:has(video[data-film=file] > track){
+  width:min(96%,177cqh)!important;min-height:0
+}
+body.stand-flat.film-active:not(.watch-focus) #screen video[data-film=file]::cue{
+  font-size:clamp(14px,min(3vw,4.2vh),32px)
+}
+@media (max-height:480px){
+  body.stand-flat.film-active:not(.watch-focus) #stage:has(video[data-film=file] > track){padding-bottom:53px}
+}
+/* In 3D the 960×540 video plane is projected to roughly 270–380 CSS pixels
+   on a phone. Keep full-screen players on the system's native cue sizing. */
+@media (max-width:540px),(max-height:480px){
+  body:not(.stand-flat,.watch-focus,.seat-cinema) #screen video[data-film=file]::cue{
+    font-size:40px;font-weight:550
+  }
+}

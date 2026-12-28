@@ -1,0 +1,64 @@
+/* The poster and ticket can paint while WebKit parses the local film. */
+#soloLoad{position:fixed;inset:auto 0 0;padding:8px 0 max(8px,var(--safe-bottom));text-align:center;
+ color:#fff6ebbd;font-size:12px;letter-spacing:.09em;line-height:1.35;z-index:110;pointer-events:none;
+ background:linear-gradient(transparent,#030810a3)}
+#soloLoad[role=status]{animation:solo-wait .18s .32s both}
+@keyframes solo-wait{from{opacity:0}to{opacity:1}}
+#soloLoad[role=alert]{padding:16px 24px max(16px,var(--safe-bottom));font-size:15px;line-height:1.65;color:#fff;background:#181b22}
+#soloLoad~#home #enterStand:disabled{opacity:.74}
+@media(prefers-reduced-motion:reduce){#soloLoad[role=status]{animation:none}}
+#shareBox,#copyArena,#copyAddress,#statsToggle,#roomShare,#roomSocial,#roomMic,#roomPredict,#fRefresh,#fDota,#fSpeak,#fMic,#fLink,
+#acListen,#acFixtures,#acConfig,#companionPanel [data-page=api],#companionPanel [data-page=picks],
+#roomCodeBar{display:none!important}
+#presence{pointer-events:none}
+#presence::before{content:"本机";color:#7ce5d6;width:auto;height:auto;border-radius:0;background:transparent;flex-shrink:0}
+#f-social .f-row:has(#fMic),#f-social .f-row:has(#fMic)+p{display:none}
+#watchBar #watchSource span{max-width:min(42vw,330px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#personalSources{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#personalSources>button{min-width:0;padding:0 4px;gap:5px}
+@media(max-width:380px){#personalSources>button{padding:0 1px;font-size:13px}#personalSources .ui-icon{display:none}}
+/* Offline intermission. The two icons share the row below Exit. */
+#soloCourtPause,#soloMatchPause{
+ position:absolute;z-index:20;display:grid;place-items:center;border:1px solid #ffffff3d;pointer-events:auto;
+ cursor:pointer;padding:0;width:40px;height:40px;min-width:0;border-radius:9px;background:#08152be8;color:#e4f0ff
+}
+#soloCourtPause{top:calc(var(--sy) + 48px);right:calc(var(--rx) + 46px)}
+#soloMatchPause{top:68px;right:calc(max(20px,env(safe-area-inset-right)) + 46px)}
+#soloBreak{
+ --highlight:#ffb272;max-width:none;margin:auto;padding:25px 27px 24px;box-sizing:border-box;
+ width:min(450px,94vw);max-height:94dvh;overflow-y:auto;overscroll-behavior:contain;
+ border-radius:17px;border:1px solid #ffffff2b;color:white;background:#0d192b;box-shadow:0 25px 80px #02061285;
+}
+#soloBreak:not([open]){display:none}
+#soloBreak[data-sport=football],#soloBreak[data-sport=kick]{--highlight:#79efce}
+#soloBreak[data-sport=esports]{--highlight:#b7c2ff}
+#soloBreak::backdrop{background:#040c1b9e;backdrop-filter:blur(5px)}
+.soloBreakHead,.soloBreakFoot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.soloBreakHead span{color:var(--highlight);font-weight:850;font-size:14px;display:flex;align-items:center;gap:7px}
+.soloBreakHead i{display:block;height:13px;width:3px;border-inline:4px solid}
+.soloBreakHead small{font-size:12px;font-weight:650;color:#becce1}
+#soloBreak h2{font-weight:900;font-size:34px;margin:8px 0 15px;line-height:1.22}
+.soloBreakTips{border-top:1px solid #ffffff21;padding:5px 0 11px}
+.soloBreakTips p{display:grid;grid-template-columns:3.25em 1fr;color:#dbe7f7;line-height:1.6;font-size:14px;margin:10px 0;font-weight:520}
+.soloBreakTips b{color:var(--highlight);font-weight:800}
+#soloBreak button{height:46px;min-width:0;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;flex:1;background:#1b2c46;color:#d5e3f5;font-size:15px;font-weight:800;cursor:pointer;border:0}
+#soloBreak #soloResume{background:var(--highlight);color:#0d1626;flex:1.65}
+#soloResume kbd{font:800 13px system-ui;border:1px solid #0d162666;border-radius:4px;padding:1px 5px}
+#soloBreak button:focus-visible,.soloPause:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(max-width:750px),(max-height:480px){
+ #soloMatchPause{top:53px;right:calc(max(8px,env(safe-area-inset-right)) + 42px)}
+ #soloCourtPause{top:calc(var(--sy) + 45px);right:calc(var(--rx) + 42px)}
+ #soloCourtPause,#soloMatchPause{height:36px;width:36px}
+ #soloBreak{padding:19px}
+ #soloBreak h2{font-size:28px}
+ .soloBreakTips p{font-size:13px}
+}
+@media(pointer:coarse){#soloResume kbd{display:none}}
+@media(max-height:490px){
+ #soloBreak{width:min(600px,94vw);padding:14px 18px}
+ #soloBreak h2{font-size:22px;margin:4px 0 7px}
+ .soloBreakTips{padding:2px 0 7px}
+ .soloBreakTips p{margin:5px 0;line-height:1.42}
+ #soloBreak button{height:40px}
+}
+

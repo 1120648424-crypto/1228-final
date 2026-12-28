@@ -1,0 +1,1266 @@
+{
+  "opening": {
+    "audio": {
+      "channels": 2,
+      "codec": "AAC-LC",
+      "duration": 24,
+      "nonzeroByChannel": [
+        1151894,
+        1151903
+      ],
+      "nonzeroSamples": 2303797,
+      "peak": 0.74041748046875,
+      "rate": 48000,
+      "rms": 0.16267317747250115,
+      "samples": 1152000
+    },
+    "audioTracks": 1,
+    "bytes": 22686022,
+    "color": "BT.709",
+    "duration": 24,
+    "fastStart": true,
+    "fps": 24,
+    "frames": 576,
+    "size": "1920x1080",
+    "video": "H.264",
+    "sha256": "beccad3c9797cd8566a6f0ac22e51c969cde2e40e5dd568cda65d31c3818da6a"
+  },
+  "master": {
+    "sampleRate": 48000,
+    "packets": 1128,
+    "framesPerPacket": 1024,
+    "editStart": 2112,
+    "endPadding": 960,
+    "validFramesPerChannel": 1152000,
+    "source": "tools/reel/Stands.m4a",
+    "rollDistance": -1,
+    "groups": 1,
+    "masterPacketsIdentical": true
+  },
+  "chromium": {
+    "rate": 48000,
+    "channels": 2,
+    "samplesPerChannel": 1152000,
+    "source": "Chrome Web Audio 离线解码转有符号 16 位双声道",
+    "sameAsMaster": true,
+    "offsetVsSource": [
+      {
+        "sampleRange": [
+          0,
+          4096
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.999577,
+          0.999513
+        ]
+      },
+      {
+        "sampleRange": [
+          0,
+          48000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.999377,
+          0.999382
+        ]
+      },
+      {
+        "sampleRange": [
+          144000,
+          192000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.999437,
+          0.999419
+        ]
+      },
+      {
+        "sampleRange": [
+          624000,
+          672000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.999019,
+          0.999067
+        ]
+      },
+      {
+        "sampleRange": [
+          1056000,
+          1104000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.998508,
+          0.99845
+        ]
+      },
+      {
+        "sampleRange": [
+          1104000,
+          1152000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.998818,
+          0.998849
+        ]
+      },
+      {
+        "sampleRange": [
+          1147904,
+          1152000
+        ],
+        "lagSamples": [
+          0,
+          0
+        ],
+        "correlationAtZero": [
+          0.999499,
+          0.999481
+        ]
+      }
+    ]
+  },
+  "webkit": {
+    "method": {
+      "host": "macOS 26.6.2 WKWebView",
+      "store": "nonPersistent",
+      "document": "local only",
+      "networkAllowed": false,
+      "capturePermission": false,
+      "audiblePlayback": false,
+      "audio": "OfflineAudioContext.decodeAudioData, 48 kHz stereo, both channels transferred as Float32 little-endian. No AudioContext output or speaker connection. WAV reference is also read as signed 16-bit PCM divided by 32768.",
+      "timing": "Independent linear cross-correlation over each [first,end) sample interval. Search plus or minus min(8192, quarter of interval) samples. Positive lags indicate a late candidate. Sample counts are per channel.",
+      "video": "Paused and muted HTMLVideoElement at volume zero. Read loadeddata, seek near the end and back to zero. requestVideoFrameCallback.mediaTime reports presented timestamps.",
+      "scope": "Verifies native Web Audio decoding and HTML video timestamp endpoints for these files. Does not measure speaker latency, continuous live playback, network buffering, player-specific AAC priming or an end-to-end audible loop."
+    },
+    "files": {
+      "roll": "dist/assets/welcome.mp4",
+      "prior": "对照文件（写入采样分组前）",
+      "master": "tools/reel/Stands.m4a",
+      "source": "Grandstand.wav"
+    },
+    "sha256": {
+      "roll": "beccad3c9797cd8566a6f0ac22e51c969cde2e40e5dd568cda65d31c3818da6a",
+      "prior": "c8e3961b29290858868bfd7b0cd10e04a163bef2dc41714e330d738bb54ef904",
+      "master": "d080da0c17f30d302af1f61fea8125456dc7d2f8be80c1f34e6637e469ae8367",
+      "source": "9c929e5ce6b08a30ba1574a00473aae8058cb0f1987b604f1643a28f1b24629b"
+    },
+    "decoded": {
+      "roll": {
+        "channels": 2,
+        "duration": 24,
+        "length": 1152000,
+        "rate": 48000
+      },
+      "master": {
+        "channels": 2,
+        "duration": 24,
+        "length": 1152000,
+        "rate": 48000
+      },
+      "prior": {
+        "channels": 2,
+        "duration": 24.02,
+        "length": 1152960,
+        "rate": 48000
+      },
+      "source": {
+        "channels": 2,
+        "duration": 24,
+        "length": 1152000,
+        "rate": 48000
+      }
+    },
+    "videoSeek": {
+      "roll": {
+        "audioTracks": 1,
+        "duration": 24,
+        "first": 0,
+        "frameTimesSec": [
+          0,
+          23.958333333333332,
+          0
+        ],
+        "height": 1080,
+        "muted": true,
+        "paused": true,
+        "positions": [
+          0,
+          0.0416666,
+          23.98,
+          0
+        ],
+        "ready": 4,
+        "videoTracks": 1,
+        "volume": 0,
+        "width": 1920,
+        "endpointsCorrect": true
+      },
+      "prior": {
+        "audioTracks": 1,
+        "duration": 24,
+        "first": 0,
+        "frameTimesSec": [
+          0,
+          23.958333333333332,
+          0
+        ],
+        "height": 1080,
+        "muted": true,
+        "paused": true,
+        "positions": [
+          0,
+          0.0416666,
+          23.98,
+          0
+        ],
+        "ready": 4,
+        "videoTracks": 1,
+        "volume": 0,
+        "width": 1920,
+        "endpointsCorrect": true
+      }
+    },
+    "comparison": {
+      "rollVsMaster": {
+        "identicalFloat32BytesFirst24s": true,
+        "unequalSamplesPerChannel": [
+          0,
+          0
+        ],
+        "maxAbsErrorFirst24s": 0.0,
+        "correlationAtZero": [
+          1.0,
+          1.0
+        ],
+        "extraSamplesPerChannel": 0
+      },
+      "priorVsMaster": {
+        "identicalFloat32BytesFirst24s": true,
+        "unequalSamplesPerChannel": [
+          0,
+          0
+        ],
+        "maxAbsErrorFirst24s": 0.0,
+        "correlationAtZero": [
+          1.0,
+          1.0
+        ],
+        "extraSamplesPerChannel": 960
+      },
+      "rollVsUncompressedSource": {
+        "identicalFloat32BytesFirst24s": false,
+        "unequalSamplesPerChannel": [
+          1152000,
+          1152000
+        ],
+        "maxAbsErrorFirst24s": 0.06465509533882141,
+        "correlationAtZero": [
+          0.9990073865,
+          0.9990353463
+        ],
+        "extraSamplesPerChannel": 0
+      },
+      "webKitWaveVsPCMReference": {
+        "identicalFloat32BytesFirst24s": true,
+        "unequalSamplesPerChannel": [
+          0,
+          0
+        ],
+        "maxAbsErrorFirst24s": 0.0,
+        "correlationAtZero": [
+          1.0,
+          1.0
+        ],
+        "extraSamplesPerChannel": 0
+      }
+    },
+    "timing": {
+      "rollVsMaster": {
+        "first85ms": {
+          "sampleRange": [
+            0,
+            4096
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "start": {
+          "sampleRange": [
+            0,
+            48000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "t3": {
+          "sampleRange": [
+            144000,
+            192000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "t13": {
+          "sampleRange": [
+            624000,
+            672000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "t22": {
+          "sampleRange": [
+            1056000,
+            1104000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "finalSecond": {
+          "sampleRange": [
+            1104000,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        },
+        "last85ms": {
+          "sampleRange": [
+            1147904,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "rollVsUncompressedSource": {
+        "first85ms": {
+          "sampleRange": [
+            0,
+            4096
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9995767852,
+            0.9995132221
+          ]
+        },
+        "start": {
+          "sampleRange": [
+            0,
+            48000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9993773768,
+            0.9993819838
+          ]
+        },
+        "t3": {
+          "sampleRange": [
+            144000,
+            192000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9994367345,
+            0.9994190659
+          ]
+        },
+        "t13": {
+          "sampleRange": [
+            624000,
+            672000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9990188498,
+            0.9990670982
+          ]
+        },
+        "t22": {
+          "sampleRange": [
+            1056000,
+            1104000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9985088375,
+            0.9984504258
+          ]
+        },
+        "finalSecond": {
+          "sampleRange": [
+            1104000,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9988180568,
+            0.9988493185
+          ]
+        },
+        "last85ms": {
+          "sampleRange": [
+            1147904,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.999497718,
+            0.9994797853
+          ]
+        }
+      },
+      "priorVsUncompressedSource": {
+        "first85ms": {
+          "sampleRange": [
+            0,
+            4096
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9995767852,
+            0.9995132221
+          ]
+        },
+        "start": {
+          "sampleRange": [
+            0,
+            48000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9993773768,
+            0.9993819838
+          ]
+        },
+        "t3": {
+          "sampleRange": [
+            144000,
+            192000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9994367345,
+            0.9994190659
+          ]
+        },
+        "t13": {
+          "sampleRange": [
+            624000,
+            672000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9990188498,
+            0.9990670982
+          ]
+        },
+        "t22": {
+          "sampleRange": [
+            1056000,
+            1104000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9985088375,
+            0.9984504258
+          ]
+        },
+        "finalSecond": {
+          "sampleRange": [
+            1104000,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.9988180568,
+            0.9988493185
+          ]
+        },
+        "last85ms": {
+          "sampleRange": [
+            1147904,
+            1152000
+          ],
+          "lagSamples": [
+            0,
+            0
+          ],
+          "correlationAtZero": [
+            0.999497718,
+            0.9994797853
+          ]
+        }
+      }
+    },
+    "edges": {
+      "roll": {
+        "firstSampleLR": [
+          0.0005724579677917063,
+          0.00042089016642421484
+        ],
+        "lastSampleLR": [
+          -0.0030115600675344467,
+          0.0006069910014048219
+        ],
+        "absoluteBoundaryStepLR": [
+          0.003584017977118492,
+          0.00018610083498060703
+        ],
+        "rmsFirst1ms": 0.042678834686252026,
+        "rmsFinal1ms": 0.01439687179453053,
+        "rmsFirst20ms": 0.21051558352866256,
+        "rmsFinal20ms": 0.12526220233458799
+      },
+      "master": {
+        "firstSampleLR": [
+          0.0005724579677917063,
+          0.00042089016642421484
+        ],
+        "lastSampleLR": [
+          -0.0030115600675344467,
+          0.0006069910014048219
+        ],
+        "absoluteBoundaryStepLR": [
+          0.003584017977118492,
+          0.00018610083498060703
+        ],
+        "rmsFirst1ms": 0.042678834686252026,
+        "rmsFinal1ms": 0.01439687179453053,
+        "rmsFirst20ms": 0.21051558352866256,
+        "rmsFinal20ms": 0.12526220233458799
+      },
+      "prior": {
+        "firstSampleLR": [
+          0.0005724579677917063,
+          0.00042089016642421484
+        ],
+        "lastSampleLR": [
+          8.125632302835584e-05,
+          8.963024447439238e-05
+        ],
+        "absoluteBoundaryStepLR": [
+          0.0004912016447633505,
+          0.00033125991467386484
+        ],
+        "rmsFirst1ms": 0.042678834686252026,
+        "rmsFinal1ms": 0.00010266538045482824,
+        "rmsFirst20ms": 0.21051558352866256,
+        "rmsFinal20ms": 0.001443033321467866
+      },
+      "priorExtraTail": {
+        "samplesPerChannel": 960,
+        "milliseconds": 20.0,
+        "peak": 0.005463133566081524,
+        "rms": 0.001443033321467866
+      }
+    },
+    "rollPassed": true,
+    "note": "The previous file also reports a 24-second HTML video duration. The 20 ms extra tail was observed in Web Audio decoding only; it is not evidence of a 20 ms audible playback delay."
+  },
+  "remake": {
+    "sourceCount": 21,
+    "source4K": 7,
+    "sourceFullHD": 14,
+    "shots": 28,
+    "chapterFrames": [
+      192,
+      192,
+      192
+    ],
+    "rebuild": {
+      "audio": {
+        "channels": 2,
+        "codec": "AAC-LC",
+        "duration": 24,
+        "nonzeroByChannel": [
+          1151894,
+          1151903
+        ],
+        "nonzeroSamples": 2303797,
+        "peak": 0.74041748046875,
+        "rate": 48000,
+        "rms": 0.16267317747250115,
+        "samples": 1152000
+      },
+      "audioTracks": 1,
+      "bytes": 22686022,
+      "color": "BT.709",
+      "duration": 24,
+      "fastStart": true,
+      "fps": 24,
+      "frames": 576,
+      "size": "1920x1080",
+      "video": "H.264",
+      "sha256": "a8959507e17486542545acb7ff40f354ac8e386de8a073c43d4372be8fd2d64e"
+    },
+    "samePoster": true,
+    "mediaBytes": 22676504,
+    "differentPayloadBytes": 2,
+    "difference": "仅编码器写入首帧的 H.264 补充信息 SEI 中有 2 字节差异，画面切片、AAC 数据和海报一致。"
+  },
+  "entry": {
+    "web-desk": {
+      "size": [
+        1380,
+        820
+      ],
+      "readyMs": 615,
+      "flat": false,
+      "reduced": false,
+      "keys": true,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        8.505563,
+        10.237074
+      ],
+      "shots": 51,
+      "width": 595.2020263671875,
+      "inBetween": 47,
+      "fading": true,
+      "phase": "local",
+      "focus": "tunePlatform",
+      "ready": true
+    },
+    "web-phone": {
+      "size": [
+        393,
+        852
+      ],
+      "readyMs": 346,
+      "flat": false,
+      "reduced": false,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        9.106867,
+        10.907647
+      ],
+      "shots": 51,
+      "width": 354.48663330078125,
+      "inBetween": 47,
+      "fading": true,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "web-small": {
+      "size": [
+        320,
+        568
+      ],
+      "readyMs": 283,
+      "flat": true,
+      "reduced": false,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        9.106851,
+        9.62262
+      ],
+      "shots": 0,
+      "width": 313.59375,
+      "inBetween": 0,
+      "fading": false,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "web-landscape": {
+      "size": [
+        667,
+        354
+      ],
+      "readyMs": 330,
+      "flat": false,
+      "reduced": true,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        8.562254,
+        9.069038
+      ],
+      "shots": 0,
+      "width": 190.41831970214844,
+      "inBetween": 0,
+      "fading": false,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "file-desk": {
+      "size": [
+        1380,
+        820
+      ],
+      "readyMs": 430,
+      "flat": false,
+      "reduced": false,
+      "keys": true,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        8.505882,
+        10.238849
+      ],
+      "shots": 51,
+      "width": 595.2020263671875,
+      "inBetween": 47,
+      "fading": true,
+      "phase": "local",
+      "focus": "tunePlatform",
+      "ready": true
+    },
+    "file-phone": {
+      "size": [
+        393,
+        852
+      ],
+      "readyMs": 433,
+      "flat": false,
+      "reduced": false,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        9.106207,
+        10.912027
+      ],
+      "shots": 51,
+      "width": 354.48663330078125,
+      "inBetween": 47,
+      "fading": true,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "file-small": {
+      "size": [
+        320,
+        568
+      ],
+      "readyMs": 342,
+      "flat": true,
+      "reduced": false,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        9.105452,
+        9.603238
+      ],
+      "shots": 0,
+      "width": 313.59375,
+      "inBetween": 0,
+      "fading": false,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "file-landscape": {
+      "size": [
+        667,
+        354
+      ],
+      "readyMs": 426,
+      "flat": false,
+      "reduced": true,
+      "keys": false,
+      "same": true,
+      "volumes": [
+        0.8,
+        0.8
+      ],
+      "muted": true,
+      "time": [
+        8.563083,
+        9.070674
+      ],
+      "shots": 0,
+      "width": 190.41831970214844,
+      "inBetween": 0,
+      "fading": false,
+      "phase": "local",
+      "focus": "",
+      "ready": true
+    },
+    "safety": {
+      "localBeforeEntry": true,
+      "decoderFallback": true,
+      "retry": true,
+      "directRoom": true,
+      "reload": true
+    }
+  },
+  "realTimeLoops": {
+    "web": {
+      "n": 1152,
+      "waits": 2,
+      "errors": 0,
+      "pauses": 0,
+      "ended": 0,
+      "wrapping": [
+        {
+          "from": {
+            "media": 23.916667,
+            "expected": 24502.4,
+            "shown": 575,
+            "brightness": 82.4
+          },
+          "to": {
+            "media": 0,
+            "expected": 24613.2,
+            "shown": 577,
+            "brightness": 82.7
+          },
+          "gapMs": 110.8,
+          "muted": false,
+          "paused": false,
+          "count": 580
+        },
+        {
+          "from": {
+            "media": 23.958333,
+            "expected": 48634.7,
+            "shown": 1152,
+            "brightness": 82.3
+          },
+          "to": {
+            "media": 0,
+            "expected": 48698.4,
+            "shown": 1153,
+            "brightness": 82.7
+          },
+          "gapMs": 63.7,
+          "muted": false,
+          "paused": false,
+          "count": 1156
+        }
+      ],
+      "begin": 0.10953,
+      "dims": [
+        1920,
+        1080
+      ],
+      "initiallyMuted": true,
+      "rate": 1,
+      "duration": 24,
+      "loop": true,
+      "played": 1161,
+      "dropped": 0,
+      "same": true,
+      "noWings": true,
+      "liveSound": true,
+      "viewport": [
+        1536,
+        864
+      ],
+      "elapsed": 48.31,
+      "afterSame": true,
+      "lobbyTime": 1.073164,
+      "lobbyMuted": true,
+      "chosen": "local",
+      "unexpectedRequests": [],
+      "pageErrors": []
+    },
+    "file": {
+      "n": 1153,
+      "waits": 2,
+      "errors": 0,
+      "pauses": 0,
+      "ended": 0,
+      "wrapping": [
+        {
+          "from": {
+            "media": 23.958333,
+            "expected": 24426.7,
+            "shown": 575,
+            "brightness": 82.3
+          },
+          "to": {
+            "media": 0,
+            "expected": 24498.8,
+            "shown": 576,
+            "brightness": 82.7
+          },
+          "gapMs": 72.1,
+          "muted": false,
+          "paused": false,
+          "count": 580
+        },
+        {
+          "from": {
+            "media": 23.958333,
+            "expected": 48525.7,
+            "shown": 1151,
+            "brightness": 82.3
+          },
+          "to": {
+            "media": 0,
+            "expected": 48584,
+            "shown": 1152,
+            "brightness": 82.7
+          },
+          "gapMs": 58.3,
+          "muted": false,
+          "paused": false,
+          "count": 1156
+        }
+      ],
+      "begin": 0.10997,
+      "dims": [
+        1920,
+        1080
+      ],
+      "initiallyMuted": true,
+      "rate": 1,
+      "duration": 24,
+      "loop": true,
+      "played": 1161,
+      "dropped": 1,
+      "same": true,
+      "noWings": true,
+      "liveSound": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "elapsed": 48.28,
+      "afterSame": true,
+      "lobbyTime": 1.115162,
+      "lobbyMuted": true,
+      "chosen": "local",
+      "unexpectedRequests": [],
+      "pageErrors": []
+    },
+    "method": "Chrome，桌面网页和触控单文件。各连续播放超过 48 秒，界面开启音频，测试进程关闭扬声器输出。gapMs 对应两次可观察的 requestVideoFrameCallback 通知间隔，回调会合并，不是音频静音长度。"
+  },
+  "isolatedStarts": {
+    "schedule": [
+      "control-1",
+      "release-1",
+      "release-2",
+      "control-2",
+      "control-3",
+      "release-3",
+      "release-4",
+      "control-4",
+      "control-5",
+      "release-5",
+      "release-6",
+      "control-6"
+    ],
+    "context": "macOS WKWebView 本机测试。每次启动新进程，非持久配置，1280×800，禁止外部资源。使用同一份正式文件制作对照组，仅把三部片放入每片一个的 JS 字符串，保持按需解码和相同分块长度。正式版按 1 MiB Base64 片段存放在非执行节点。统计从导航到首次内容绘制、票根中央可点和开场片 loadeddata 的毫秒数。",
+    "release": {
+      "sha256": "7a22e67aee77cc76a7dd5092a22610b579852ea92d2d74377147a571c4b907fe",
+      "trials": [
+        {
+          "firstPaint": 243,
+          "ticketReady": 1187,
+          "vready": 1309
+        },
+        {
+          "firstPaint": 344,
+          "ticketReady": 964,
+          "vready": 1091
+        },
+        {
+          "firstPaint": 280,
+          "ticketReady": 1129,
+          "vready": 1252
+        },
+        {
+          "firstPaint": 264,
+          "ticketReady": 1101,
+          "vready": 1226
+        },
+        {
+          "firstPaint": 363,
+          "ticketReady": 1153,
+          "vready": 1293
+        },
+        {
+          "firstPaint": 280,
+          "ticketReady": 1158,
+          "vready": 1329
+        }
+      ],
+      "medianMs": {
+        "firstPaint": 280.0,
+        "ticketReady": 1141.0,
+        "vready": 1272.5
+      }
+    },
+    "control": {
+      "sha256": "af6b9904084b9cdb45a5409e5e1ddd33f9d5d31e3a80220e748dac44e84e70dd",
+      "trials": [
+        {
+          "firstPaint": 6880,
+          "ticketReady": 7269,
+          "vready": 7626
+        },
+        {
+          "firstPaint": 3290,
+          "ticketReady": 5623,
+          "vready": 5742
+        },
+        {
+          "firstPaint": 2014,
+          "ticketReady": 5620,
+          "vready": 5758
+        },
+        {
+          "firstPaint": 3058,
+          "ticketReady": 5515,
+          "vready": 5636
+        },
+        {
+          "firstPaint": 2674,
+          "ticketReady": 5820,
+          "vready": 5984
+        },
+        {
+          "firstPaint": 2912,
+          "ticketReady": 6546,
+          "vready": 6672
+        }
+      ],
+      "medianMs": {
+        "firstPaint": 2985.0,
+        "ticketReady": 5721.5,
+        "vready": 5871.0
+      }
+    },
+    "movieDelayReductionPercent": 78.3
+  },
+  "embedded": {
+    "welcome": {
+      "bytes": 22686022,
+      "sha256": "beccad3c9797cd8566a6f0ac22e51c969cde2e40e5dd568cda65d31c3818da6a",
+      "chunks": 29,
+      "identicalWith": [
+        "联机版",
+        "单文件",
+        "Mac 内置服务",
+        "工程"
+      ]
+    },
+    "arena": {
+      "bytes": 8001911,
+      "sha256": "c3df3dfe62da80b3bdfda243555fd9d57b149d730771ed173945e0738e248738",
+      "chunks": 11,
+      "identicalWith": [
+        "联机版",
+        "单文件",
+        "Mac 内置服务",
+        "工程"
+      ]
+    },
+    "river": {
+      "bytes": 1719958,
+      "sha256": "3b5a67d2c7bf61d804ffa4ebb36659c79273ef0a81b20da7dd9d78309d9068b5",
+      "chunks": 3,
+      "identicalWith": [
+        "联机版",
+        "单文件",
+        "Mac 内置服务",
+        "工程"
+      ]
+    }
+  },
+  "tour": {
+    "audio": {
+      "channels": 1,
+      "codec": "AAC-LC",
+      "duration": 36,
+      "nonzeroByChannel": [
+        1727678
+      ],
+      "nonzeroSamples": 1727678,
+      "peak": 0.6123046875,
+      "rate": 48000,
+      "rms": 0.1285934677223104,
+      "samples": 1728000
+    },
+    "audioTracks": 1,
+    "bytes": 36982845,
+    "color": "BT.709",
+    "duration": 36,
+    "fastStart": true,
+    "fps": 30,
+    "frames": 1080,
+    "size": "1920x1080",
+    "video": "H.264",
+    "sha256": "e9584cf0fed89187dce6b57d58b0ef951527ad75de44aa2356dd5523f33aba9c",
+    "sourceCheck": {
+      "rgbMAE": 1.4423449169333935,
+      "worstFrame": 70,
+      "worstMAE": 4.57690329218107
+    }
+  },
+  "replay": {
+    "audio": {
+      "channels": 1,
+      "codec": "AAC-LC",
+      "duration": 22,
+      "nonzeroByChannel": [
+        188618
+      ],
+      "nonzeroSamples": 188618,
+      "peak": 0.888275146484375,
+      "rate": 48000,
+      "rms": 0.029420575039956407,
+      "samples": 1056000
+    },
+    "audioTracks": 1,
+    "bytes": 8001911,
+    "color": "BT.709",
+    "duration": 22,
+    "fastStart": true,
+    "fps": 30,
+    "frames": 660,
+    "size": "1280x720",
+    "video": "H.264",
+    "sha256": "c3df3dfe62da80b3bdfda243555fd9d57b149d730771ed173945e0738e248738"
+  }
+}

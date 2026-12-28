@@ -1,0 +1,180 @@
+{
+  "web": {
+    "desktop": {
+      "before": [
+        "throw",
+        "betel",
+        "raise",
+        "dance"
+      ],
+      "reordered": [
+        "betel",
+        "throw",
+        "raise",
+        "dance"
+      ],
+      "recent": [
+        "我 Chovy",
+        "zdjd",
+        "Niceee！",
+        "黑子说话！",
+        "kskbl"
+      ],
+      "custom": [
+        "我 Chovy",
+        "Niceee！"
+      ],
+      "fallback": [
+        "kskbl",
+        "zdjd",
+        "黑子说话！",
+        "我是冠军他是什么"
+      ],
+      "widths": [
+        944,
+        960,
+        1100,
+        1366
+      ],
+      "restored": [
+        "smoke",
+        "upset"
+      ],
+      "removedAfterReload": true
+    },
+    "touch": {
+      "before": [
+        "smoke",
+        "upset"
+      ],
+      "reordered": [
+        "throw",
+        "betel"
+      ],
+      "recent": [
+        "我 Chovy",
+        "zdjd",
+        "Niceee！",
+        "黑子说话！",
+        "kskbl"
+      ],
+      "custom": [
+        "我 Chovy",
+        "Niceee！"
+      ],
+      "fallback": [
+        "kskbl",
+        "zdjd",
+        "黑子说话！",
+        "我是冠军他是什么"
+      ],
+      "widths": [
+        320,
+        360,
+        390
+      ],
+      "restored": [
+        "smoke",
+        "upset"
+      ],
+      "removedAfterReload": true
+    },
+    "heard": {
+      "desktop-z": "我 Chovy",
+      "desktop-x": "Niceee！",
+      "desktop-default-z": "康神开播啦",
+      "touch-z": "我 Chovy",
+      "touch-x": "Niceee！",
+      "touch-default-z": "康神开播啦"
+    }
+  },
+  "single": {
+    "desktop": {
+      "before": [
+        "throw",
+        "betel",
+        "raise",
+        "dance"
+      ],
+      "reordered": [
+        "betel",
+        "throw",
+        "raise",
+        "dance"
+      ],
+      "recent": [
+        "我 Chovy",
+        "zdjd",
+        "Niceee！",
+        "黑子说话！",
+        "kskbl"
+      ],
+      "custom": [
+        "我 Chovy",
+        "Niceee！"
+      ],
+      "fallback": [
+        "kskbl",
+        "zdjd",
+        "黑子说话！",
+        "我是冠军他是什么"
+      ],
+      "widths": [
+        944,
+        960,
+        1100,
+        1366
+      ],
+      "restored": [
+        "smoke",
+        "upset"
+      ],
+      "removedAfterReload": true
+    },
+    "touch": {
+      "before": [
+        "smoke",
+        "upset"
+      ],
+      "reordered": [
+        "throw",
+        "betel"
+      ],
+      "recent": [
+        "我 Chovy",
+        "zdjd",
+        "Niceee！",
+        "黑子说话！",
+        "kskbl"
+      ],
+      "custom": [
+        "我 Chovy",
+        "Niceee！"
+      ],
+      "fallback": [
+        "kskbl",
+        "zdjd",
+        "黑子说话！",
+        "我是冠军他是什么"
+      ],
+      "widths": [
+        320,
+        360,
+        390
+      ],
+      "restored": [
+        "smoke",
+        "upset"
+      ],
+      "removedAfterReload": true
+    },
+    "heard": {
+      "desktop-z": "我 Chovy",
+      "desktop-x": "Niceee！",
+      "desktop-default-z": "康神开播啦",
+      "touch-z": "我 Chovy",
+      "touch-x": "Niceee！",
+      "touch-default-z": "康神开播啦"
+    }
+  }
+}

@@ -1,0 +1,1334 @@
+{
+  "catalog": {
+    "checked": "2026-12-28",
+    "sources": {
+      "esports": 5,
+      "basketball": 5,
+      "football": 5
+    },
+    "publicSource1080p": 15,
+    "order": [
+      "BV1Xtsp6UEwt",
+      "BV1sKS4zoEyM",
+      "BV1PmnX6CEfQ",
+      "BV1A4NC6GEsU",
+      "BV15tS4zkE2g",
+      "BV1zzAvzWEXx",
+      "BV1RmhYz7Exm",
+      "BV1Yxbw6NE8w",
+      "BV1r1421X7y5",
+      "BV1CC411W7jK",
+      "BV1uxEF6cE2n",
+      "BV1dVjZz2Ejh",
+      "BV1xjsdzjEhX",
+      "BV1yAJc6ZE9z",
+      "BV12spizHEbH"
+    ],
+    "sourceResolutionOnly": true,
+    "detail": "仅指发布页标注的画面尺寸。外链播放器的码率、分辨率、访问权限与可用性由平台决定。"
+  },
+  "liveSample": {
+    "asOf": "2026-12-28T13:32:16+08:00",
+    "scheduled": 10,
+    "byLeague": {
+      "NBA": 7,
+      "英超": 3
+    },
+    "officialClips": 0,
+    "sourceUnavailable": [],
+    "games": [
+      {
+        "league": "NBA",
+        "teams": [
+          "猛龙",
+          "鹈鹕"
+        ],
+        "start": "2026-12-29T08:30:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "凯尔特人",
+          "骑士"
+        ],
+        "start": "2026-12-29T09:00:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "太阳",
+          "勇士"
+        ],
+        "start": "2026-12-29T10:00:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "掘金",
+          "森林狼"
+        ],
+        "start": "2026-12-29T11:30:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "英超",
+        "teams": [
+          "赫尔城",
+          "利兹联"
+        ],
+        "start": "2026-12-30T03:30:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "英超",
+        "teams": [
+          "热刺",
+          "布莱顿"
+        ],
+        "start": "2026-12-30T03:30:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "英超",
+        "teams": [
+          "埃弗顿",
+          "曼城"
+        ],
+        "start": "2026-12-30T04:15:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "老鹰",
+          "公牛"
+        ],
+        "start": "2026-12-30T08:00:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "黄蜂",
+          "魔术"
+        ],
+        "start": "2026-12-30T08:00:00+08:00",
+        "source": "SportScore"
+      },
+      {
+        "league": "NBA",
+        "teams": [
+          "步行者",
+          "快船"
+        ],
+        "start": "2026-12-30T08:00:00+08:00",
+        "source": "SportScore"
+      }
+    ],
+    "countdownAdvanced": true,
+    "screenChecks": [
+      {
+        "view": [
+          390,
+          844,
+          2
+        ],
+        "errors": [],
+        "calendar": [
+          {
+            "status": 200,
+            "asOf": 1798435936212,
+            "sourceUnavailable": [],
+            "games": 10,
+            "official": 0
+          }
+        ],
+        "previews": [
+          {
+            "title": "NBA · 猛龙 对 鹈鹕",
+            "sport": "basketball",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              19.11833953857422,
+              246.52154541015625,
+              351.7633056640625,
+              195.40728759765625
+            ],
+            "time": 9.421936,
+            "clock": "18:56:58",
+            "visible": true
+          },
+          {
+            "title": "英超 · 赫尔城 对 利兹联",
+            "sport": "football",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              19.11833953857422,
+              246.52154541015625,
+              351.7633056640625,
+              195.40728759765625
+            ],
+            "time": 17.382111,
+            "clock": "37:56:56",
+            "visible": true
+          }
+        ]
+      },
+      {
+        "view": [
+          1600,
+          1000,
+          1
+        ],
+        "errors": [],
+        "calendar": [
+          {
+            "status": 200,
+            "asOf": 1798435936212,
+            "sourceUnavailable": [],
+            "games": 10,
+            "official": 0
+          }
+        ],
+        "previews": [
+          {
+            "title": "NBA · 猛龙 对 鹈鹕",
+            "sport": "basketball",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              437.9389953613281,
+              213.0408477783203,
+              724.1220703125,
+              403.42279052734375
+            ],
+            "time": 9.423562,
+            "clock": "18:56:46",
+            "visible": true
+          },
+          {
+            "title": "英超 · 赫尔城 对 利兹联",
+            "sport": "football",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              437.9389953613281,
+              213.0408477783203,
+              724.1220703125,
+              403.42279052734375
+            ],
+            "time": 17.37867,
+            "clock": "37:56:44",
+            "visible": true
+          }
+        ]
+      },
+      {
+        "view": [
+          320,
+          568,
+          2
+        ],
+        "errors": [],
+        "calendar": [
+          {
+            "status": 200,
+            "asOf": 1798435936212,
+            "sourceUnavailable": [],
+            "games": 10,
+            "official": 0
+          }
+        ],
+        "previews": [
+          {
+            "title": "NBA · 猛龙 对 鹈鹕",
+            "sport": "basketball",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              39.43794631958008,
+              106.14427947998047,
+              241.1240997314453,
+              134.50735473632812
+            ],
+            "time": 9.421114,
+            "clock": "18:56:35",
+            "visible": true
+          },
+          {
+            "title": "英超 · 赫尔城 对 利兹联",
+            "sport": "football",
+            "provider": true,
+            "frames": 0,
+            "local": true,
+            "muted": true,
+            "rect": [
+              39.43794631958008,
+              106.14427947998047,
+              241.1240997314453,
+              134.50735473632812
+            ],
+            "time": 17.378785,
+            "clock": "37:56:33",
+            "visible": true
+          }
+        ]
+      }
+    ]
+  },
+  "demo": {
+    "screens": [
+      [
+        0,
+        {
+          "phase": "opening",
+          "title": "看台开场",
+          "local": true,
+          "silent": true,
+          "date": 1798433113277,
+          "t": 0,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        30,
+        {
+          "phase": "opening",
+          "title": "看台开场",
+          "local": true,
+          "silent": true,
+          "date": 1798433114277,
+          "t": 0.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        60,
+        {
+          "phase": "opening",
+          "title": "看台开场",
+          "local": true,
+          "silent": true,
+          "date": 1798433115277,
+          "t": 1.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        90,
+        {
+          "phase": "intro",
+          "title": "电竞现场",
+          "local": true,
+          "silent": true,
+          "date": 1798433116277,
+          "t": 2.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        120,
+        {
+          "phase": "intro",
+          "title": "电竞现场",
+          "local": true,
+          "silent": true,
+          "date": 1798433117277,
+          "t": 3.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        150,
+        {
+          "phase": "intro",
+          "title": "电竞现场",
+          "local": true,
+          "silent": true,
+          "date": 1798433118277,
+          "t": 4.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        180,
+        {
+          "phase": "intro",
+          "title": "电竞现场",
+          "local": true,
+          "silent": true,
+          "date": 1798433119277,
+          "t": 5.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        210,
+        {
+          "phase": "intro",
+          "title": "电竞现场",
+          "local": true,
+          "silent": true,
+          "date": 1798433120277,
+          "t": 6.966666,
+          "countdown": "",
+          "sport": "esports",
+          "provider": false,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        240,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433121277,
+          "t": 8.4,
+          "countdown": "19:44:39",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        270,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433122277,
+          "t": 9.4,
+          "countdown": "19:44:38",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        300,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433123277,
+          "t": 10.4,
+          "countdown": "19:44:37",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        321,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433123977,
+          "t": 11.1,
+          "countdown": "19:44:37",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": true
+        }
+      ],
+      [
+        330,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433124277,
+          "t": 11.4,
+          "countdown": "19:44:36",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": true
+        }
+      ],
+      [
+        360,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433125277,
+          "t": 12.4,
+          "countdown": "19:44:35",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": true
+        }
+      ],
+      [
+        390,
+        {
+          "phase": "preview",
+          "title": "NBA · 猛龙 对 鹈鹕",
+          "local": true,
+          "silent": true,
+          "date": 1798433126277,
+          "t": 13.4,
+          "countdown": "19:44:34",
+          "sport": "basketball",
+          "provider": true,
+          "frames": 0,
+          "inList": true
+        }
+      ],
+      [
+        399,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433126577,
+          "t": 16,
+          "countdown": "38:44:34",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        420,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433127277,
+          "t": 16.666666,
+          "countdown": "38:44:33",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        450,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433128277,
+          "t": 17.666666,
+          "countdown": "38:44:32",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        480,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433129277,
+          "t": 18.666666,
+          "countdown": "38:44:31",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        510,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433130277,
+          "t": 19.666666,
+          "countdown": "38:44:30",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        540,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433131277,
+          "t": 20.666666,
+          "countdown": "38:44:29",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ],
+      [
+        570,
+        {
+          "phase": "preview",
+          "title": "英超 · 赫尔城 对 利兹联",
+          "local": true,
+          "silent": true,
+          "date": 1798433132277,
+          "t": 21.666666,
+          "countdown": "38:44:28",
+          "sport": "football",
+          "provider": true,
+          "frames": 0,
+          "inList": false
+        }
+      ]
+    ],
+    "clips": [
+      [
+        0,
+        "esports"
+      ],
+      [
+        227,
+        "basketball"
+      ],
+      [
+        399,
+        "football"
+      ]
+    ],
+    "calendar": [
+      {
+        "asOf": 1798433080359,
+        "games": 10,
+        "status": 200
+      }
+    ],
+    "frameCount": 600,
+    "externalPlaybackFrames": 0,
+    "errors": [],
+    "from": "2026-12-28T12:45:13+08:00",
+    "note": "实机画面采自修正音频时间标记前的同一界面。拍摄时保持默认静音。本轮重新解码并在三个新视口下复测相同对阵。",
+    "video": {
+      "audioTracks": 0,
+      "bytes": 19568915,
+      "color": "BT.709",
+      "duration": 20,
+      "fastStart": true,
+      "fps": 30,
+      "frames": 600,
+      "size": "1920x1080",
+      "video": "H.264",
+      "sourceCheck": {
+        "rgbMAE": 1.1792993398491058,
+        "worstFrame": 49,
+        "worstMAE": 3.7246656378600824
+      },
+      "sha256": "6b9d03bb73b16635df4fd64f7277b7ae0337d5dfc1c684a457c3abc977160d38"
+    }
+  },
+  "controlledBrowserTests": {
+    "web": {
+      "layout": "1390x894",
+      "visibleTeamPixels": [
+        [
+          1854,
+          3310
+        ],
+        [
+          1849,
+          3479
+        ],
+        [
+          1848,
+          3480
+        ],
+        [
+          1852,
+          3493
+        ]
+      ],
+      "clock": true,
+      "removeAtKickoff": true,
+      "trailerAndWithdrawal": true,
+      "programmes": 15,
+      "resume": true,
+      "seat": true,
+      "tune": true,
+      "rememberTransport": true,
+      "preflightFailure": true,
+      "reconnected": true,
+      "savedLocalOnly": true,
+      "retryAfterOutage": true,
+      "pageErrors": [],
+      "unexpected": [],
+      "calendarRounds": 4
+    },
+    "single": {
+      "layout": "320x670",
+      "visibleTeamPixels": [
+        [
+          332,
+          689
+        ],
+        [
+          368,
+          693
+        ],
+        [
+          368,
+          692
+        ],
+        [
+          368,
+          695
+        ]
+      ],
+      "clock": true,
+      "removeAtKickoff": true,
+      "programmes": 15,
+      "resume": true,
+      "seat": true,
+      "tune": true,
+      "rememberTransport": true,
+      "preflightFailure": true,
+      "reconnected": true,
+      "savedLocalOnly": true,
+      "pageErrors": [],
+      "unexpected": [],
+      "calendarRounds": 2
+    }
+  },
+  "timeZones": {
+    "Asia/Shanghai": {
+      "tests": 53,
+      "pass": 53,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0
+    },
+    "America/New_York": {
+      "tests": 53,
+      "pass": 53,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0
+    },
+    "Pacific/Kiritimati": {
+      "tests": 53,
+      "pass": 53,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0
+    }
+  },
+  "samePathUpdate": {
+    "from": "833933f7d162196fa3eca4f3ba4fd6826b20c630d8f86937d7c6cf86114cb32c",
+    "to": "7a22e67aee77cc76a7dd5092a22610b579852ea92d2d74377147a571c4b907fe",
+    "opens": [
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.25,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.25,
+        1
+      ]
+    ],
+    "errors": [],
+    "network": [],
+    "clips": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "markers": [
+      true,
+      true
+    ],
+    "voiceBytes": {
+      "arena.clip.我 Chovy": 128082,
+      "arena.clip.Niceee！": 192082
+    },
+    "method": "临时 Chrome 资料。在旧版用真实界面设定厅型、座位和影片书签，加入两条合成语音、动作顺序和最近短句。退出后原路径换入本版，先触屏再桌面，分别重启并刷新。核对保存的音频及顺序逐字相等，并重新打开同一份视频检查续播、座位和标记。",
+    "columns": [
+      "场景",
+      "厅容量",
+      "轮播来源",
+      "座位",
+      "恢复秒数",
+      "标记数"
+    ]
+  },
+  "persistentProfile": {
+    "opens": [
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.21,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.24,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.24,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.24,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.24,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.26,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.26,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.26,
+        1
+      ],
+      [
+        "football",
+        "6",
+        "local",
+        "B05",
+        9.26,
+        1
+      ]
+    ],
+    "errors": [],
+    "network": [],
+    "columns": [
+      "场景",
+      "厅容量",
+      "轮播来源",
+      "座位",
+      "恢复秒数",
+      "标记数"
+    ],
+    "description": "隔离本地持久资料，4 次启动加 12 次刷新，桌面、触控交替。"
+  },
+  "voiceReloads": {
+    "developmentBaseline": {
+      "tests": 64,
+      "profileInitiallyEmpty": 21,
+      "exactValueMatches": 43
+    },
+    "release": {
+      "tests": 64,
+      "profileInitiallyEmpty": 13,
+      "exactValueMatches": 64
+    },
+    "note": "无痕标签页快速刷新。在应用执行前采样存储状态。使用合成音频数据，匹配两项录音、动作顺序、最近语句的原始存储值。",
+    "variants": {
+      "missing": true,
+      "expired": true,
+      "invalid": true,
+      "newer": true,
+      "empty": true,
+      "different": true
+    }
+  },
+  "previousPlayback": {
+    "realLoop": {
+      "sampleSeconds": 518.9,
+      "players": [
+        {
+          "bvid": "BV1Xtsp6UEwt",
+          "category": "esports",
+          "atSeconds": 14.5,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            368,
+            569,
+            822
+          ]
+        },
+        {
+          "bvid": "BV1sKS4zoEyM",
+          "category": "basketball",
+          "atSeconds": 48.2,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            277,
+            479,
+            731
+          ]
+        },
+        {
+          "bvid": "BV1PmnX6CEfQ",
+          "category": "football",
+          "atSeconds": 80.6,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            235,
+            436,
+            687
+          ]
+        },
+        {
+          "bvid": "BV1A4NC6GEsU",
+          "category": "esports",
+          "atSeconds": 113.1,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            362,
+            580,
+            815
+          ]
+        },
+        {
+          "bvid": "BV15tS4zkE2g",
+          "category": "basketball",
+          "atSeconds": 146.6,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            376,
+            594,
+            829
+          ]
+        },
+        {
+          "bvid": "BV1zzAvzWEXx",
+          "category": "football",
+          "atSeconds": 178.4,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            234,
+            401,
+            611
+          ]
+        },
+        {
+          "bvid": "BV1RmhYz7Exm",
+          "category": "esports",
+          "atSeconds": 210.3,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            299,
+            501,
+            753
+          ]
+        },
+        {
+          "bvid": "BV1Yxbw6NE8w",
+          "category": "basketball",
+          "atSeconds": 244.5,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            391,
+            593,
+            845
+          ]
+        },
+        {
+          "bvid": "BV1r1421X7y5",
+          "category": "football",
+          "atSeconds": 276.4,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            314,
+            482,
+            692
+          ]
+        },
+        {
+          "bvid": "BV1CC411W7jK",
+          "category": "esports",
+          "atSeconds": 307.7,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            339,
+            541,
+            792
+          ]
+        },
+        {
+          "bvid": "BV1uxEF6cE2n",
+          "category": "basketball",
+          "atSeconds": 341.3,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            243,
+            444,
+            694
+          ]
+        },
+        {
+          "bvid": "BV1dVjZz2Ejh",
+          "category": "football",
+          "atSeconds": 372.6,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            225,
+            393,
+            603
+          ]
+        },
+        {
+          "bvid": "BV1xjsdzjEhX",
+          "category": "esports",
+          "atSeconds": 405.1,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            362,
+            579,
+            813
+          ]
+        },
+        {
+          "bvid": "BV1yAJc6ZE9z",
+          "category": "basketball",
+          "atSeconds": 438.5,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            393,
+            592,
+            844
+          ]
+        },
+        {
+          "bvid": "BV12spizHEbH",
+          "category": "football",
+          "atSeconds": 470.9,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            313,
+            514,
+            766
+          ]
+        },
+        {
+          "bvid": "BV1Xtsp6UEwt",
+          "category": "esports",
+          "atSeconds": 500.5,
+          "playerPixels": [
+            640,
+            360
+          ],
+          "muted": true,
+          "playingSamples": 3,
+          "observedFrames": [
+            294,
+            495,
+            747
+          ]
+        }
+      ],
+      "restart": "BV1Xtsp6UEwt",
+      "automaticSlates": 8,
+      "calendar": [
+        {
+          "code": 200,
+          "asOf": 1798392158481,
+          "games": 13,
+          "sourceCounts": {
+            "NBA": 12,
+            "英超": 1,
+            "KPL": 0
+          },
+          "clips": 0,
+          "unavailable": []
+        },
+        {
+          "code": 200,
+          "asOf": 1798392459830,
+          "games": 13,
+          "sourceCounts": {
+            "NBA": 12,
+            "英超": 1,
+            "KPL": 0
+          },
+          "clips": 0,
+          "unavailable": []
+        }
+      ]
+    },
+    "preKickoffCheck": {
+      "time": "2026-12-28 00:30 +08:00",
+      "teams": [
+        "曼联",
+        "诺丁汉森林"
+      ],
+      "source": "SportScore",
+      "start": 14,
+      "hasGame": true,
+      "before": "00:00:06",
+      "credited": true,
+      "onScreen": 0,
+      "creditRemoved": true,
+      "afterPhase": "film",
+      "remaining": 13,
+      "removed": true,
+      "after": 2.31
+    },
+    "scope": "2026-12-27 至 28 日，上一版同一套 15 条片单的实际外链播放与开赛摘除记录。保留为历史样本。此版另做了公开资料核对、真实赛程实测及受控测试。"
+  }
+}

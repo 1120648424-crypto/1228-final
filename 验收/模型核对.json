@@ -1,0 +1,344 @@
+{
+  "Blender": "5.3.1",
+  "blender/看台竞技场.blend": {
+    "hash": "359c122574ba8f710834f525a574bc680743618982bca7274590621796a3d35a",
+    "textures": 60,
+    "scenes": 23,
+    "meshes": 1034,
+    "objects": 5190,
+    "links": 0,
+    "assets": 47,
+    "by_suite": {
+      "characters": 20,
+      "hall": 7,
+      "plaza": 12,
+      "sports": 8
+    },
+    "web_vertices": 31785,
+    "preview": "192x192",
+    "text_blocks": [
+      "START · 看台竞技场"
+    ],
+    "external_path_count": 0,
+    "evidence": "本轮重跑场景、资产、网格、内嵌贴图和外部依赖检查。缩略图与分类明细来自同源文件的既有检查。"
+  },
+  "blender/看台素材库/看台模型库.blend": {
+    "hash": "6df710643ca36818bfd6213e20c3df38bc8515b7a568ff990ef363c0ee736c4f",
+    "textures": 0,
+    "scenes": 2,
+    "meshes": 958,
+    "objects": 1188,
+    "links": 0,
+    "assets": 52,
+    "by_suite": {
+      "characters": 20,
+      "hall": 7,
+      "plaza": 12,
+      "sports": 8,
+      "stand-interior": 5
+    },
+    "web_vertices": 36977,
+    "preview": "192x192",
+    "text_blocks": [],
+    "external_path_count": 0,
+    "evidence": "本轮重跑统一模型库导出与编辑回写。分类、预览与网格统计沿用 SHA-256 相同文件的既有检查。"
+  },
+  "blender/看台放映厅/看台放映厅.blend": {
+    "hash": "389fc202bddb59f84be822bddc392f7de4023b63f7a256c2f2efd02be186b3b2",
+    "textures": 5,
+    "scenes": 2,
+    "meshes": 1249,
+    "objects": 3912,
+    "links": 0,
+    "cameras": {
+      "01 · 中央放映厅 · 16 座": {
+        "shots": 10,
+        "unique": 10
+      },
+      "02 · 好友放映厅 · 6 座": {
+        "shots": 8,
+        "unique": 8
+      }
+    },
+    "text_blocks": [],
+    "external_path_count": 0,
+    "evidence": "此前实测，本轮核对工程与程序的 SHA-256 相同"
+  },
+  "tools/reel/foil/Grandstand-Foil.blend": {
+    "hash": "6a8c08eb88272818c9695d8066c3a8567e3b7aa28c2b3bd9f71497c3738cdcf9",
+    "textures": 0,
+    "scenes": 1,
+    "meshes": 32,
+    "objects": 682,
+    "links": 0,
+    "renderer": "CYCLES",
+    "frames": [
+      1,
+      45
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 24.0,
+    "samples": 256,
+    "path": "//frames/",
+    "file_format": "PNG",
+    "mode": "RGBA",
+    "transparent": true,
+    "motion_blur": true,
+    "layers": {
+      "02 · 远景": 515,
+      "03 · 中景": 142,
+      "04 · 近景": 19
+    },
+    "actions": 677,
+    "curves": 4062,
+    "keys": 101550,
+    "animated": 677,
+    "lamps": 5,
+    "materials": 4,
+    "camera_mm": 24.0,
+    "pose_digest": "1340e96e41ff2e61a32a1c3d24227ef5c2329e7d5a2af9415534755a4fc1f00d",
+    "film_segments": [
+      [
+        13,
+        33,
+        [
+          268,
+          300
+        ]
+      ],
+      [
+        1,
+        12,
+        [
+          256,
+          267
+        ]
+      ]
+    ],
+    "renders": [
+      {
+        "frame": 12,
+        "resolution": [
+          633,
+          356
+        ],
+        "samples": 8,
+        "transparent": 222258,
+        "visible": 3090,
+        "semitransparent": 3052,
+        "coverage": 0.004206
+      },
+      {
+        "frame": 13,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "samples": 8,
+        "transparent": 2051405,
+        "visible": 22195,
+        "semitransparent": 20778,
+        "coverage": 0.004381
+      },
+      {
+        "frame": 45,
+        "resolution": [
+          633,
+          356
+        ],
+        "samples": 8,
+        "transparent": 221404,
+        "visible": 3944,
+        "semitransparent": 3845,
+        "coverage": 0.005788
+      }
+    ],
+    "verified_rebuild": true,
+    "text_blocks": [],
+    "external_path_count": 0,
+    "object_frame_matrices": 30465,
+    "rebuild_comparison": "All 45 frames. Each Blender world matrix compared as a vector of 16 float32 entries ordered by frame and object name using a SHA-256 digest.",
+    "sample_render_note": "Smoke-test renders use 8 Cycles samples. Source production project saved at 256 samples.",
+    "evidence": "本轮核对 .blend、foil.py、shots.json 与原检查输入相同。动画重建、45 帧矩阵、透明渲染抽样均为此前实测。"
+  },
+  "blender/stand-interior.blend": {
+    "hash": "2e2a66be78816fb8946a390fb8a07cc6ee7de6f007f42afe29b5a50424e37ab8",
+    "scenes": 1,
+    "links": 0,
+    "objects": 122,
+    "meshes": 117,
+    "text_blocks": [],
+    "external_path_count": 0,
+    "stand_fittings": [
+      "standArray",
+      "standCanopy",
+      "standCoffer",
+      "standSeat",
+      "standSeatLOD"
+    ],
+    "evidence": "本轮重跑独立配件导出和覆盖测试。对象与网格统计沿用 SHA-256 相同文件的既有检查。"
+  },
+  "verification": {
+    "network": "offline",
+    "scripts": "saved scripts disabled",
+    "isolation": "Isolated release inputs and HOME. Two Blender threads. The tested HTML was copied from the extracted product.",
+    "launcherBasePlusFittings": "pass",
+    "launcherUnifiedCatalog": "pass",
+    "baseSceneChecks": "pass",
+    "roundTrip": "pass",
+    "sourceAndCopyDigests": "match",
+    "本轮复测": [
+      "解压成品与工程单文件逐字节相同",
+      "逐项复核五份 .blend、五组模型模块及 24 份导出和构建相关文件的摘要，与前次检查一致",
+      "五组模型模块在工程、联机版、Mac 应用及离线页一致",
+      "开场 MP4 在工程、联机版、Mac 应用及离线页一致",
+      "两种启动器检查、基础场景检查、完整回写测试，本轮均重新执行",
+      "测试前后复核项目、隔离副本和解压成品",
+      "新旧开场 MP4 的 mdat 媒体数据逐字节一致，额外的 54 字节位于 moov。"
+    ],
+    "继承依据": {
+      "此前报告SHA256": "a41cc849f4f70f5d28e4de8e7f05bd1f98281cc25ea3df8ea4b34546caca1cf4",
+      "此前单文件SHA256": "9d3f493fe848c954d1de29c24c57c18d3462e4329f2ec7a770f74c6f3d235b4c",
+      "已核对": "五份 .blend、对应脚本与五组模型模块逐项相同。新旧页面的全部离线程序模块解码后相同。",
+      "继承实测": [
+        "金箔动画重建及各帧姿态",
+        "第 12、13、45 帧透明渲染",
+        "双放映厅机位和内嵌贴图",
+        "各模型文件的详细实例、路径及材质统计"
+      ]
+    },
+    "standalone": {
+      "bytes": 55896967,
+      "sha256": "7a22e67aee77cc76a7dd5092a22610b579852ea92d2d74377147a571c4b907fe",
+      "sourceAndProductByteEqual": true,
+      "decodedModules": 153,
+      "sameModulesAsBaseline": true,
+      "sourceDistFilesChecked": 319,
+      "changedDistFiles": [
+        "dist/assets/welcome.mp4"
+      ],
+      "welcomeByteDelta": 54,
+      "unchangedMdatPayload": {
+        "bytes": 22676504,
+        "sha256": "c67a74a62472c72cb60255d497ade30a6978d2023edcf3eb3ddcc863642a40b1"
+      }
+    },
+    "files": {
+      "看台.html": "7a22e67aee77cc76a7dd5092a22610b579852ea92d2d74377147a571c4b907fe",
+      "tools/reel/foil/Grandstand-Foil.blend": "6a8c08eb88272818c9695d8066c3a8567e3b7aa28c2b3bd9f71497c3738cdcf9",
+      "blender/stand-interior.blend": "2e2a66be78816fb8946a390fb8a07cc6ee7de6f007f42afe29b5a50424e37ab8",
+      "blender/看台竞技场.blend": "359c122574ba8f710834f525a574bc680743618982bca7274590621796a3d35a",
+      "blender/看台放映厅/看台放映厅.blend": "389fc202bddb59f84be822bddc392f7de4023b63f7a256c2f2efd02be186b3b2",
+      "blender/看台素材库/看台模型库.blend": "6df710643ca36818bfd6213e20c3df38bc8515b7a568ff990ef363c0ee736c4f",
+      "dist/blender/characters.mjs": "974bdaedcd5250247ce5687262e634484e17547f5ab4f283c7ba54f744667ba7",
+      "dist/blender/hall.mjs": "095f13ff996e37a79ab3fbfba1ad9c7603409eeaff518abbc1924881abb52ef3",
+      "dist/blender/plaza.mjs": "0101661aad999e6b9c89c1f458f77ba40e89a3e36f94dab279c93cd2c2c5fcef",
+      "dist/blender/sports.mjs": "81500bb57bd760eea752c7e67f5f54a03644ea67847050fc8900dd3a1c76d34d",
+      "dist/blender/stand-interior.mjs": "f3a87de932131dbb6e3ca0740ca7dfb9c7ebc9abb35185c38944bb6dda64aca7",
+      "blender/check_sync.py": "edbe20439805b2c2d413f661efde23aa6ae0637443f60def0ed2a80410cefb79",
+      "dist/assets/welcome.mp4": "beccad3c9797cd8566a6f0ac22e51c969cde2e40e5dd568cda65d31c3818da6a"
+    },
+    "unchangedProgramDigests": {
+      "blender/capture.py": "1fed653c0f4045d0fa91370e8e1d579489f08b29d74eee083c0c99b8bba1affb",
+      "blender/characters.py": "cb6a812d90404b375da2b8434a130e410add8d0b566ce6ad988045951b782f78",
+      "blender/check_studio.py": "f873b052b0f624ef078c4df6f133bfdf91952fa9aa8ad78137a9df98fe2e64c9",
+      "blender/check_sync.py": "edbe20439805b2c2d413f661efde23aa6ae0637443f60def0ed2a80410cefb79",
+      "blender/forge.py": "1cc83d997d7ad63958de836a8c2f95db49d1a2e9598473947b69fb1fc35c55f9",
+      "blender/hall.py": "789a7bf9093638f86581dac399563ab9c461d26ac85a6159c36755d7cf66f91a",
+      "blender/library.py": "93feafb899bfdb3e74371ea54b5269d5d4ec48948d13955a231c106aee9b540f",
+      "blender/plaza.py": "a579c1098d18afc811a7d93bb4b0f9f737d3852fa2bcc74ec5ddb9462f3356fd",
+      "blender/sports.py": "659aa5b91179793d17df47f488fc65ff9b8a0bae893dd77b09acc4f1e8a70b22",
+      "blender/stand-interior.py": "cefa62840a838eb61e8068470b010455e47663213f17aecb2effc0a20412f96f",
+      "blender/studio.py": "56ad8cedf9a8d268fa3d3d125fd7d7547b2d107b3af95128c9c1b019947703fe",
+      "blender/sync.py": "7c56995d3419a08aad0af344a09541f1ae7ecaefa5c010b2fc2c54a57bd9d1e9",
+      "blender/导出到游戏.command": "0a3f669d133d32e306694a2d911aaeb51b71dd65245133750cfabb5ac0823eda",
+      "blender/看台放映厅/build.py": "69f58fee93e33408048203549f256e26130cd7d533e65dc698b064de3f7e8dd0",
+      "court-session.mjs": "2a5dfe88dc451465336a22b2167767371020b0389a0573affe216259c7a5b9ff",
+      "fan-room.mjs": "f61149eed9811dba4cb0d65ad8ddd4f89bec1e0a516380f5a15e73d52c33f478",
+      "room-play.mjs": "134f9143b1f6ba2337721de051ab702f195209af3468cabac38c679f9745f388",
+      "tools/build-offline.py": "e37c9a128d3ddc0e7b0699705d2caf42e474103eb14e6ea96fb7c549559b7a8b",
+      "tools/offline-loader.js": "7477f1929f22b618f50b0e5bf49773ab95d78a93e77c442b993c3ececf569b2c",
+      "tools/offline-pause.js": "93c47fd8548cb79a96b82a127a149e00c4e80feec5dd81917e959d117d92095f",
+      "tools/offline-room.js": "60f382e33210e341d49efefca2156626f61030ebd930e7aa47fd57d1d0628293",
+      "tools/offline-style.css": "6259cbddd1000a6365d333d7adea0805c40300c807cfd049075fc6c10d10a54d",
+      "tools/reel/foil/foil.py": "b4e12d38607f8c5a40132f3ec6e7aa60a3431eed032f32c2becc33bb15a7a353",
+      "tools/reel/shots.json": "dabf27c415ca868d4d80280e85f1652d8c70bc4bdfe6496f663a45b79da094ac"
+    },
+    "checks": {
+      "launcherBasePlusFittings": {
+        "executed": true,
+        "exitCode": 0,
+        "seconds": 3.095,
+        "command": "./blender/导出到游戏.command --check"
+      },
+      "launcherUnifiedCatalog": {
+        "executed": true,
+        "exitCode": 0,
+        "seconds": 1.466,
+        "command": "./blender/导出到游戏.command blender/看台素材库/看台模型库.blend --check"
+      },
+      "baseSceneChecks": {
+        "executed": true,
+        "exitCode": 0,
+        "seconds": 1.118,
+        "command": "Blender --background --factory-startup --offline-mode --disable-autoexec --threads 2 --python-exit-code 1 --python blender/check_studio.py -- blender/看台竞技场.blend"
+      },
+      "roundTrip": {
+        "executed": true,
+        "exitCode": 0,
+        "seconds": 15.251,
+        "command": "Blender --background --factory-startup --offline-mode --disable-autoexec --threads 2 --python-exit-code 1 --python blender/check_sync.py"
+      }
+    },
+    "commands": [
+      "./blender/导出到游戏.command --check",
+      "./blender/导出到游戏.command blender/看台素材库/看台模型库.blend --check",
+      "Blender --background --factory-startup --offline-mode --disable-autoexec --threads 2 --python-exit-code 1 --python blender/check_studio.py -- blender/看台竞技场.blend",
+      "Blender --background --factory-startup --offline-mode --disable-autoexec --threads 2 --python-exit-code 1 --python blender/check_sync.py"
+    ]
+  },
+  "publicMetadata": {
+    "说明": "公开副本仅清理 Blender 的本机工作路径、内嵌贴图临时目录和两张 PNG 的 File 字段。上方记录保留交付时的摘要，公开文件的摘要见 after。",
+    "changes": [
+      {
+        "name": "blender/stand-interior.blend",
+        "count": 1,
+        "before": "2e2a66be78816fb8946a390fb8a07cc6ee7de6f007f42afe29b5a50424e37ab8",
+        "after": "044d91a90f5af28e1c11c36bdab8828c11b5b5c85042a6fbe2a2c206ba97a16b"
+      },
+      {
+        "name": "blender/看台竞技场.blend",
+        "count": 61,
+        "before": "359c122574ba8f710834f525a574bc680743618982bca7274590621796a3d35a",
+        "after": "76612dd4365574eabcb69ce6a4c9320f7835bbc7c7ed62ceb49ee8fdd2d0fe29"
+      },
+      {
+        "name": "blender/看台放映厅/看台放映厅.blend",
+        "count": 1,
+        "before": "389fc202bddb59f84be822bddc392f7de4023b63f7a256c2f2efd02be186b3b2",
+        "after": "690ebca23854058b6b2554f5340fedf93424a8aa1b8b2df847c0fcc0e549661e"
+      },
+      {
+        "name": "tools/reel/foil/Grandstand-Foil.blend",
+        "count": 1,
+        "before": "6a8c08eb88272818c9695d8066c3a8567e3b7aa28c2b3bd9f71497c3738cdcf9",
+        "after": "8b25c8f37d6f71043fd28178ac49ac50c1e09dd0a42970e2e58256dfc1a8fb99"
+      },
+      {
+        "name": "blender/观赛厅.png",
+        "count": 1,
+        "before": "b94d1a0895c787164557416a459f07e345b1dd6c1776aa0cea5649542049dc45",
+        "after": "f54ff1cbeaaf55385b8ee7cd85c4cbee7569ee15e90fd732a60747907256a10b"
+      },
+      {
+        "name": "blender/资产索引.png",
+        "count": 1,
+        "before": "86a0f51b1f7693d3b5d5888efc9d30d225f597f1f99109c37aa10feaeff4028f",
+        "after": "6f3cd39398c4416e5158cfe6836808ad2ae98c45995a35da42126991cc21c6bc"
+      }
+    ]
+  }
+}

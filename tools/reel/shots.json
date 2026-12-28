@@ -1,0 +1,36 @@
+[
+  {"sport":"esports","shots":[
+    {"id":37639711,"source":[268,300],"frames":33,"start":[1,0.5,0.5],"end":[1,0.5,0.5],"ramp":0,"look":"composite","lift":0,"sat":1,"accent":null,"foil":13},
+    {"id":44454,"source":[22,40],"frames":14,"start":[1.31,0.5,0.605],"end":[1.41,0.5,0.586],"ramp":0.12,"look":"court","lift":-0.24,"sat":1.01,"accent":5},
+    {"id":42535,"source":[28,57],"frames":13,"start":[1.37,0.634,0.624],"end":[1.25,0.605,0.524],"ramp":-0.22,"look":"field","lift":0.03,"sat":0.97,"accent":5},
+    {"id":51613,"source":[100,146],"frames":18,"start":[1.13,0.543,0.5],"end":[1.39,0.567,0.49],"ramp":0.49,"look":"blue","lift":0.59,"sat":1.07},
+    {"id":51603,"source":[76,127],"frames":9,"start":[1.3,0.5,0.596],"end":[1.34,0.517,0.621],"ramp":0,"look":"blue","lift":0.78,"sat":0.99},
+    {"id":43528,"source":[162,198],"frames":21,"start":[1.232,0.523,0.49],"end":[1.349,0.532,0.492],"ramp":-0.44,"look":"blue","lift":0.42,"sat":0.96},
+    {"id":51612,"source":[96,138],"frames":30,"start":[1.26,0.556,0.502],"end":[1.05,0.518,0.5],"ramp":0.21,"look":"blue","lift":0.62,"sat":1.16,"accent":9},
+    {"id":43528,"source":[231,257],"frames":18,"start":[1.25,0.48,0.487],"end":[1.164,0.487,0.492],"ramp":-0.09,"look":"blue","lift":0.42,"sat":1.12},
+    {"id":37639707,"source":[48,129],"frames":36,"start":[1.234,0.563,0.5],"end":[1.12,0.551,0.5],"ramp":0.13,"look":"blue","lift":-0.23,"sat":0.85}
+  ]},
+  {"sport":"basketball","shots":[
+    {"id":37754907,"source":[23,122],"frames":30,"start":[1.18,0.553,0.484],"end":[1.49,0.592,0.487],"ramp":0.16,"look":"sun","lift":-0.11,"sat":1.04},
+    {"id":30975845,"source":[1,112],"frames":18,"start":[1.22,0.557,0.413],"end":[1.69,0.688,0.333],"ramp":-0.21,"look":"court","lift":0.11,"sat":1.07},
+    {"id":36701297,"source":[216,282],"frames":12,"start":[1.68,0.455,0.512],"end":[1.85,0.515,0.49],"ramp":0.12,"look":"phone","lift":0.235,"sat":1.27},
+    {"id":30193707,"source":[100,155],"frames":12,"start":[1.37,0.611,0.49],"end":[1.57,0.625,0.474],"ramp":-0.1,"look":"court","lift":0.82,"sat":1},
+    {"id":44459,"source":[47,78],"frames":24,"start":[1.51,0.68,0.507],"end":[1.245,0.49,0.412],"ramp":0.48,"look":"court","lift":-0.18,"sat":0.94},
+    {"id":44454,"source":[18,49],"frames":18,"start":[1.24,0.5,0.591],"end":[1.29,0.501,0.594],"ramp":-0.22,"look":"court","lift":-0.24,"sat":1.04,"accent":8},
+    {"id":37639711,"source":[36,85],"frames":18,"start":[1.246,0.507,0.461],"end":[1.01,0.5,0.5],"ramp":0.45,"look":"blue","lift":-0.19,"sat":0.68},
+    {"id":37754907,"source":[232,322],"frames":30,"start":[1.08,0.516,0.5],"end":[1.18,0.568,0.46],"ramp":0.48,"look":"sun","lift":-0.12,"sat":1.04},
+    {"id":37754907,"source":[323,456],"frames":30,"start":[1.92,0.565,0.345],"end":[2,0.565,0.407],"ramp":0.17,"look":"sun","lift":-0.12,"sat":1.02}
+  ]},
+  {"sport":"football","shots":[
+    {"id":35002164,"source":[0,103],"frames":30,"start":[1.77,0.426,0.352],"end":[1.018,0.504,0.491],"ramp":0.08,"look":"bowl","lift":-0.17,"sat":1.03},
+    {"id":43496,"source":[28,50],"frames":12,"start":[1.39,0.49,0.39],"end":[1.24,0.479,0.5],"ramp":0,"look":"field","lift":0.07,"sat":0.87,"accent":4},
+    {"id":43492,"source":[23,62],"frames":12,"start":[1.13,0.47,0.495],"end":[1.29,0.468,0.537],"ramp":0.22,"look":"field","lift":0.05,"sat":0.95,"accent":4},
+    {"id":43497,"source":[9,36],"frames":18,"start":[1.21,0.472,0.471],"end":[1.09,0.521,0.475],"ramp":-0.12,"look":"field","lift":-0.095,"sat":1.06,"accent":7},
+    {"id":2916,"source":[174,258],"frames":36,"start":[1.22,0.587,0.496],"end":[1.209,0.614,0.502],"ramp":0.22,"look":"court","lift":-0.1,"sat":0.99,"accent":17},
+    {"id":43492,"source":[138,165],"frames":12,"start":[1.27,0.463,0.559],"end":[1.2,0.476,0.554],"ramp":0.09,"look":"field","lift":0.02,"sat":1.02,"accent":9},
+    {"id":43495,"source":[51,104],"frames":24,"start":[1.267,0.606,0.461],"end":[1.35,0.63,0.403],"ramp":0.07,"look":"field","lift":0.34,"sat":1.04,"accent":11},
+    {"id":3192307,"source":[111,136],"frames":12,"start":[1.37,0.435,0.513],"end":[1.284,0.46,0.49],"ramp":0,"look":"night","lift":-0.18,"sat":1.04},
+    {"id":37635975,"source":[167,217],"frames":24,"start":[1.37,0.436,0.555],"end":[1.17,0.495,0.5],"ramp":0.09,"look":"sun","lift":-0.12,"sat":0.95},
+    {"id":37639711,"source":[256,267],"frames":12,"start":[1,0.5,0.5],"end":[1,0.5,0.5],"ramp":0,"look":"composite","lift":0,"sat":1,"accent":null,"foil":1}
+  ]}
+]

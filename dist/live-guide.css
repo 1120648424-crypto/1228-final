@@ -1,0 +1,79 @@
+/* Keep the local guide independent of the opt-in scores and account UI. */
+html #home .foyer-links #homeScheduleBtn[data-programmes]:not([hidden]){display:inline-flex!important}
+@media(max-width:1199px){
+ html #home:has(#homeScheduleBtn[data-programmes]) #quickGuide{display:none!important}
+ html #home:has(#homeScheduleBtn[data-programmes]) #homeTools [data-guide]{display:inline-flex!important}
+}
+@media(min-width:1200px){
+ html #home:has(#homeScheduleBtn[data-programmes]) #quickGuide{display:inline-flex!important}
+ html #home:has(#homeScheduleBtn[data-programmes]) #homeTools [data-guide]{display:none!important}
+ html #home:has(#homeScheduleBtn[data-programmes]) .foyer-links button:not(#homeMore){padding-inline:7px;font-size:14px;gap:6px}
+}
+
+#fixtureList[data-programmes]{width:min(976px,calc(100% - 26px))}
+#fixtureList[data-programmes] .home-schedule-head{flex-wrap:wrap;gap:8px}
+#fixtureList[data-programmes] .schedule-actions{justify-content:flex-start;flex-wrap:wrap;gap:9px}
+#fixtureList[data-programmes] .schedule-actions button{padding-inline:15px;min-height:44px}
+#fixtureList #retryFixtures{background:var(--accent);color:#21170f;border:none;font-weight:750}
+#fixtureList #scheduleEmpty{padding:10px 0 16px;font-size:14px;line-height:1.55;color:#bfcddd}
+#fixtureList #homeSchedule{min-width:0;gap:1px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#fixtureList #homeSchedule .sched-card{min-width:0;white-space:normal;color:#f4f7ff;gap:4px 10px;padding-inline:10px}
+#fixtureList #homeSchedule .sched-match{font-size:14px;gap:6px}
+#fixtureList #homeSchedule .sched-cat{white-space:normal;line-height:1.4}
+#fixtureList #homeSchedule .guide-heading,#fixtureList #homeSchedule .guide-more{
+  grid-column:1/-1;margin:0;padding:12px 14px;background:#192333;color:#dfebfb;
+  font-weight:650;font-size:14px;line-height:1.45
+}
+#fixtureList #homeSchedule .guide-more{border:0;border-radius:0;color:var(--accent);min-height:44px}
+#fixtureList #homeSchedule [data-score-only]{
+  grid-template-columns:66px minmax(0,1fr);padding-right:30px
+}
+#fixtureList #homeSchedule [data-score-only] .sched-top{grid-row:1/4}
+#fixtureList #homeSchedule [data-score-only] :is(.sched-event,.sched-date){
+  grid-column:2;white-space:normal;line-height:1.45;overflow-wrap:anywhere
+}
+#fixtureList #homeSchedule [data-score-only] .sched-match span{font-size:14px;color:#ffca9b}
+#fixtureList .schedule-layout:has(#schedulePlayer:not([hidden])) #homeSchedule{grid-template-columns:minmax(0,1fr)}
+#fixtureList .guide-channels{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+#fixtureList .guide-channels h3{font-weight:680;font-size:16px;margin:0 0 12px}
+#fixtureList .guide-channels p{font-size:13px;line-height:1.6;margin:13px 0 0;color:var(--dim)}
+#fixtureList .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:8px}
+#fixtureList .guide-channel{
+  display:flex;align-items:center;min-width:0;border:1px solid var(--line);border-radius:13px;
+  background:linear-gradient(125deg,#25334980,#1d273633);overflow:hidden
+}
+#fixtureList .guide-channel button{
+  flex:1;min-width:0;display:grid;justify-content:start;text-align:left;gap:5px;
+  padding:13px 6px 13px 12px;background:none;border:none;border-radius:0
+}
+#fixtureList .guide-channel b{font-size:15px;line-height:1.2;font-weight:700}
+#fixtureList .guide-channel span{color:#bac7de;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
+#fixtureList .guide-channel a{
+  padding:14px 10px 14px 5px;color:var(--accent);font-size:12px;line-height:1.5;
+  white-space:nowrap;text-decoration:none;font-weight:600
+}
+#fixtureList .guide-channel:focus-within{border-color:var(--accent)}
+#fixtureList .guide-channel :is(button,a):hover{background:#ffffff0f}
+#fixtureList .guide-channel :focus-visible,#fixtureList .sched-card:focus-visible{outline-offset:-3px}
+#fixtureList .mini-head select{width:auto}
+#fixtureList #schedulePlayer small{margin:4px 0 0}
+@media(max-width:840px){
+  #fixtureList #homeSchedule{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:530px){
+  #fixtureList[data-programmes]{padding-inline:14px}
+  #fixtureList[data-programmes] .schedule-actions button{flex:1;padding:0 6px;font-size:13px;gap:5px}
+  #fixtureList #scheduleEmpty{font-size:13px;padding-bottom:12px}
+  #fixtureList .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  #fixtureList .guide-channel button{padding-left:9px}
+  #fixtureList .guide-channel b{font-size:14px}
+  #fixtureList .guide-channel a{padding:14px 6px}
+  #fixtureList #homeSchedule .sched-entry .sched-card{grid-template-columns:44px minmax(0,1fr);gap:4px 8px;padding:11px 5px}
+  #fixtureList #homeSchedule [data-score-only]{grid-template-columns:48px minmax(0,1fr);padding-right:24px}
+  #fixtureList #homeSchedule .sched-match{font-size:13px;gap:4px;flex-wrap:wrap}
+}
+@media(max-width:348px){
+  #fixtureList .guide-grid{grid-template-columns:1fr}
+  #fixtureList .guide-channel button{display:flex;justify-content:flex-start;gap:12px}
+  #fixtureList[data-programmes] .schedule-actions .ui-icon{display:none}
+}

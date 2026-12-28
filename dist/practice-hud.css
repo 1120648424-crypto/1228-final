@@ -1,0 +1,209 @@
+/* The drill and the cage reuse the same overlay and controls. */
+#practiceRecord, #hudSports .practice-adjust { display:none }
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) {
+  --drill-accent:#ffb377;
+  --drill-good:#80fbd0;
+  --drill-ink:#0b1729;
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) .match-bar {
+  align-items:flex-start;
+  padding:clamp(10px,2vw,22px);
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) .match-bar>div {
+  background:#09162ae0;
+  border:1px solid #bfd4ff26;
+  border-left:3px solid var(--drill-accent);
+  border-radius:8px;
+  padding:9px 14px;
+  gap:4px;
+  line-height:1.25;
+  font-variant-numeric:tabular-nums;
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchScore {
+  white-space:nowrap;
+  font-size:clamp(14px,1.65vw,20px);
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) #practiceRecord {
+  color:var(--drill-good);
+  font-size:13px;
+  font-weight:700;
+  display:block;
+  white-space:nowrap;
+}
+
+/* Keep the rim, keeper and return path clear of the shot instructions. */
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchCue {
+  top:7%;
+  left:50%;
+  font-size:clamp(14px,1.65vw,21px);
+  color:#f0f6ff;
+  background:#0b162bef;
+  border:1px solid #ddefff44;
+  border-radius:9px;
+  line-height:1.3;
+  max-width:80vw;
+  padding:7px 14px;
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchCue[data-tone=good] {
+  color:#09372f;
+  background:var(--drill-good);
+}
+#matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchCue[data-tone=warn] {
+  color:#36200b;
+  background:var(--drill-accent);
+}
+#matchOverlay #shotMeter {
+  border-color:var(--drill-ink);
+  border-radius:7px;
+  width:21px;
+  background:#09192ee6;
+  box-shadow:0 0 0 1px #dbe7ff8c,0 4px 14px #06183499;
+  font:700 14px/1.2 ui-monospace,monospace;
+  top:51%;
+}
+#matchOverlay[data-theme=football] #shotMeter {right:5%}
+#shotMeter b {
+  border-block:1px solid #a6ffe1;
+  background:#4ef4b5b5;
+  box-shadow:0 0 10px #69ffbd4d;
+}
+#shotMeter b::after {
+  position:absolute;
+  content:"";
+  left:0;
+  top:50%;
+  width:100%;
+  border-top:2px solid #ddfff5;
+  transform:translateY(-50%);
+}
+#shotMeter em { width:31px; left:-8px; box-shadow:0 0 0 1px #07152399,0 2px 4px #07152388 }
+#shotMeter i { background:linear-gradient(0deg,#ff8846,#ffbf7c); border-radius:4px }
+#shotMeter[data-ready=true] i { background:#2ed5a5 }
+#shotMeter::before,#shotMeter::after {
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  color:#fff;
+  border-radius:5px;
+  background:#0b1729ed;
+  padding:3px 6px;
+  text-align:center;
+  white-space:nowrap;
+}
+#shotMeter::before { content:attr(data-power); bottom:calc(100% + 11px); min-width:18px }
+#shotMeter[data-ready=true]::before { background:var(--drill-good);color:#092a24 }
+#shotMeter::after {
+  content:"目标 " attr(data-goal);
+  top:calc(100% + 11px);
+  color:var(--drill-good);
+  font-size:12px;
+}
+#shotTarget {
+  background:#ffce5c12;
+  box-shadow:0 0 0 1px #15223199,0 0 12px #ffbe4b57;
+}
+#aimSpot{width:17px;height:17px}
+#aimSpot i{border-color:#ff9c65}
+#aimSpot[data-aligned=true] i{border-color:#ffde77}
+#aimSpot[data-blocked=true] i{border-color:#ff766b;background:#ff614b42}
+#aimSpot[data-ready=true] i{border-color:var(--drill-good);box-shadow:0 0 10px #34ffc488}
+
+body.playing #matchOverlay:is([data-theme=football],[data-theme=basketball]) + #gameHud {
+  min-width:0;
+  width:min(330px,94vw);
+  background:linear-gradient(130deg,#112039f7,#091525f2);
+  border:1px solid #bdd6ff3b;
+  border-radius:14px;
+  padding:8px 12px 10px;
+  font-variant-numeric:tabular-nums;
+}
+body.playing #gameHud #hudSports:not([hidden]) {
+  margin-top:4px;
+  gap:8px;
+}
+body.playing #gameHud #hudSports button:not([hidden]) {
+  height:44px;
+  border-radius:9px;
+  flex:1;
+  touch-action:none;
+  user-select:none;
+  -webkit-user-select:none;
+  -webkit-touch-callout:none;
+}
+body.playing #gameHud #hudSports button.game-primary:hover:enabled {
+  background:#ffb077;
+  color:#2b180d;
+}
+body.playing #gameHud #hudSports button.practice-adjust:not([hidden]) {
+  display:grid;
+  place-items:center;
+  flex:0 0 48px;
+  padding:0;
+  color:#deecff;
+  background:#263957;
+  border:1px solid #acccff45;
+}
+body.playing #gameHud #hudSports .practice-adjust::after {
+  content:"";
+  width:9px;
+  height:9px;
+  border:solid currentColor;
+  border-width:0 3px 3px 0;
+  transform:translateX(2px) rotate(135deg);
+}
+body.playing #gameHud #hudSports .practice-adjust[data-side=right]::after {
+  transform:translateX(-2px) rotate(-45deg);
+}
+body.playing #gameHud #hudSports button.practice-adjust:is(:active,:focus-visible) {
+  color:#0f2339;
+  background:#91f9d7;
+}
+body.playing #matchOverlay:is([data-theme=football],[data-theme=basketball]) + #gameHud #gameFeedback {
+  color:#cbdcf2;
+  margin-top:7px;
+  min-height:16px;
+  font-size:12px;
+  line-height:1.35;
+}
+
+@media (max-width:620px) {
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) .match-bar {
+    padding:9px 8px;
+  }
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) .match-bar>div {
+    padding:6px 10px;
+  }
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) #practiceRecord {
+    font-size:12px;
+  }
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchCue {
+    top:clamp(90px,16%,135px);
+  }
+  #matchOverlay[data-theme=football] #shotMeter {right:7%}
+}
+@media (max-height:570px) {
+  body.playing #matchOverlay:is([data-theme=football],[data-theme=basketball]) + #gameHud {
+    left:auto;
+    bottom:6px;
+    right:8px;
+    transform:none;
+    padding:4px 7px 6px;
+    max-width:42vw;
+  }
+  body.playing #gameHud #hudSports button:not([hidden]) {height:37px}
+  body.playing #gameHud #hudSports button.practice-adjust:not([hidden]) {flex-basis:39px}
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) #matchCue {
+    left:24%;
+    top:40%;
+    font-size:13px;
+    padding:5px 8px;
+  }
+  #matchOverlay:is([data-theme=football],[data-theme=basketball]) #shotMeter {
+    left:auto;
+    right:18%;
+    top:39%;
+    height:clamp(68px,22vh,94px);
+  }
+  #matchOverlay #shotMeter::before {bottom:calc(100% + 7px)}
+  #matchOverlay #shotMeter::after {top:calc(100% + 7px)}
+}

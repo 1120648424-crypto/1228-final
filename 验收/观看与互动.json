@@ -1,0 +1,1299 @@
+{
+  "web": {
+    "gestures": {
+      "live": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      },
+      "standby": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      },
+      "replay": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      }
+    },
+    "groups": {
+      "voice": 12,
+      "robot": 10,
+      "text": 79
+    },
+    "originals": {
+      "challenger.mp3": {
+        "signature": "75b0180824d5c52a122a83b41ae8d2d97510f3f6184767f24f134c39c09816b1",
+        "duration": 2.28,
+        "nonSilent": true
+      },
+      "chaotianmen.mp3": {
+        "signature": "73dca80f4307d38377b64504e2cc717d23c2eee6bd12f0f868bfe458bd7a131b",
+        "duration": 4,
+        "nonSilent": true
+      },
+      "kangkang-lets-go.mp3": {
+        "signature": "94145dd5c359e578a35ccdd30119d671b022e263c3344da7ab8df734bac414f3",
+        "duration": 1.116,
+        "nonSilent": true
+      },
+      "kskbl.mp3": {
+        "signature": "5bdd1f1b42a7da452896bfa743c53d31ff8d085257c6ebfec46cc269791246c2",
+        "duration": 2.049,
+        "nonSilent": true
+      },
+      "mountains.mp3": {
+        "signature": "7e7de540ab9ed8bea74e177799c1e9f106fe653effb594a568496cea258cb7d6",
+        "duration": 4.62,
+        "nonSilent": true
+      },
+      "niko-champion.mp3": {
+        "signature": "08db23635b359c0f2da12e1d736f06ae5306c7c08491f460fde175f130a76154",
+        "duration": 9.86,
+        "nonSilent": true
+      },
+      "no-cheat.mp3": {
+        "signature": "e4ac5b6bba33d18c4b4b3d38fc9c7838d2d9640e27970b2a112b7c66c1e07fbe",
+        "duration": 1.423,
+        "nonSilent": true
+      },
+      "peers.mp3": {
+        "signature": "5730e6c9c75c6fbedf426feecbbef5918815c5374384b6d9d39af0bfc3693551",
+        "duration": 2.618,
+        "nonSilent": true
+      },
+      "robot-12.mp3": {
+        "signature": "5845d6fdf76aecc19009fd457dbb32d45fa50763d0b575772745ceff363bff1f",
+        "duration": 0.636,
+        "nonSilent": true
+      },
+      "robot-15.mp3": {
+        "signature": "c3ab1db446b63073439d4c988c76808e1d03224d919decada254691dd0edd49d",
+        "duration": 0.905,
+        "nonSilent": true
+      },
+      "robot-26.mp3": {
+        "signature": "4669032bf837ec8b0b4b6be2429197434dc9b6623e5638c5558bae1b336682ee",
+        "duration": 0.561,
+        "nonSilent": true
+      },
+      "robot-29.mp3": {
+        "signature": "0b684a8d34fa24cd84017dcfd3983a2c9bbf50ad8f8e281225f038e7b4e831b0",
+        "duration": 0.925,
+        "nonSilent": true
+      },
+      "robot-34.mp3": {
+        "signature": "7acc08e5b3f4281ef14886981da77c3858f5b15280369e19e516b983d477d6cf",
+        "duration": 1.377,
+        "nonSilent": true
+      },
+      "robot-38.mp3": {
+        "signature": "499f307f1c0b2701d3eee626436b1f6fe853949af407a0fb40c7fea1918405ff",
+        "duration": 0.759,
+        "nonSilent": true
+      },
+      "robot-47.mp3": {
+        "signature": "d0f6c8030324e925cf0f6f0879bcf1dd5c3089fd0f8a7d1732a0cabbb22ac3ed",
+        "duration": 1.548,
+        "nonSilent": true
+      },
+      "robot-51.mp3": {
+        "signature": "82e0f6248c0e60c94071dbfeb1fe5e1d694c82a69299dd54fa48203424f5a42e",
+        "duration": 0.434,
+        "nonSilent": true
+      },
+      "robot-6.mp3": {
+        "signature": "daacf8e3b831a7e19985fcd26b1e3ffafa4466400ca96bb704f5dde81b7fbdd6",
+        "duration": 1.309,
+        "nonSilent": true
+      },
+      "robot-7.mp3": {
+        "signature": "97a93a6bceb8820fa7a98ff78e1855014eee2380fb6d52dc6f2e8761c1829bd3",
+        "duration": 1.106,
+        "nonSilent": true
+      },
+      "shanghai-major.mp3": {
+        "signature": "17b197d8c8cfa6bf40b19c7b62408f5055cec23445295ce28d3c4d8eeb753187",
+        "duration": 3.3,
+        "nonSilent": true
+      },
+      "we-are-falcons.mp3": {
+        "signature": "51461dcc3feaa5e77a78989245b182bd082665dc0804d78e1ada5f3fef85730b",
+        "duration": 4.8,
+        "nonSilent": true
+      },
+      "winner.mp3": {
+        "signature": "c92db0e9e86d215f3c5d1a0cf9a7a9f48944ddef2a3a509fda4e1e67d45181d2",
+        "duration": 1.602,
+        "nonSilent": true
+      },
+      "zdjd.mp3": {
+        "signature": "842b0d969dfc4bf3ac282706183a0608cbf799643c75bf1a2301fd010f221d03",
+        "duration": 1.049,
+        "nonSilent": true
+      }
+    },
+    "voicePlayback": {
+      "friends-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.245,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        },
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.24,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        }
+      ],
+      "friends-x": [
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.25,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        },
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.244,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "friends-c": [
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.251,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        },
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.244,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        }
+      ],
+      "friends-n": [
+        {
+          "file": "winner.mp3",
+          "button": "我是冠军他是什么",
+          "duration": 1.602,
+          "progress": 0.237,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        },
+        {
+          "file": "winner.mp3",
+          "button": "我是冠军他是什么",
+          "duration": 1.602,
+          "progress": 0.248,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "friends-import-z": [
+        {
+          "file": "clip.wav",
+          "button": "我 Chovy",
+          "duration": 2,
+          "progress": 0.26,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        },
+        {
+          "file": "clip.wav",
+          "button": "我 Chovy",
+          "duration": 2,
+          "progress": 0.25,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        }
+      ],
+      "friends-import-x": [
+        {
+          "file": "clip.wav",
+          "button": "Niceee！",
+          "duration": 3,
+          "progress": 0.238,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        },
+        {
+          "file": "clip.wav",
+          "button": "Niceee！",
+          "duration": 3,
+          "progress": 0.243,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": false
+        }
+      ],
+      "live-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.246,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-x": [
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.252,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-c": [
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.252,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-n": [
+        {
+          "file": "winner.mp3",
+          "button": "我是冠军他是什么",
+          "duration": 1.602,
+          "progress": 0.256,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "standby-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.243,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "replay-x": [
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.251,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "solo-import-z": [
+        {
+          "file": "clip.wav",
+          "button": "我 Chovy",
+          "duration": 2,
+          "progress": 0.252,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "solo-import-x": [
+        {
+          "file": "clip.wav",
+          "button": "Niceee！",
+          "duration": 3,
+          "progress": 0.265,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "phone-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.254,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "phone-c": [
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.241,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ]
+    },
+    "excerpts": {
+      "friends-import": {
+        "我 Chovy": {
+          "start": 7,
+          "end": 9,
+          "samples": 48000
+        },
+        "Niceee！": {
+          "start": 0,
+          "end": 3,
+          "samples": 72000
+        }
+      },
+      "solo-import": {
+        "我 Chovy": {
+          "start": 7,
+          "end": 9,
+          "samples": 48000
+        },
+        "Niceee！": {
+          "start": 0,
+          "end": 3,
+          "samples": 72000
+        }
+      }
+    },
+    "remoteChangedPixels": {
+      "idle": 0,
+      "stand": 33777,
+      "sit": 33777,
+      "dance": 20081,
+      "smoke": 2401
+    },
+    "classics": {
+      "desktop-public": 18,
+      "mobile-public": 18
+    },
+    "hostSelections": {
+      "desktop-host": 18,
+      "mobile-host": 18
+    },
+    "focusPlayback": 12,
+    "drinkSessions": [
+      "desktop-focus-live",
+      "desktop-focus-replay",
+      "mobile-focus-live",
+      "mobile-focus-replay"
+    ],
+    "sourceInputs": 11,
+    "mediaChecks": [
+      "mp4",
+      "hls",
+      "host-hls",
+      "guest-hls",
+      "host-mp4",
+      "guest-mp4"
+    ],
+    "windowRecovery": {
+      "sequence": 82,
+      "retrySeconds": 1.065,
+      "segmentEnd": 20,
+      "playedThrough": 20.2595
+    },
+    "windowRelease": {
+      "revoked": true,
+      "hasLastURL": true,
+      "networkState": 0,
+      "bufferRanges": 0,
+      "unloaded": true,
+      "replacementTime": 4.464045,
+      "playing": true,
+      "quietSeconds": 4.35,
+      "hlsRequests": 0
+    }
+  },
+  "single": {
+    "gestures": {
+      "live": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      },
+      "standby": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      },
+      "replay": {
+        "smoke": {
+          "key": "1",
+          "label": "抽烟",
+          "visible": true,
+          "section": "standActions"
+        },
+        "upset": {
+          "key": "0",
+          "label": "以下犯上",
+          "visible": true,
+          "section": "standActions"
+        },
+        "cheer": {
+          "key": "2",
+          "label": "欢呼，牛逼！",
+          "visible": true,
+          "section": "standActions"
+        },
+        "oooh": {
+          "key": "3",
+          "label": "😮 哦哦哦",
+          "visible": true,
+          "section": "standActions"
+        },
+        "betel": {
+          "key": "7",
+          "label": "吐槟榔",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "gas": {
+          "key": null,
+          "label": "放屁",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "dance": {
+          "key": null,
+          "label": "尬舞",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "throw": {
+          "key": null,
+          "label": "扔东西",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "drink": {
+          "key": null,
+          "label": "喝酒 · 1 分",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "clap": {
+          "key": "4",
+          "label": "👏 鼓掌",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "nooo": {
+          "key": "5",
+          "label": "😫 不要啊",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "flare": {
+          "key": "6",
+          "label": "🎆 烟花",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "sit": {
+          "key": "8",
+          "label": "坐下",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "stand": {
+          "key": "9",
+          "label": "起身",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "walk": {
+          "key": null,
+          "label": "走路",
+          "visible": true,
+          "section": "reactionMenu"
+        },
+        "raise": {
+          "key": null,
+          "label": "✊ 振臂",
+          "visible": true,
+          "section": "reactionMenu"
+        }
+      }
+    },
+    "groups": {
+      "voice": 12,
+      "robot": 10,
+      "text": 79
+    },
+    "originals": {
+      "challenger.mp3": {
+        "signature": "75b0180824d5c52a122a83b41ae8d2d97510f3f6184767f24f134c39c09816b1",
+        "duration": 2.28,
+        "nonSilent": true
+      },
+      "chaotianmen.mp3": {
+        "signature": "73dca80f4307d38377b64504e2cc717d23c2eee6bd12f0f868bfe458bd7a131b",
+        "duration": 4,
+        "nonSilent": true
+      },
+      "kangkang-lets-go.mp3": {
+        "signature": "94145dd5c359e578a35ccdd30119d671b022e263c3344da7ab8df734bac414f3",
+        "duration": 1.116,
+        "nonSilent": true
+      },
+      "kskbl.mp3": {
+        "signature": "5bdd1f1b42a7da452896bfa743c53d31ff8d085257c6ebfec46cc269791246c2",
+        "duration": 2.049,
+        "nonSilent": true
+      },
+      "mountains.mp3": {
+        "signature": "7e7de540ab9ed8bea74e177799c1e9f106fe653effb594a568496cea258cb7d6",
+        "duration": 4.62,
+        "nonSilent": true
+      },
+      "niko-champion.mp3": {
+        "signature": "08db23635b359c0f2da12e1d736f06ae5306c7c08491f460fde175f130a76154",
+        "duration": 9.86,
+        "nonSilent": true
+      },
+      "no-cheat.mp3": {
+        "signature": "e4ac5b6bba33d18c4b4b3d38fc9c7838d2d9640e27970b2a112b7c66c1e07fbe",
+        "duration": 1.423,
+        "nonSilent": true
+      },
+      "peers.mp3": {
+        "signature": "5730e6c9c75c6fbedf426feecbbef5918815c5374384b6d9d39af0bfc3693551",
+        "duration": 2.618,
+        "nonSilent": true
+      },
+      "robot-12.mp3": {
+        "signature": "5845d6fdf76aecc19009fd457dbb32d45fa50763d0b575772745ceff363bff1f",
+        "duration": 0.636,
+        "nonSilent": true
+      },
+      "robot-15.mp3": {
+        "signature": "c3ab1db446b63073439d4c988c76808e1d03224d919decada254691dd0edd49d",
+        "duration": 0.905,
+        "nonSilent": true
+      },
+      "robot-26.mp3": {
+        "signature": "4669032bf837ec8b0b4b6be2429197434dc9b6623e5638c5558bae1b336682ee",
+        "duration": 0.561,
+        "nonSilent": true
+      },
+      "robot-29.mp3": {
+        "signature": "0b684a8d34fa24cd84017dcfd3983a2c9bbf50ad8f8e281225f038e7b4e831b0",
+        "duration": 0.925,
+        "nonSilent": true
+      },
+      "robot-34.mp3": {
+        "signature": "7acc08e5b3f4281ef14886981da77c3858f5b15280369e19e516b983d477d6cf",
+        "duration": 1.377,
+        "nonSilent": true
+      },
+      "robot-38.mp3": {
+        "signature": "499f307f1c0b2701d3eee626436b1f6fe853949af407a0fb40c7fea1918405ff",
+        "duration": 0.759,
+        "nonSilent": true
+      },
+      "robot-47.mp3": {
+        "signature": "d0f6c8030324e925cf0f6f0879bcf1dd5c3089fd0f8a7d1732a0cabbb22ac3ed",
+        "duration": 1.548,
+        "nonSilent": true
+      },
+      "robot-51.mp3": {
+        "signature": "82e0f6248c0e60c94071dbfeb1fe5e1d694c82a69299dd54fa48203424f5a42e",
+        "duration": 0.434,
+        "nonSilent": true
+      },
+      "robot-6.mp3": {
+        "signature": "daacf8e3b831a7e19985fcd26b1e3ffafa4466400ca96bb704f5dde81b7fbdd6",
+        "duration": 1.309,
+        "nonSilent": true
+      },
+      "robot-7.mp3": {
+        "signature": "97a93a6bceb8820fa7a98ff78e1855014eee2380fb6d52dc6f2e8761c1829bd3",
+        "duration": 1.106,
+        "nonSilent": true
+      },
+      "shanghai-major.mp3": {
+        "signature": "17b197d8c8cfa6bf40b19c7b62408f5055cec23445295ce28d3c4d8eeb753187",
+        "duration": 3.3,
+        "nonSilent": true
+      },
+      "we-are-falcons.mp3": {
+        "signature": "51461dcc3feaa5e77a78989245b182bd082665dc0804d78e1ada5f3fef85730b",
+        "duration": 4.8,
+        "nonSilent": true
+      },
+      "winner.mp3": {
+        "signature": "c92db0e9e86d215f3c5d1a0cf9a7a9f48944ddef2a3a509fda4e1e67d45181d2",
+        "duration": 1.602,
+        "nonSilent": true
+      },
+      "zdjd.mp3": {
+        "signature": "842b0d969dfc4bf3ac282706183a0608cbf799643c75bf1a2301fd010f221d03",
+        "duration": 1.049,
+        "nonSilent": true
+      }
+    },
+    "voicePlayback": {
+      "live-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.238,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-x": [
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.242,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-c": [
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.243,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "live-n": [
+        {
+          "file": "winner.mp3",
+          "button": "我是冠军他是什么",
+          "duration": 1.602,
+          "progress": 0.247,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "standby-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.254,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "replay-x": [
+        {
+          "file": "zdjd.mp3",
+          "button": "真的假的",
+          "duration": 1.049,
+          "progress": 0.241,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "solo-import-z": [
+        {
+          "file": "clip.wav",
+          "button": "我 Chovy",
+          "duration": 2,
+          "progress": 0.26,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "solo-import-x": [
+        {
+          "file": "clip.wav",
+          "button": "Niceee！",
+          "duration": 3,
+          "progress": 0.258,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "phone-z": [
+        {
+          "file": "kskbl.mp3",
+          "button": "康神开播啦",
+          "duration": 2.049,
+          "progress": 0.248,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ],
+      "phone-c": [
+        {
+          "file": "robot-29.mp3",
+          "button": "黑子说话！",
+          "duration": 0.925,
+          "progress": 0.236,
+          "muted": false,
+          "volume": 0.6,
+          "sentLocally": true
+        }
+      ]
+    },
+    "excerpts": {
+      "solo-import": {
+        "我 Chovy": {
+          "start": 7,
+          "end": 9,
+          "samples": 48000
+        },
+        "Niceee！": {
+          "start": 0,
+          "end": 3,
+          "samples": 72000
+        }
+      }
+    },
+    "remoteChangedPixels": {},
+    "classics": {
+      "desktop-public": 18,
+      "mobile-public": 18
+    },
+    "hostSelections": {},
+    "focusPlayback": 12,
+    "drinkSessions": [
+      "desktop-focus-live",
+      "desktop-focus-replay",
+      "mobile-focus-live",
+      "mobile-focus-replay"
+    ],
+    "sourceInputs": 11,
+    "mediaChecks": [
+      "mp4",
+      "hls"
+    ],
+    "windowRecovery": {
+      "sequence": 82,
+      "retrySeconds": 1.063,
+      "segmentEnd": 20,
+      "playedThrough": 20.2602
+    },
+    "windowRelease": {
+      "revoked": true,
+      "hasLastURL": true,
+      "networkState": 0,
+      "bufferRanges": 0,
+      "unloaded": true,
+      "replacementTime": 4.463967,
+      "playing": true,
+      "quietSeconds": 4.35,
+      "hlsRequests": 0
+    }
+  }
+}

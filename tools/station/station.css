@@ -1,0 +1,16 @@
+html,body{background:#0a0a2e;margin:0;padding:0;overflow:hidden}
+#courtCanvas{display:block;outline:none;width:100vw;height:100vh}
+#liveCourt>*:not(#courtCanvas):not(#bug):not(#broadcast){visibility:hidden!important}
+#bug,#broadcast{position:fixed;top:35px;z-index:100;font:bold 21px -apple-system,BlinkMacSystemFont,sans-serif;color:white;display:flex;align-items:center;height:41px;filter:drop-shadow(0 2px 8px #00132980);font-variant-numeric:tabular-nums}
+#bug{right:42px;gap:9px;font-style:italic;font-weight:950;font-size:24px}
+#bug i{width:21px;height:21px;background:repeating-linear-gradient(90deg,#ffab52 0 5px,transparent 5px 8px);transform:skewX(-25deg)}
+#bug em{font:750 15px -apple-system,sans-serif;padding:3px 6px;border:1px solid;border-radius:4px}
+#broadcast{left:43px;overflow:hidden;border-radius:4px;background:#081628f5}
+#broadcast>*{display:grid;height:100%;padding:0 14px;align-items:center}
+#broadcast span{font-size:18px;font-weight:750}
+#broadcast strong{background:#f3f6fd;color:#101d2d;font-size:24px;min-width:84px;text-align:center;white-space:pre}
+#broadcast span:first-child{border-left:7px solid #4586ff}
+#broadcast span:last-child{border-right:7px solid #ff9735}
+#broadcast i{font:italic 850 19px -apple-system,sans-serif;text-transform:uppercase;letter-spacing:1.6px}
+#broadcast i:first-child{background:#ffad61;color:#0a1728}
+#broadcast b{font-size:18px}

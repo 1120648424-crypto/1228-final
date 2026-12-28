@@ -1,0 +1,13 @@
+看台  ·  GRANDSTAND   1.0
+
+本版共使用 52 组 Blender 模型，观赛厅的大屏、座椅、音箱、灯具和墙饰由项目工程构建。
+入场片用 Mixkit 和 Pexels 实拍画面重新剪辑、调色，加入 Blender 金箔、原创配乐和现场音效。点击声音按钮可收听，进入大厅后自动静音。原片来源和作者见 THIRD-PARTY-NOTICES.txt。
+NBA、足球和电竞官方集锦使用哔哩哔哩外链播放器。NBA 和英超赛程由 SportScore 提供，KPL 赛程来自腾讯电竞。
+「江畔夜景」的江景、桥梁、船只和城市灯光由项目自制。内置回放、回放海报及中场活动封面来自本项目实机画面。回放音轨使用项目比赛音效。
+球衣沿用原工程随附的 105 张本地队徽，来源记录见 crests/sources.json 和 crests/kit-sources.json。缺少队徽时由本机绘制字母盾牌。观众可自行选择本地片源、编辑人物造型和导入语音。
+快捷语音保留原工程随附的 22 个声音片段，原始出处见 voices/sources.txt。
+
+第三方前端组件及随附许可
+Three.js，CSS3DRenderer 与 BufferGeometryUtils　vendor/three-LICENSE
+hls.js　vendor/hls-LICENSE
+
