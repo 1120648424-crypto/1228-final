@@ -301,7 +301,7 @@
     ]
   },
   "publicMetadata": {
-    "说明": "公开副本仅清理 Blender 的本机工作路径、内嵌贴图临时目录和两张 PNG 的 File 字段。上方记录保留交付时的摘要，公开文件的摘要见 after。",
+    "说明": "公开副本仅清理 Blender 的本机工作路径、内嵌贴图临时目录和三张 PNG 的 File 字段。上方记录保留交付时的摘要，公开文件的摘要见 after。",
     "changes": [
       {
         "name": "blender/stand-interior.blend",
@@ -338,6 +338,12 @@
         "count": 1,
         "before": "86a0f51b1f7693d3b5d5888efc9d30d225f597f1f99109c37aa10feaeff4028f",
         "after": "6f3cd39398c4416e5158cfe6836808ad2ae98c45995a35da42126991cc21c6bc"
+      },
+      {
+        "name": "blender/放映厅模型索引.png",
+        "count": 1,
+        "before": "12c865abba99ebc2f22fd98dfebcd44e471198b104438cea6d467d422a1eb923",
+        "after": "8dc7d0fa86775ab178164b7bc9ea839f834338b31fe44aee8c2062fc4eb13961"
       }
     ]
   }
